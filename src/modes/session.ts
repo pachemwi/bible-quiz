@@ -1,13 +1,90 @@
 // A game session chosen on the Play screen and played on the Game screen.
-import type { Question } from '../bank/types';
+// Team games keep all their state in `game`, which is saved on the device after
+// every action so the game can be resumed (spec section 15.5).
+import type { Question, TopicCode } from '../bank/types';
 import type { Mode } from '../engine/modes';
 import type { Filters } from '../engine/filter';
+import type { TeamCore } from '../engine/teamgame';
+import type { Cell, Round, WheelBy } from '../engine/gamesetup';
+import type { Prepared } from '../engine/prepare';
+
+export type SessionMode = Extract<Mode, 'practice' | 'flash' | 'team' | 'rounds' | 'board' | 'wheel' | 'corners' | 'speed'>;
 
 export interface Session {
-  mode: Extract<Mode, 'practice' | 'flash'>;
+  mode: SessionMode;
   questions: Question[];
   playerName?: string;
   startedAt: number;
   // The choices used, so "Practise again" can pick a fresh set.
   filters: Filters;
+  game?: GameState;
 }
+
+export type GameState = TeamBattleState | RoundsState | BoardState | WheelState | CornersState | SpeedState;
+
+interface Finished {
+  finished?: boolean;
+  saved?: boolean;
+}
+
+export interface TeamBattleState extends Finished {
+  mode: 'team';
+  core: TeamCore;
+  queue: Question[];
+  index: number;
+}
+
+export interface RoundsState extends Finished {
+  mode: 'rounds';
+  core: TeamCore;
+  rounds: Round[];
+  queues: Question[][];
+  r: number; // round index
+  i: number; // question index within the round
+  phase: 'intro' | 'play';
+}
+
+export interface BoardState extends Finished {
+  mode: 'board';
+  core: TeamCore;
+  pool: Question[];
+  topics: TopicCode[];
+  cells: Cell[];
+  phase: 'setup' | 'pick' | 'play';
+  cell?: number;
+}
+
+export interface WheelState extends Finished {
+  mode: 'wheel';
+  core: TeamCore;
+  pool: Question[];
+  by: WheelBy;
+  limit: number;
+  played: number;
+  rotation: number; // total degrees turned, so each spin continues from the last
+  landed?: string; // segment chosen by the last spin
+  phase: 'spin' | 'landed' | 'play';
+}
+
+export interface CornersState extends Finished {
+  mode: 'corners';
+  queue: Prepared[];
+  index: number;
+  revealed: boolean;
+  seconds: number;
+}
+
+export interface SpeedState extends Finished {
+  mode: 'speed';
+  pool: Question[];
+  index: number;
+  current?: Prepared;
+  right: number;
+  attempted: number;
+  skipped: number;
+  wrongIds: string[];
+  endsAt?: number; // set when the minute starts
+  last?: { correct: boolean; answer: string };
+}
+
+export const TEAM_MODES: SessionMode[] = ['team', 'rounds', 'board', 'wheel'];

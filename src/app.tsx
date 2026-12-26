@@ -13,8 +13,9 @@ import { SettingsScreen } from './screens/SettingsScreen';
 import { BankScreen } from './screens/BankScreen';
 import { AddScreen } from './screens/AddScreen';
 import { ResultsScreen } from './screens/Placeholders';
-import type { Session } from './modes/session';
-import { DEFAULT_FILTERS, matching, pick, type Filters } from './engine/filter';
+import type { GameState, Session } from './modes/session';
+import { createSession } from './modes/create';
+import { DEFAULT_FILTERS, type Filters } from './engine/filter';
 
 export type BankState =
   | { status: 'loading' }
@@ -33,6 +34,7 @@ export function App() {
   const [data, setData] = useState<AppData>({ questions: [], marks: new Map(), quizzes: [] });
   const [filters, setFiltersState] = useState<Filters>(DEFAULT_FILTERS);
   const [session, setSession] = useState<Session | null>(null);
+  const [unfinished, setUnfinished] = useState<Session | null>(null);
   const [persisted, setPersisted] = useState<boolean | null>(null);
   const [applyUpdate, setApplyUpdate] = useState<(() => void) | null>(null);
   const filtersLoaded = useRef(false);
@@ -70,6 +72,11 @@ export function App() {
       .then((row) => row && setFiltersState({ ...DEFAULT_FILTERS, ...(row.value as Partial<Filters>) }))
       .catch(() => {})
       .finally(() => (filtersLoaded.current = true));
+    // A team game that was interrupted (call, screen lock, closed app) can be resumed (spec 15.5).
+    db.game
+      .get('current')
+      .then((row) => row && setUnfinished(row.state as Session))
+      .catch(() => {});
   }, [refresh]);
 
   // Opening #/game with no game (for example after closing the app) goes back to Play.
@@ -78,20 +85,42 @@ export function App() {
     if (route === 'game' && !session) navigate('play', true);
   }, [route, session]);
 
+  // Team games are saved after every action, so nothing is lost (spec 15.5).
+  const persist = (s: Session | null) => {
+    if (s?.game && !s.game.finished) void db.game.put({ id: 'current', state: s, updatedAt: Date.now() }).catch(() => {});
+    else void db.game.delete('current').catch(() => {});
+  };
   const start = (s: Session) => {
     setSession(s);
+    setUnfinished(null);
+    persist(s);
     navigate('game');
+  };
+  const setGame = (game: GameState) => {
+    setSession((s) => {
+      if (!s) return s;
+      const next = { ...s, game };
+      persist(next);
+      return next;
+    });
   };
   const end = () => {
     setSession(null);
+    persist(null);
     void refresh(); // pick up asked / wrong marks from the game
     navigate('play', true);
   };
   const restart = async () => {
     if (!session) return;
     const marks = new Map((await db.marks.toArray()).map((m) => [m.id, m]));
-    const list = matching(data.questions, marks, data.quizzes, session.filters);
-    setSession({ ...session, questions: pick(list, session.filters, session.mode), startedAt: Date.now() });
+    const next = await createSession(session.mode, { all: data.questions, marks, quizzes: data.quizzes, filters: session.filters, playerName: session.playerName });
+    setSession(next);
+    persist(next);
+  };
+  const resume = () => unfinished && start(unfinished);
+  const discard = () => {
+    setUnfinished(null);
+    persist(null);
   };
 
   const inGame = route === 'game';
@@ -106,7 +135,9 @@ export function App() {
         </div>
       )}
       <main class={inGame ? 'main-game' : 'main'} id="main">
-        {route === 'play' && <PlayScreen bank={bank} data={data} filters={filters} setFilters={setFilters} onStart={start} onChanged={refresh} />}
+        {route === 'play' && (
+          <PlayScreen bank={bank} data={data} filters={filters} setFilters={setFilters} onStart={start} onChanged={refresh} unfinished={unfinished} onResume={resume} onDiscard={discard} />
+        )}
         {route === 'bank' && (
           <BankScreen
             bank={bank}
@@ -121,7 +152,7 @@ export function App() {
         {route === 'add' && <AddScreen data={data} editId={param} onChanged={refresh} />}
         {route === 'results' && <ResultsScreen />}
         {route === 'settings' && <SettingsScreen bank={bank} persisted={persisted} onDataChanged={refresh} />}
-        {route === 'game' && <GameScreen session={session} pool={data.questions} onEnd={end} onRestart={restart} />}
+        {route === 'game' && <GameScreen session={session} pool={data.questions} onEnd={end} onRestart={restart} setGame={setGame} />}
       </main>
       {!inGame && <TabBar active={route} />}
     </div>

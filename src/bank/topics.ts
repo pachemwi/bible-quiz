@@ -22,3 +22,26 @@ export const TOPIC_NAMES: Record<TopicCode, string> = {
   mv: 'Memory verses',
   gk: 'Books of the Bible and general',
 };
+
+// Short names for narrow places such as the Points board column titles.
+export const TOPIC_SHORT: Record<TopicCode, string> = {
+  cr: 'Creation',
+  ch: 'Characters',
+  pl: 'Places',
+  mi: 'Miracles',
+  pa: 'Parables',
+  je: 'Jesus',
+  di: 'Disciples',
+  pr: 'Prophets',
+  kj: 'Kings & judges',
+  wo: 'Women',
+  ki: 'Young people',
+  ps: 'Psalms & Proverbs',
+  bp: 'Promises',
+  cl: 'Christian living',
+  pf: 'Prayer & faith',
+  hs: 'Holy Spirit',
+  sa: 'Salvation',
+  mv: 'Memory verses',
+  gk: 'Bible books',
+};
