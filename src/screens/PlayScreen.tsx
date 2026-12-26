@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'preact/hooks';
 import { t } from '../strings';
-import { navigate } from '../router';
 import { backupIsDue, saveBackupFile, snoozeBackupReminder } from '../db/backup';
 import type { BankState } from '../app';
+import type { Question } from '../bank/types';
+import type { Session } from '../modes/session';
+import { SetupCard } from '../modes/SetupCard';
 
-export function PlayScreen({ bank }: { bank: BankState }) {
+export function PlayScreen({ bank, questions, onStart }: { bank: BankState; questions: Question[]; onStart: (s: Session) => void }) {
   const [backupDue, setBackupDue] = useState(false);
 
   useEffect(() => {
@@ -46,11 +48,12 @@ export function PlayScreen({ bank }: { bank: BankState }) {
 
       <BankLine bank={bank} />
 
-      <section class="card">
-        <h2>{t('comingSoon')}</h2>
-        <p class="muted">{t('comingSoonGames')}</p>
-        <button onClick={() => navigate('game')}>{t('tryGameScreen')}</button>
-      </section>
+      {bank.status === 'ready' && (
+        <>
+          <SetupCard mode="practice" title="practiceTitle" desc="practiceDesc" questions={questions} onStart={onStart} />
+          <SetupCard mode="flash" title="flashTitle" desc="flashDesc" questions={questions} onStart={onStart} />
+        </>
+      )}
     </>
   );
 }

@@ -3,6 +3,7 @@
 //
 // Uses the Chrome already installed on this computer (no browser download).
 import { chromium } from 'playwright-core';
+import { killPort } from './lib.mjs';
 import { spawn } from 'node:child_process';
 import { readFileSync, mkdirSync } from 'node:fs';
 import { setTimeout as sleep } from 'node:timers/promises';
@@ -150,7 +151,7 @@ await check('phone Back button returns to the previous screen', async () => {
 });
 
 await check('game screen is full screen with End game in view and no tab bar', async () => {
-  await page.getByRole('button', { name: 'Try the game screen' }).click();
+  await page.getByTestId('setup-practice').getByRole('button', { name: 'Start' }).click();
   const end = page.getByRole('button', { name: 'End game' });
   await end.waitFor();
   assert(await end.isVisible(), 'End game not visible');
@@ -158,6 +159,7 @@ await check('game screen is full screen with End game in view and no tab bar', a
   await noSideScroll();
   await end.click();
   await page.getByRole('heading', { level: 1, name: 'Bible Quiz Bank' }).waitFor();
+  await seed({ marks: [], results: [] }); // keep later counts independent of this game
 });
 
 // ----- own data, backup and restore (spec 14.4, acceptance test 11) -----
@@ -272,6 +274,7 @@ await page.screenshot({ path: `${OUT}/play-360.png`, fullPage: true });
 
 await browser.close();
 server.kill();
+killPort(PORT);
 if (process.platform === 'win32') spawn('taskkill', ['/pid', String(server.pid), '/T', '/F'], { stdio: 'ignore' });
 
 console.log(`\n${passed} passed, ${failures.length} failed\n`);
