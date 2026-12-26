@@ -151,7 +151,7 @@ await check('phone Back button returns to the previous screen', async () => {
 });
 
 await check('game screen is full screen with End game in view and no tab bar', async () => {
-  await page.getByTestId('setup-practice').getByRole('button', { name: 'Start' }).click();
+  await page.getByTestId('mode-practice').getByRole('button', { name: 'Start' }).click();
   const end = page.getByRole('button', { name: 'End game' });
   await end.waitFor();
   assert(await end.isVisible(), 'End game not visible');

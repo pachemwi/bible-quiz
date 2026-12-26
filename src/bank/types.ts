@@ -31,10 +31,10 @@ export interface Question {
   picture?: string;
   points?: number;
   source: string;
-  // Worked out from `reference` when the bank is built (spec section 13).
-  book: string;
-  testament: Testament;
-  section: SectionCode;
+  // Worked out from `reference` (spec section 13). Missing only on own questions with no reference.
+  book?: string;
+  testament?: Testament;
+  section?: SectionCode;
   // Who am I? only: keeps men with men and women with women (spec section 4, rule 3).
   gender?: 'm' | 'f';
   // Bible numbers only: all four choices in ascending order (spec section 4, rule 1).

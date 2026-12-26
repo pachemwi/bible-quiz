@@ -1,17 +1,45 @@
-import { useEffect, useState } from 'preact/hooks';
-import { t } from '../strings';
+import { useEffect, useMemo, useState } from 'preact/hooks';
+import { t, type StringKey } from '../strings';
 import { backupIsDue, saveBackupFile, snoozeBackupReminder } from '../db/backup';
-import type { BankState } from '../app';
-import type { Question } from '../bank/types';
+import type { AppData, BankState } from '../app';
 import type { Session } from '../modes/session';
-import { SetupCard } from '../modes/SetupCard';
+import { ChooseQuestions } from '../components/ChooseQuestions';
+import { matching, pick, countForMode, type Filters } from '../engine/filter';
 
-export function PlayScreen({ bank, questions, onStart }: { bank: BankState; questions: Question[]; onStart: (s: Session) => void }) {
+export function PlayScreen({
+  bank,
+  data,
+  filters,
+  setFilters,
+  onStart,
+  onChanged,
+}: {
+  bank: BankState;
+  data: AppData;
+  filters: Filters;
+  setFilters: (f: Filters) => void;
+  onStart: (s: Session) => void;
+  onChanged: () => void;
+}) {
   const [backupDue, setBackupDue] = useState(false);
+  const [name, setName] = useState('');
 
   useEffect(() => {
     backupIsDue().then(setBackupDue).catch(() => setBackupDue(false));
   }, []);
+
+  const list = useMemo(() => matching(data.questions, data.marks, data.quizzes, filters), [data, filters]);
+  const askedCount = useMemo(() => [...data.marks.values()].filter((m) => m.askedAt).length, [data.marks]);
+  const usable = (mode: Session['mode']) => Math.min(countForMode(list, mode), filters.source === 'quiz' ? Infinity : filters.count);
+
+  const startMode = (mode: Session['mode']) =>
+    onStart({
+      mode,
+      questions: pick(list, filters, mode),
+      playerName: mode === 'practice' ? name.trim() || undefined : undefined,
+      startedAt: Date.now(),
+      filters,
+    });
 
   return (
     <>
@@ -50,11 +78,59 @@ export function PlayScreen({ bank, questions, onStart }: { bank: BankState; ques
 
       {bank.status === 'ready' && (
         <>
-          <SetupCard mode="practice" title="practiceTitle" desc="practiceDesc" questions={questions} onStart={onStart} />
-          <SetupCard mode="flash" title="flashTitle" desc="flashDesc" questions={questions} onStart={onStart} />
+          <ChooseQuestions
+            filters={filters}
+            setFilters={setFilters}
+            quizzes={data.quizzes}
+            matchCount={list.length}
+            askedCount={askedCount}
+            onChanged={onChanged}
+          />
+
+          <h2 class="section-title">{t('waysTitle')}</h2>
+
+          <ModeCard mode="practice" title="practiceTitle" desc="practiceDesc" count={usable('practice')} onStart={() => startMode('practice')}>
+            <label for="practice-name">{t('yourName')}</label>
+            <input id="practice-name" type="text" maxLength={30} autoComplete="off" value={name} onInput={(e) => setName(e.currentTarget.value)} />
+            <p class="muted small">{t('nameHint')}</p>
+          </ModeCard>
+
+          <ModeCard mode="flash" title="flashTitle" desc="flashDesc" count={usable('flash')} onStart={() => startMode('flash')} />
         </>
       )}
     </>
+  );
+}
+
+function ModeCard({
+  mode,
+  title,
+  desc,
+  count,
+  onStart,
+  children,
+}: {
+  mode: string;
+  title: StringKey;
+  desc: StringKey;
+  count: number;
+  onStart: () => void;
+  children?: preact.ComponentChildren;
+}) {
+  return (
+    <section class="card mode-card" data-testid={`mode-${mode}`}>
+      <div class="row-between">
+        <h3>{t(title)}</h3>
+        <span class={count ? 'pill' : 'pill none'} data-testid={`mode-count-${mode}`}>
+          {count ? t('modeCount', { n: count }) : t('modeNone')}
+        </span>
+      </div>
+      <p class="muted">{t(desc)}</p>
+      {children}
+      <button class="wide" disabled={!count} onClick={onStart}>
+        {t('start')}
+      </button>
+    </section>
   );
 }
 

@@ -60,30 +60,38 @@ console.log('\nStage 3 end-to-end checks (Chrome, 360 px wide)\n');
 await page.goto(base);
 await page.getByTestId('bank-summary').waitFor();
 
+// Choose a question type (opens "More filters" if needed).
+async function setType(type) {
+  await page.getByTestId('match-count').waitFor();
+  if (!(await page.locator('#f-type').count())) await page.getByRole('button', { name: /More filters/ }).click();
+  await page.locator('#f-type').waitFor();
+  await page.selectOption('#f-type', type);
+  await page.waitForFunction((t) => document.querySelector('#f-type')?.value === t, type);
+}
+
 await check('Practice leaves out Rapid fire lists; Flash cards include it (spec 5.12)', async () => {
-  const practiceTypes = await page.locator('#practice-type option').allInnerTexts();
-  const flashTypes = await page.locator('#flash-type option').allInnerTexts();
-  assert(!practiceTypes.includes('Rapid fire lists'), 'rapid offered in practice');
-  assert(flashTypes.includes('Rapid fire lists'), 'rapid missing from flash cards');
-  assert(practiceTypes.length === 17, `practice has ${practiceTypes.length - 1} types`);
+  await setType('rapid');
+  assert((await page.getByTestId('mode-count-practice').innerText()).includes('No questions'), 'rapid offered in practice');
+  assert((await page.getByTestId('mode-count-flash').innerText()).includes('10 questions'), 'rapid missing from flash cards');
+  assert(await page.getByTestId('mode-practice').getByRole('button', { name: 'Start' }).isDisabled(), 'practice start not disabled');
 });
 
 await check('matching count changes with the choices', async () => {
-  await page.selectOption('#practice-type', 'whoami');
-  assert((await page.getByTestId('matching-practice').innerText()).includes('25 questions'), 'whoami count');
-  await page.selectOption('#practice-level', '3');
-  const t = await page.getByTestId('matching-practice').innerText();
-  assert(/\d+ questions match|No questions match/.test(t), t);
-  await page.selectOption('#practice-level', '0');
+  await setType('whoami');
+  assert((await page.getByTestId('match-count').innerText()).includes('25 questions'), 'whoami count');
+  await page.selectOption('#f-level', '3');
+  const t = await page.getByTestId('match-count').innerText();
+  assert(/[0-9]+ questions match|No questions match/.test(t), t);
+  await page.selectOption('#f-level', '0');
 });
 
 for (const [type, label] of Object.entries(TYPE_NAMES)) {
   await check(`${label}: right and wrong answers are marked correctly, with answer and reference shown`, async () => {
     await page.goto(base + '#/play');
-    await page.selectOption('#practice-type', type);
-    await page.selectOption('#practice-level', '0');
-    await page.selectOption('#practice-count', '5');
-    await page.getByTestId('setup-practice').getByRole('button', { name: 'Start' }).click();
+    await setType(type);
+    await page.selectOption('#f-level', '0');
+    await page.selectOption('#f-count', '5');
+    await page.getByTestId('mode-practice').getByRole('button', { name: 'Start' }).click();
     let expectedRight = 0;
     let expectedWrong = 0;
     for (let i = 0; i < 4; i++) {
@@ -129,10 +137,10 @@ await check('practice result is saved with topic scores, and wrong answers are o
 
 await check('player name appears with the score', async () => {
   await page.goto(base + '#/play');
-  await page.selectOption('#practice-type', 'tf');
-  await page.selectOption('#practice-count', '5');
+  await setType('tf');
+  await page.selectOption('#f-count', '5');
   await page.fill('#practice-name', 'Grace');
-  await page.getByTestId('setup-practice').getByRole('button', { name: 'Start' }).click();
+  await page.getByTestId('mode-practice').getByRole('button', { name: 'Start' }).click();
   for (let i = 0; i < 5; i++) {
     await answer(true);
     await page.getByTestId('next').click();
@@ -166,12 +174,14 @@ await check('Read the verse shows the WEB passage offline and closes', async () 
 
 await check('End game returns to Play', async () => {
   await page.getByRole('button', { name: 'End game' }).click();
-  await page.getByTestId('setup-practice').waitFor();
+  await page.getByTestId('mode-practice').waitFor();
 });
 
 await check('Who am I?: clues appear one at a time', async () => {
-  await page.selectOption('#practice-type', 'whoami');
-  await page.getByTestId('setup-practice').getByRole('button', { name: 'Start' }).click();
+  await setType('whoami');
+  await page.getByTestId('mode-practice').getByRole('button', { name: 'Start' }).click();
+  await page.getByTestId('question').waitFor();
+  assert(byId.get(await page.getByTestId('question').getAttribute('data-qid')).type === 'whoami', 'not a Who am I? question');
   const clues = page.locator('.clues li');
   assert((await clues.count()) === 1, 'more than one clue at first');
   await page.getByRole('button', { name: 'Show the next clue' }).click();
@@ -181,9 +191,9 @@ await check('Who am I?: clues appear one at a time', async () => {
 });
 
 await check('Flash cards: front, back, Next and Previous', async () => {
-  await page.selectOption('#flash-type', 'order');
-  await page.selectOption('#flash-count', '5');
-  await page.getByTestId('setup-flash').getByRole('button', { name: 'Start' }).click();
+  await setType('order');
+  await page.selectOption('#f-count', '5');
+  await page.getByTestId('mode-flash').getByRole('button', { name: 'Start' }).click();
   const card = page.getByTestId('flashcard');
   const id1 = await card.getAttribute('data-qid');
   const q = byId.get(id1);
@@ -203,8 +213,8 @@ await check('Flash cards: front, back, Next and Previous', async () => {
 
 await check('Flash cards show Rapid fire lists with the full list on the back', async () => {
   await page.getByRole('button', { name: 'End game' }).click();
-  await page.selectOption('#flash-type', 'rapid');
-  await page.getByTestId('setup-flash').getByRole('button', { name: 'Start' }).click();
+  await setType('rapid');
+  await page.getByTestId('mode-flash').getByRole('button', { name: 'Start' }).click();
   const card = page.getByTestId('flashcard');
   const q = byId.get(await card.getAttribute('data-qid'));
   await card.click();
@@ -214,19 +224,19 @@ await check('Flash cards show Rapid fire lists with the full list on the back', 
 
 await check('reloading during a game goes safely back to Play', async () => {
   await page.reload();
-  await page.getByTestId('setup-practice').waitFor({ timeout: 5000 });
+  await page.getByTestId('mode-practice').waitFor({ timeout: 5000 });
 });
 
 await check('no script errors', async () => assert(pageErrors.length === 0, pageErrors.join(' | ')));
 
 // screenshots of an answered multiple choice and a match question
-await page.selectOption('#practice-type', 'mc');
-await page.getByTestId('setup-practice').getByRole('button', { name: 'Start' }).click();
+await setType('mc');
+await page.getByTestId('mode-practice').getByRole('button', { name: 'Start' }).click();
 await answer(false);
 await page.screenshot({ path: `${OUT}/mc-wrong-360.png`, fullPage: true });
 await page.getByRole('button', { name: 'End game' }).click();
-await page.selectOption('#practice-type', 'match');
-await page.getByTestId('setup-practice').getByRole('button', { name: 'Start' }).click();
+await setType('match');
+await page.getByTestId('mode-practice').getByRole('button', { name: 'Start' }).click();
 await page.screenshot({ path: `${OUT}/match-360.png`, fullPage: true });
 
 await stop();

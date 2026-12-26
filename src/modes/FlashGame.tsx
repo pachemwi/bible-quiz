@@ -1,6 +1,6 @@
 // Flash cards (spec section 5.8): question on the front; answer, reference and
 // explanation on the back; Next and Previous.
-import { useState } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
 import { t, TYPE_NAMES } from '../strings';
 import type { Question } from '../bank/types';
 import { splitList, matchPairs } from '../engine/prepare';
@@ -8,6 +8,7 @@ import { PICTURE_ALT, pictureUrl } from '../bank/pictures';
 import { AnswerDisplay } from '../components/question/AnswerDisplay';
 import { VerseSheet } from '../components/question/VerseSheet';
 import type { Session } from './session';
+import { markAsked } from '../db/actions';
 
 export function FlashGame({ session, onExit }: { session: Session; onExit: () => void }) {
   const [index, setIndex] = useState(0);
@@ -15,6 +16,8 @@ export function FlashGame({ session, onExit }: { session: Session; onExit: () =>
   const [verseOpen, setVerseOpen] = useState(false);
   const qs = session.questions;
   const q = qs[index];
+  // Remember each card that has been shown (spec section 6, "already asked").
+  useEffect(() => void markAsked([q.id]).catch(() => {}), [q.id]);
   const go = (i: number) => {
     setIndex(i);
     setBack(false);

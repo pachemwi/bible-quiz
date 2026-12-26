@@ -1,46 +1,76 @@
-import { useCallback, useEffect, useState } from 'preact/hooks';
+import { useCallback, useEffect, useRef, useState } from 'preact/hooks';
 import { t } from './strings';
 import { setupOffline, requestPersistence } from './pwa';
 import { navigate, useRoute } from './router';
-import { loadSuppliedBank, loadAllQuestions } from './bank/load';
+import { loadSuppliedBank } from './bank/load';
 import type { Question } from './bank/types';
+import { db, type QuestionMark, type Quiz } from './db/db';
 import { recordFirstUse } from './db/backup';
 import { TabBar } from './components/TabBar';
 import { PlayScreen } from './screens/PlayScreen';
 import { GameScreen } from './screens/GameScreen';
 import { SettingsScreen } from './screens/SettingsScreen';
-import { BankScreen, AddScreen, ResultsScreen } from './screens/Placeholders';
-import { pickQuestions, type Session } from './modes/session';
+import { BankScreen } from './screens/BankScreen';
+import { AddScreen } from './screens/AddScreen';
+import { ResultsScreen } from './screens/Placeholders';
+import type { Session } from './modes/session';
+import { DEFAULT_FILTERS, matching, pick, type Filters } from './engine/filter';
 
 export type BankState =
   | { status: 'loading' }
   | { status: 'error' }
   | { status: 'ready'; total: number; own: number; version: number };
 
+export interface AppData {
+  questions: Question[];
+  marks: Map<string, QuestionMark>;
+  quizzes: Quiz[];
+}
+
 export function App() {
-  const route = useRoute();
+  const { route, param } = useRoute();
   const [bank, setBank] = useState<BankState>({ status: 'loading' });
-  const [questions, setQuestions] = useState<Question[]>([]);
+  const [data, setData] = useState<AppData>({ questions: [], marks: new Map(), quizzes: [] });
+  const [filters, setFiltersState] = useState<Filters>(DEFAULT_FILTERS);
   const [session, setSession] = useState<Session | null>(null);
   const [persisted, setPersisted] = useState<boolean | null>(null);
   const [applyUpdate, setApplyUpdate] = useState<(() => void) | null>(null);
+  const filtersLoaded = useRef(false);
 
-  const loadBank = useCallback(async () => {
+  // Reload everything from the device. Cheap: the bank is cached in memory.
+  const refresh = useCallback(async () => {
     try {
-      const [supplied, all] = await Promise.all([loadSuppliedBank(), loadAllQuestions()]);
-      setQuestions(all);
-      setBank({ status: 'ready', total: all.length, own: all.length - supplied.count, version: supplied.version });
+      const [supplied, own, marks, quizzes] = await Promise.all([
+        loadSuppliedBank(),
+        db.ownQuestions.toArray(),
+        db.marks.toArray(),
+        db.quizzes.orderBy('name').toArray(),
+      ]);
+      const questions = [...supplied.questions, ...own];
+      setData({ questions, marks: new Map(marks.map((m) => [m.id, m])), quizzes });
+      setBank({ status: 'ready', total: questions.length, own: own.length, version: supplied.version });
     } catch {
       setBank({ status: 'error' });
     }
+  }, []);
+
+  // The teacher's last choices are remembered between visits.
+  const setFilters = useCallback((f: Filters) => {
+    setFiltersState(f);
+    if (filtersLoaded.current) void db.settings.put({ key: 'filters', value: f, updatedAt: Date.now() });
   }, []);
 
   useEffect(() => {
     setupOffline((apply) => setApplyUpdate(() => apply), () => {});
     requestPersistence().then(setPersisted).catch(() => setPersisted(false));
     void recordFirstUse();
-    void loadBank();
-  }, [loadBank]);
+    void refresh();
+    db.settings
+      .get('filters')
+      .then((row) => row && setFiltersState({ ...DEFAULT_FILTERS, ...(row.value as Partial<Filters>) }))
+      .catch(() => {})
+      .finally(() => (filtersLoaded.current = true));
+  }, [refresh]);
 
   // Opening #/game with no game (for example after closing the app) goes back to Play.
   // Stage 5 adds resuming a saved game here.
@@ -54,10 +84,15 @@ export function App() {
   };
   const end = () => {
     setSession(null);
+    void refresh(); // pick up asked / wrong marks from the game
     navigate('play', true);
   };
-  const restart = () =>
-    session && setSession({ ...session, questions: pickQuestions(questions, session.mode, session.choice), startedAt: Date.now() });
+  const restart = async () => {
+    if (!session) return;
+    const marks = new Map((await db.marks.toArray()).map((m) => [m.id, m]));
+    const list = matching(data.questions, marks, data.quizzes, session.filters);
+    setSession({ ...session, questions: pick(list, session.filters, session.mode), startedAt: Date.now() });
+  };
 
   const inGame = route === 'game';
 
@@ -71,12 +106,22 @@ export function App() {
         </div>
       )}
       <main class={inGame ? 'main-game' : 'main'} id="main">
-        {route === 'play' && <PlayScreen bank={bank} questions={questions} onStart={start} />}
-        {route === 'bank' && <BankScreen bank={bank} />}
-        {route === 'add' && <AddScreen />}
+        {route === 'play' && <PlayScreen bank={bank} data={data} filters={filters} setFilters={setFilters} onStart={start} onChanged={refresh} />}
+        {route === 'bank' && (
+          <BankScreen
+            bank={bank}
+            data={data}
+            onChanged={refresh}
+            onPlayQuiz={(quizId) => {
+              setFilters({ ...filters, source: 'quiz', quizId });
+              navigate('play');
+            }}
+          />
+        )}
+        {route === 'add' && <AddScreen data={data} editId={param} onChanged={refresh} />}
         {route === 'results' && <ResultsScreen />}
-        {route === 'settings' && <SettingsScreen bank={bank} persisted={persisted} onDataChanged={loadBank} />}
-        {route === 'game' && <GameScreen session={session} pool={questions} onEnd={end} onRestart={restart} />}
+        {route === 'settings' && <SettingsScreen bank={bank} persisted={persisted} onDataChanged={refresh} />}
+        {route === 'game' && <GameScreen session={session} pool={data.questions} onEnd={end} onRestart={restart} />}
       </main>
       {!inGame && <TabBar active={route} />}
     </div>
