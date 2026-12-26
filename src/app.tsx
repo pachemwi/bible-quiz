@@ -13,6 +13,7 @@ import { SettingsScreen } from './screens/SettingsScreen';
 import { BankScreen } from './screens/BankScreen';
 import { AddScreen } from './screens/AddScreen';
 import { ResultsScreen } from './screens/ResultsScreen';
+import { OutputScreen, OUTPUT_KINDS, type OutputKind } from './screens/OutputScreen';
 import type { GameState, Session } from './modes/session';
 import { createSession } from './modes/create';
 import { DEFAULT_FILTERS, type Filters } from './engine/filter';
@@ -83,7 +84,8 @@ export function App() {
   // Stage 5 adds resuming a saved game here.
   useEffect(() => {
     if (route === 'game' && !session) navigate('play', true);
-  }, [route, session]);
+    if (route === 'output' && !OUTPUT_KINDS.includes(param as OutputKind)) navigate('play', true);
+  }, [route, session, param]);
 
   // Leaving the game in any way (including the phone's Back button) picks up the
   // asked and wrong marks it saved, so Results and the wrong list are up to date.
@@ -138,7 +140,7 @@ export function App() {
     <div class={inGame ? 'shell in-game' : 'shell'}>
       {/* Never offer an update during a game: reloading would interrupt it. */}
       {applyUpdate && !inGame && (
-        <div class="update-bar" role="status">
+        <div class="update-bar no-print" role="status">
           <span>{t('updateReady')}</span>
           <button onClick={applyUpdate}>{t('updateNow')}</button>
         </div>
@@ -159,7 +161,8 @@ export function App() {
           />
         )}
         {route === 'add' && <AddScreen data={data} editId={param} onChanged={refresh} />}
-        {route === 'results' && <ResultsScreen data={data} playFilters={filters} onStart={start} />}
+        {route === 'output' && OUTPUT_KINDS.includes(param as OutputKind) && <OutputScreen key={param} kind={param as OutputKind} data={data} filters={filters} />}
+        {route === 'results' &&<ResultsScreen data={data} playFilters={filters} onStart={start} />}
         {route === 'settings' && <SettingsScreen bank={bank} persisted={persisted} onDataChanged={refresh} />}
         {route === 'game' && <GameScreen session={session} pool={data.questions} onEnd={end} onRestart={restart} setGame={setGame} />}
       </main>

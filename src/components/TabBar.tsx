@@ -12,7 +12,7 @@ const TABS: { route: Route; label: StringKey; icon: IconName }[] = [
 
 export function TabBar({ active }: { active: Route }) {
   return (
-    <nav class="tabbar" aria-label={t('mainNav')}>
+    <nav class="tabbar no-print" aria-label={t('mainNav')}>
       {TABS.map((tab) => (
         <a
           key={tab.route}

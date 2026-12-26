@@ -3,7 +3,7 @@
 // Form: #/route or #/route/param (for example #/add/OWN-123 to edit a question).
 import { useEffect, useState } from 'preact/hooks';
 
-export const ROUTES = ['play', 'bank', 'add', 'results', 'settings', 'game'] as const;
+export const ROUTES = ['play', 'bank', 'add', 'results', 'settings', 'game', 'output'] as const;
 export type Route = (typeof ROUTES)[number];
 
 function parse(): { route: Route; param?: string } {

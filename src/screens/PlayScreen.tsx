@@ -4,7 +4,8 @@ import { backupIsDue, saveBackupFile, snoozeBackupReminder } from '../db/backup'
 import type { AppData, BankState } from '../app';
 import { MODE_TITLES, type Session, type SessionMode } from '../modes/session';
 import { ChooseQuestions } from '../components/ChooseQuestions';
-import { matching, type Filters } from '../engine/filter';
+import { countForMode, matching, type Filters } from '../engine/filter';
+import { navigate } from '../router';
 import { createSession, usableCount } from '../modes/create';
 import { useSetting } from '../settings';
 import { DEFAULT_ROUNDS, type Round } from '../engine/gamesetup';
@@ -46,6 +47,11 @@ export function PlayScreen({
   const askedCount = useMemo(() => [...data.marks.values()].filter((m) => m.askedAt).length, [data.marks]);
   const ctx = { all: data.questions, marks: data.marks, quizzes: data.quizzes, filters };
   const count = (mode: SessionMode) => usableCount(mode, ctx, rounds);
+  // Take-home outputs: homework starts at one question a day; the others use the chosen number.
+  const outCount = (mode: 'homework' | 'whatsapp' | 'print') => {
+    const n = countForMode(list, mode);
+    return filters.source === 'quiz' ? n : Math.min(n, mode === 'homework' ? 7 : filters.count);
+  };
 
   const startMode = async (mode: SessionMode, playerName?: string) => onStart(await createSession(mode, { ...ctx, playerName: playerName?.trim() || undefined }));
 
@@ -126,6 +132,12 @@ export function PlayScreen({
             <label for="speed-name">{t('yourName')}</label>
             <input id="speed-name" type="text" maxLength={30} autoComplete="off" value={speedName} onInput={(e) => setSpeedName(e.currentTarget.value)} />
           </ModeCard>
+
+          <h2 class="section-title">{t('takeHomeTitle')}</h2>
+
+          <ModeCard mode="homework" title="homeworkTitle" desc="homeworkDesc" count={outCount('homework')} startKey="makeIt" onStart={() => navigate('output', false, 'homework')} />
+          <ModeCard mode="whatsapp" title="whatsappTitle" desc="whatsappDesc" count={outCount('whatsapp')} startKey="makeIt" onStart={() => navigate('output', false, 'whatsapp')} />
+          <ModeCard mode="print" title="printTitle" desc="printDesc" count={outCount('print')} startKey="makeIt" onStart={() => navigate('output', false, 'print')} />
         </>
       )}
     </>
@@ -301,9 +313,11 @@ function ModeCard({
   desc,
   count,
   countKey = 'modeCount',
+  startKey = 'start',
   onStart,
   children,
 }: {
+  startKey?: StringKey;
   mode: string;
   title: StringKey;
   desc: StringKey;
@@ -323,7 +337,7 @@ function ModeCard({
       <p class="muted">{t(desc)}</p>
       {children}
       <button class="wide" disabled={!count} onClick={onStart}>
-        {t('start')}
+        {t(startKey)}
       </button>
     </section>
   );

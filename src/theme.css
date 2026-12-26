@@ -490,3 +490,41 @@ button.link-btn { background: none; border: 0; color: var(--c-primary); text-dec
 .numbers { display: grid; grid-template-columns: repeat(auto-fill, minmax(60px, 1fr)); gap: var(--space-2); margin: var(--space-3) 0; }
 .number-cell { min-height: 60px; font-size: 1.5rem; font-weight: 800; padding: 0; }
 .number-cell.used { background: var(--c-border); color: var(--c-text-muted); }
+
+/* ---------- Take-home outputs (Stage 7) ---------- */
+.count-line { font-weight: 600; }
+.out-text {
+  white-space: pre-wrap; overflow-wrap: anywhere; font-family: inherit; font-size: 0.95rem;
+  background: var(--c-bg); border: 1px solid var(--c-border); border-radius: var(--radius);
+  padding: var(--space-2); max-height: 50vh; overflow-y: auto; margin: 0 0 var(--space-2);
+}
+.toast:empty { display: none; }
+.toast { position: sticky; bottom: calc(72px + env(safe-area-inset-bottom)); background: var(--c-primary); color: #fff; padding: var(--space-2); border-radius: var(--radius); margin: var(--space-2) 0; }
+
+/* The printed sheet: a white "paper" preview on screen. */
+.print-area { display: block; flex: none; margin-bottom: var(--space-4); }
+.print-area .paper + .paper { margin-top: var(--space-3); }
+.paper { background: #fff; color: #111; border: 1px solid var(--c-border); border-radius: var(--radius); padding: var(--space-3); font-size: 1rem; line-height: 1.4; }
+.sheet-title { color: #111; font-size: 1.3rem; margin: 0 0 var(--space-2); }
+.sheet-fields { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); margin: 0 0 var(--space-3); }
+.sheet-list, .key-list { list-style: none; margin: 0; padding: 0; }
+.sheet-item { margin: 0 0 var(--space-3); break-inside: avoid; page-break-inside: avoid; }
+.sheet-q { margin: 0 0 var(--space-1); overflow-wrap: anywhere; }
+.sheet-clues { margin: 0 0 var(--space-1); padding-left: 1.6em; }
+.sheet-choices, .sheet-left { list-style: none; margin: 0; padding-left: 1.2em; }
+.sheet-choices li, .sheet-left li { margin: 2px 0; overflow-wrap: anywhere; }
+.sheet-hint { font-style: italic; margin: var(--space-1) 0 0; }
+.sheet-line { border-bottom: 1px solid #888; height: 1.8em; margin-left: 1.2em; }
+.key-list li { margin: 0 0 var(--space-1); overflow-wrap: anywhere; }
+
+@media print {
+  @page { margin: 15mm; }
+  html, body, .shell, .main { background: #fff !important; color: #000 !important; }
+  .no-print, .no-print * { display: none !important; }
+  .main { padding: 0 !important; max-width: none !important; }
+  .print-area { margin: 0; }
+  .print-area .paper + .paper { margin-top: 0; }
+  .paper { border: 0; border-radius: 0; padding: 0; font-size: 12pt; }
+  .answer-key { break-before: page; page-break-before: always; }
+  .toast { display: none !important; }
+}
