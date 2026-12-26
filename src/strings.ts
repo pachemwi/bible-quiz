@@ -43,6 +43,34 @@ export const en = {
   addIntro: 'Add your own questions one at a time or paste many at once.',
   resultsIntro: 'Scores and topics to revise.',
 
+  // Results (Stage 6, spec section 10)
+  resultsNoneTitle: 'No results yet',
+  resultsNoneBody: 'Finish a Practice, a Speed round or a team game, and the scores and topics to revise show here.',
+  resultsName: 'Show results for',
+  resultsEveryone: 'Everyone',
+  topicsTitle: 'Topics to revise',
+  topicsIntro: 'Right answers out of questions asked, weakest topic first.',
+  topicsNone: 'No topics yet. Topics are counted when answers are marked right or wrong.',
+  topicScore: '{right} out of {asked}',
+  topicsAllRight: 'Every topic answered all right. Well done!',
+  practiseTitle: 'Practise',
+  practiseWeak: 'Practise the weakest topic: {topic}',
+  practiseWrong: 'Practise the {n} questions answered wrongly',
+  practiseWrong_one: 'Practise the 1 question answered wrongly',
+  noWrong: 'No questions answered wrongly. A question goes on this list when it is answered wrongly, and comes off when it is answered right.',
+  wrongForEveryone: 'The wrong answers list is shared by everyone who plays on this phone.',
+  scoresTitle: 'Scores',
+  rightOutOf: '{right} out of {total}',
+  winnerMark: 'Winner',
+  deleteResult: 'Delete',
+  confirmDeleteResult: 'Delete this result? This cannot be undone.',
+  deleteAll: 'Delete all results',
+  deleteAllFor: 'Delete all results for {name}',
+  confirmDeleteAll: 'Delete all {n} results? This cannot be undone.',
+  confirmDeleteAll_one: 'Delete the 1 result? This cannot be undone.',
+  confirmDeleteAllFor: 'Delete all {n} results for {name}? This cannot be undone.',
+  confirmDeleteAllFor_one: 'Delete the 1 result for {name}? This cannot be undone.',
+
   // Settings
   settingsBackupTitle: 'Backup and restore',
   settingsBackupBody: 'A backup saves your own questions, quizzes, favourites, results and settings to a file. Restore adds them back without deleting anything already on this phone.',
@@ -128,6 +156,7 @@ export const en = {
   allRight: 'Well done! You got every question right.',
   playAgain: 'Practise again',
   backHome: 'Back to Play',
+  backResults: 'Back to Results',
   noSession: 'This game has ended.',
 
   // Flash cards

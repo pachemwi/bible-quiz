@@ -9,6 +9,7 @@
 // it to keep the newest copy of each item (spec section 14.4–14.5).
 import Dexie, { type EntityTable } from 'dexie';
 import type { Question } from '../bank/types';
+import type { TopicScores } from '../engine/results';
 
 export interface OwnQuestion extends Question {
   updatedAt: number;
@@ -44,7 +45,7 @@ export interface Result {
   player_name?: string;
   right?: number;
   total?: number;
-  topic_scores?: Record<string, { right: number; asked: number }>;
+  topic_scores?: TopicScores;
   teams?: TeamScore[];
   updatedAt: number;
 }

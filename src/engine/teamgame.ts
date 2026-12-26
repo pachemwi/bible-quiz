@@ -3,6 +3,7 @@
 // can be saved after every action and resumed (spec section 15.5).
 import type { Question } from '../bank/types.ts';
 import type { Prepared } from './prepare.ts';
+import { addOutcome, type Outcome } from './results.ts';
 
 export interface Team {
   name: string;
@@ -39,6 +40,8 @@ export interface TeamCore {
   nextStarter: number;
   turn?: Turn;
   asked: string[];
+  /** Questions judged right or wrong, for Topics to revise (spec 10.3). Optional: older saved games lack it. */
+  outcomes?: Outcome[];
 }
 
 const MAX_UNDO = 100;
@@ -143,8 +146,22 @@ export const toggleChoices = (core: TeamCore): TeamCore =>
 
 /** After the answer is shown: the turn moves to the next team for the next question. */
 export function endTurn(core: TeamCore): TeamCore {
-  if (!core.turn) return core;
-  return { ...core, turn: undefined, nextStarter: (core.turn.starter + 1) % core.teams.length };
+  const t = core.turn;
+  if (!t) return core;
+  const right = turnOutcome(t);
+  const outcomes = right === undefined ? core.outcomes : addOutcome(core.outcomes, { id: t.p.q.id, topics: t.p.q.topics, right });
+  return { ...core, turn: undefined, outcomes, nextStarter: (t.starter + 1) % core.teams.length };
+}
+
+/**
+ * Was the question answered right? True when a team got it, false when at least one
+ * team tried and none got it, undefined when it was not judged (the answer was simply
+ * shown, or a Rapid fire list, which has no right or wrong).
+ */
+export function turnOutcome(t: Turn): boolean | undefined {
+  if (t.rapid) return undefined;
+  if (t.winner !== undefined) return true;
+  return t.tried.length > 0 ? false : undefined;
 }
 
 // ---------- Rapid fire (spec 4 type 10, 5.2 round 5, 9.3) ----------

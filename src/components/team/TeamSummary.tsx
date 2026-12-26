@@ -3,6 +3,7 @@
 import { useEffect } from 'preact/hooks';
 import { t } from '../../strings';
 import { standings, type TeamCore } from '../../engine/teamgame';
+import { topicScoresOf } from '../../engine/results';
 import { db, newId } from '../../db/db';
 
 export function TeamSummary({ core, mode, saved, onSaved, onAgain, onExit }: { core: TeamCore; mode: string; saved?: boolean; onSaved: () => void; onAgain: () => void; onExit: () => void }) {
@@ -12,7 +13,7 @@ export function TeamSummary({ core, mode, saved, onSaved, onAgain, onExit }: { c
     if (saved) return;
     const now = Date.now();
     void db.results
-      .add({ id: newId('R'), played_at: now, mode, teams: core.teams.map((x) => ({ ...x })), updatedAt: now })
+      .add({ id: newId('R'), played_at: now, mode, teams: core.teams.map((x) => ({ ...x })), topic_scores: topicScoresOf(core.outcomes ?? []), updatedAt: now })
       .catch(() => {})
       .finally(onSaved);
   }, []);

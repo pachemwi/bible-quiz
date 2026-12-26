@@ -9,6 +9,7 @@ import { PICTURE_ALT, pictureUrl } from '../bank/pictures';
 import { db, newId } from '../db/db';
 import { updateMarks } from '../db/marks';
 import { markAsked } from '../db/actions';
+import { addOutcome, topicScoresOf } from '../engine/results';
 import type { CornersState, GameState, SpeedState } from './session';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
@@ -126,7 +127,7 @@ export function SpeedGame({
     if (!game.finished || game.saved) return;
     const ts = Date.now();
     void (async () => {
-      await db.results.add({ id: newId('R'), played_at: ts, mode: 'speed', player_name: playerName, right: game.right, total: game.attempted, updatedAt: ts }).catch(() => {});
+      await db.results.add({ id: newId('R'), played_at: ts, mode: 'speed', player_name: playerName, right: game.right, total: game.attempted, topic_scores: topicScoresOf(game.outcomes ?? []), updatedAt: ts }).catch(() => {});
       setGame({ ...game, saved: true });
     })();
   }, [game.finished]);
@@ -177,6 +178,7 @@ export function SpeedGame({
       right: game.right + (correct ? 1 : 0),
       attempted: game.attempted + 1,
       wrongIds: correct ? game.wrongIds : [...game.wrongIds, p.q.id],
+      outcomes: addOutcome(game.outcomes, { id: p.q.id, topics: p.q.topics, right: correct }),
       last: { correct, answer: p.q.answer },
     });
   };

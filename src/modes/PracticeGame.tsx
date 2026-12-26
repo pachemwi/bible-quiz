@@ -8,6 +8,7 @@ import { QuestionView, type AnswerInfo } from '../components/question/QuestionVi
 import { AnswerDisplay } from '../components/question/AnswerDisplay';
 import { db, newId } from '../db/db';
 import { updateMarks } from '../db/marks';
+import { topicScoresOf } from '../engine/results';
 import type { Session } from './session';
 
 interface Outcome {
@@ -38,14 +39,7 @@ export function PracticeGame({ session, pool, onRestart, onExit }: { session: Se
     setFinished(true);
     if (saved.current) return;
     saved.current = true;
-    const topic_scores: Record<string, { right: number; asked: number }> = {};
-    for (const o of outcomes) {
-      for (const tp of o.q.topics) {
-        const s = (topic_scores[tp] ??= { right: 0, asked: 0 });
-        s.asked++;
-        if (o.correct) s.right++;
-      }
-    }
+    const topic_scores = topicScoresOf(outcomes.map((o) => ({ id: o.q.id, topics: o.q.topics, right: o.correct })));
     const now = Date.now();
     await db.results
       .add({ id: newId('R'), played_at: now, mode: 'practice', player_name: session.playerName, right, total: outcomes.length, topic_scores, updatedAt: now })
@@ -78,7 +72,7 @@ export function PracticeGame({ session, pool, onRestart, onExit }: { session: Se
           <div class="stack">
             <button onClick={onRestart}>{t('playAgain')}</button>
             <button class="secondary" onClick={onExit}>
-              {t('backHome')}
+              {session.from === 'results' ? t('backResults') : t('backHome')}
             </button>
           </div>
         </section>

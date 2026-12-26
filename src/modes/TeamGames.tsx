@@ -6,7 +6,8 @@ import type { Question, TopicCode } from '../bank/types';
 import { TOPIC_CODES } from '../bank/types';
 import { TOPIC_NAMES, TOPIC_SHORT } from '../bank/topics';
 import { prepare } from '../engine/prepare';
-import { startTurn, endTurn, type TeamCore } from '../engine/teamgame';
+import { startTurn, endTurn, turnOutcome, type TeamCore } from '../engine/teamgame';
+import { updateMarks } from '../db/marks';
 import { buildBoard, wheelSegments, questionForSegment } from '../engine/gamesetup';
 import { Scoreboard } from '../components/team/Scoreboard';
 import { TeamTurn } from '../components/team/TeamTurn';
@@ -23,6 +24,14 @@ export interface TeamGameProps<S extends GameState> {
 }
 
 const reduceMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+
+// Ends the turn and keeps the wrong-answers list up to date (spec 10.4): a question
+// no team got goes on the list, and one a team got comes off it.
+function closeTurn(core: TeamCore): TeamCore {
+  const right = core.turn && turnOutcome(core.turn);
+  if (core.turn && right !== undefined) void updateMarks([{ id: core.turn.p.q.id, patch: { wrong: !right } }]).catch(() => {});
+  return endTurn(core);
+}
 
 function Frame({ core, update, children, sub }: { core: TeamCore; update: (c: TeamCore) => void; children: preact.ComponentChildren; sub?: string }) {
   return (
@@ -50,7 +59,7 @@ export function TeamBattle(props: TeamGameProps<TeamBattleState>) {
   const update = (core: TeamCore) => setGame({ ...game, core });
   const last = game.index + 1 >= game.queue.length;
   const next = () => {
-    const ended = endTurn(game.core);
+    const ended = closeTurn(game.core);
     if (last) return setGame({ ...game, core: ended, finished: true });
     const index = game.index + 1;
     setGame({ ...game, index, core: startTurn(ended, prepare(game.queue[index], pool)) });
@@ -102,7 +111,7 @@ export function RoundsGame(props: TeamGameProps<RoundsState>) {
 
   const lastQ = game.i + 1 >= qs.length;
   const next = () => {
-    const ended = endTurn(game.core);
+    const ended = closeTurn(game.core);
     if (lastQ) return goToNextRound(ended);
     const i = game.i + 1;
     setGame({ ...game, i, core: startTurn(ended, prepare(qs[i], pool), round.points) });
@@ -155,7 +164,7 @@ export function BoardGame(props: TeamGameProps<BoardState>) {
   if (game.phase === 'play' && game.core.turn && game.cell !== undefined) {
     const next = () => {
       const cells = game.cells.map((c, i) => (i === game.cell ? { ...c, used: true } : c));
-      const core = endTurn(game.core);
+      const core = closeTurn(game.core);
       const done = !cells.some((c) => c.qid && !c.used);
       setGame({ ...game, cells, core, phase: 'pick', cell: undefined, finished: done });
     };
@@ -216,7 +225,7 @@ export function WheelGame(props: TeamGameProps<WheelState>) {
 
   if (game.phase === 'play' && game.core.turn) {
     const last = game.played + 1 >= game.limit;
-    const next = () => setGame({ ...game, core: endTurn(game.core), played: game.played + 1, phase: 'spin', landed: undefined, finished: last });
+    const next = () => setGame({ ...game, core: closeTurn(game.core), played: game.played + 1, phase: 'spin', landed: undefined, finished: last });
     return (
       <Frame core={game.core} update={update} sub={sub}>
         <TeamTurn core={game.core} update={update} seconds={seconds} onNext={next} nextLabel={last ? t('seeResults') : t('nextQuestion')} />

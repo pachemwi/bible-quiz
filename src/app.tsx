@@ -12,7 +12,7 @@ import { GameScreen } from './screens/GameScreen';
 import { SettingsScreen } from './screens/SettingsScreen';
 import { BankScreen } from './screens/BankScreen';
 import { AddScreen } from './screens/AddScreen';
-import { ResultsScreen } from './screens/Placeholders';
+import { ResultsScreen } from './screens/ResultsScreen';
 import type { GameState, Session } from './modes/session';
 import { createSession } from './modes/create';
 import { DEFAULT_FILTERS, type Filters } from './engine/filter';
@@ -85,6 +85,14 @@ export function App() {
     if (route === 'game' && !session) navigate('play', true);
   }, [route, session]);
 
+  // Leaving the game in any way (including the phone's Back button) picks up the
+  // asked and wrong marks it saved, so Results and the wrong list are up to date.
+  const lastRoute = useRef(route);
+  useEffect(() => {
+    if (lastRoute.current === 'game' && route !== 'game') void refresh();
+    lastRoute.current = route;
+  }, [route, refresh]);
+
   // Team games are saved after every action, so nothing is lost (spec 15.5).
   const persist = (s: Session | null) => {
     if (s?.game && !s.game.finished) void db.game.put({ id: 'current', state: s, updatedAt: Date.now() }).catch(() => {});
@@ -105,15 +113,16 @@ export function App() {
     });
   };
   const end = () => {
+    const back = session?.from ?? 'play';
     setSession(null);
     persist(null);
     void refresh(); // pick up asked / wrong marks from the game
-    navigate('play', true);
+    navigate(back, true);
   };
   const restart = async () => {
     if (!session) return;
     const marks = new Map((await db.marks.toArray()).map((m) => [m.id, m]));
-    const next = await createSession(session.mode, { all: data.questions, marks, quizzes: data.quizzes, filters: session.filters, playerName: session.playerName });
+    const next = { ...(await createSession(session.mode, { all: data.questions, marks, quizzes: data.quizzes, filters: session.filters, playerName: session.playerName })), from: session.from };
     setSession(next);
     persist(next);
   };
@@ -150,7 +159,7 @@ export function App() {
           />
         )}
         {route === 'add' && <AddScreen data={data} editId={param} onChanged={refresh} />}
-        {route === 'results' && <ResultsScreen />}
+        {route === 'results' && <ResultsScreen data={data} playFilters={filters} onStart={start} />}
         {route === 'settings' && <SettingsScreen bank={bank} persisted={persisted} onDataChanged={refresh} />}
         {route === 'game' && <GameScreen session={session} pool={data.questions} onEnd={end} onRestart={restart} setGame={setGame} />}
       </main>

@@ -471,3 +471,17 @@ button.board-cell:disabled { opacity: 1; }
 .wheel-wrap { overflow: hidden; padding-top: 22px; }
 .wheel-pointer { top: 0; }
 .board-head { font-size: 0.72rem; overflow-wrap: normal; word-break: normal; hyphens: manual; }
+
+/* ---------- Results (Stage 6) ---------- */
+label.first { margin-top: 0; }
+.topic-list { list-style: none; margin: var(--space-2) 0 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-2); }
+.topic-score { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.meter { height: 8px; border-radius: 4px; background: var(--c-border); overflow: hidden; margin-top: 4px; }
+.meter span { display: block; height: 100%; border-radius: 4px; background: var(--c-right); }
+.meter.low span { background: var(--c-wrong); }
+.meter.mid span { background: var(--c-primary); }
+.result-list { list-style: none; margin: 0 0 var(--space-3); padding: 0; }
+.result-list li { border-top: 1px solid var(--c-border); padding: var(--space-2) 0; }
+.result-list li:first-child { border-top: 0; }
+.result-list p { margin: var(--space-1) 0; overflow-wrap: anywhere; }
+button.link-btn { background: none; border: 0; color: var(--c-primary); text-decoration: underline; padding: 0; min-height: 44px; font-weight: 600; }

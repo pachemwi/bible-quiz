@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import { t, TYPE_NAMES, type StringKey } from '../strings';
 import { backupIsDue, saveBackupFile, snoozeBackupReminder } from '../db/backup';
 import type { AppData, BankState } from '../app';
-import type { Session, SessionMode } from '../modes/session';
+import { MODE_TITLES, type Session, type SessionMode } from '../modes/session';
 import { ChooseQuestions } from '../components/ChooseQuestions';
 import { matching, type Filters } from '../engine/filter';
 import { createSession, usableCount } from '../modes/create';
@@ -10,10 +10,6 @@ import { useSetting } from '../settings';
 import { DEFAULT_ROUNDS, type Round } from '../engine/gamesetup';
 import { QUESTION_TYPES, type QuestionType } from '../bank/types';
 
-const MODE_TITLES: Record<SessionMode, StringKey> = {
-  practice: 'practiceTitle', flash: 'flashTitle', team: 'teamTitle', rounds: 'roundsTitle',
-  board: 'boardTitle', wheel: 'wheelTitle', corners: 'cornersTitle', speed: 'speedTitle',
-};
 
 export function PlayScreen({
   bank,

@@ -7,6 +7,8 @@ import type { Filters } from '../engine/filter';
 import type { TeamCore } from '../engine/teamgame';
 import type { Cell, Round, WheelBy } from '../engine/gamesetup';
 import type { Prepared } from '../engine/prepare';
+import type { Outcome } from '../engine/results';
+import type { StringKey } from '../strings';
 
 export type SessionMode = Extract<Mode, 'practice' | 'flash' | 'team' | 'rounds' | 'board' | 'wheel' | 'corners' | 'speed'>;
 
@@ -18,6 +20,8 @@ export interface Session {
   // The choices used, so "Practise again" can pick a fresh set.
   filters: Filters;
   game?: GameState;
+  /** Where to go when the game ends: the Results screen for practice started there. */
+  from?: 'results';
 }
 
 export type GameState = TeamBattleState | RoundsState | BoardState | WheelState | CornersState | SpeedState;
@@ -83,8 +87,14 @@ export interface SpeedState extends Finished {
   attempted: number;
   skipped: number;
   wrongIds: string[];
+  outcomes?: Outcome[]; // for Topics to revise (spec 10.3)
   endsAt?: number; // set when the minute starts
   last?: { correct: boolean; answer: string };
 }
 
 export const TEAM_MODES: SessionMode[] = ['team', 'rounds', 'board', 'wheel'];
+
+export const MODE_TITLES: Record<SessionMode, StringKey> = {
+  practice: 'practiceTitle', flash: 'flashTitle', team: 'teamTitle', rounds: 'roundsTitle',
+  board: 'boardTitle', wheel: 'wheelTitle', corners: 'cornersTitle', speed: 'speedTitle',
+};
