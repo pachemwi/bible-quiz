@@ -1,0 +1,68 @@
+Bible Quiz Bank build report — bank version 1, 2026-12-26
+
+Questions: 504 (expected 504)
+Passages with WEB text: 451
+
+By type:
+  mc       139   expected 139
+  who       46   expected 46
+  dyk       34   expected 34
+  tf        36   expected 36
+  whoami    25   expected 25
+  fill      34   expected 34
+  where     22   expected 22
+  order     15   expected 15
+  match     14   expected 14
+  rapid     13   expected 13
+  riddle    16   expected 16
+  find      18   expected 18
+  book      20   expected 20
+  short     19   expected 19
+  pic       14   expected 14
+  odd       15   expected 15
+  num       24   expected 24
+
+By topic:
+  cr        17   expected 17
+  ch       132   expected 132
+  pl        53   expected 53
+  mi        49   expected 49
+  pa        17   expected 17
+  je       103   expected 103
+  di        39   expected 39
+  pr        58   expected 58
+  kj        66   expected 66
+  wo        55   expected 55
+  ki        31   expected 31
+  ps        21   expected 21
+  bp        25   expected 25
+  cl        72   expected 72
+  pf        42   expected 42
+  hs        22   expected 22
+  sa        35   expected 35
+  mv        45   expected 45
+  gk        48   expected 48
+
+By testament:
+  OT 245, NT 259
+
+By section:
+  Law                97
+  History            83
+  Poetry and Wisdom  26
+  Major Prophets     24
+  Minor Prophets     15
+  Gospels            148
+  Acts               45
+  Letters            59
+  Revelation         7
+
+Answer is the longest choice in 106 of 358 choice questions (30%). With 4 choices, about 25% is expected by chance.
+
+ERRORS (0):
+  none
+
+WARNINGS (3):
+  QB0285: reference "Numbers 13:2 to 15" covers 14 verses
+  QB0380: reference "Exodus 20:3 to 17" covers 15 verses
+  QB0479: reference "Acts 10:24 to 44" covers 21 verses

@@ -1,0 +1,4 @@
+{
+  "_note": "Number values for Bible numbers choices written in words, so the app can show them in ascending order (spec section 4, rule 1). Choices written as digits (with or without commas) need no entry.",
+  "QB0286": { "Seventy times seven": 490, "Seven": 7, "Seven times twelve": 84, "Forty": 40 }
+}

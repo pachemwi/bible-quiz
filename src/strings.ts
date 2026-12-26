@@ -9,6 +9,9 @@ export const en = {
   storageKept: 'Your questions and results will be kept on this phone.',
   storageNotKept: 'This phone may clear app data when space is low. Use Backup often.',
   updateNow: 'A new version is ready. Update now',
+  bankLoaded: 'questions ready, with',
+  passagesLoaded: 'Bible passages to read (WEB).',
+  bankFailed: 'The questions could not be loaded.',
 } as const;
 
 export type StringKey = keyof typeof en;

@@ -1,0 +1,504 @@
+QB0001 | mc | 1 | 4 | What did God create on the first day? | Light | The sun;Animals;Plants | Genesis 1:3 | The sun and moon came on the fourth day. | cr | 
+QB0002 | mc | 1 | 4 | From what did God form the first man? | The dust of the ground | A rib;Water;Clay from a river | Genesis 2:7 |  | cr | 
+QB0003 | mc | 1 | 4 | Who built the ark? | Noah | Moses;Abraham;Shem | Genesis 6:13 |  | ch | 
+QB0004 | mc | 1 | 4 | What sign did God give Noah for His covenant? | A rainbow | A star;A dove;A burning lamp | Genesis 9:13 |  | bp,ch | 
+QB0005 | mc | 2 | 10 | Which bird did Noah send out first? | A raven | A dove;An eagle;A sparrow | Genesis 8:7 | The dove went out after the raven. | ch | 
+QB0006 | mc | 1 | 4 | What did Jacob give to Joseph because he loved him more than his brothers? | A tunic of many colors | A gold ring;A flock of sheep;A silver cup | Genesis 37:3 |  | ch | 
+QB0007 | mc | 2 | 10 | What did Esau sell for bread and stew? | His birthright | His blessing;His flock;His land | Genesis 25:33 |  | gk | 
+QB0008 | mc | 2 | 10 | What was Lot's wife turned into? | A pillar of salt | A stone;Dust;A pillar of fire | Genesis 19:26 |  | wo | 
+QB0009 | mc | 2 | 10 | What new name did God give to Jacob? | Israel | Judah;Abraham;Joseph | Genesis 32:28 |  | ch | 
+QB0010 | mc | 3 | 13 | How old was Abraham when Isaac was born? | 100 | 75;90;120 | Genesis 21:5 |  | ch | 
+QB0011 | mc | 3 | 13 | Who was the mother of Joseph and Benjamin? | Rachel | Leah;Rebekah;Bilhah | Genesis 35:24 |  | wo,ch | 
+QB0012 | mc | 1 | 4 | Where did Moses' mother hide him? | In an ark of bulrushes by the river | In a well;In a cave;In the palace | Exodus 2:3 |  | pr,pl | 
+QB0013 | mc | 1 | 4 | How did God first speak to Moses on the mountain of Horeb? | From a burning bush | In a dream;Through an angel at a well;From a whirlwind | Exodus 3:2 |  | mi,pr | 
+QB0014 | mc | 2 | 10 | What was the first plague on Egypt? | Water became blood | Frogs;Darkness;Locusts | Exodus 7:20 |  | mi,pl | 
+QB0015 | mc | 2 | 10 | What was the last plague on Egypt? | Death of the firstborn | Darkness;Hail;Boils | Exodus 12:29 |  | mi,pl | 
+QB0016 | mc | 1 | 4 | What food did God send from heaven for Israel in the wilderness? | Manna | Figs;Barley cakes;Fish | Exodus 16:31 |  | mi | 
+QB0017 | mc | 2 | 10 | What idol did Aaron make while Moses was on the mountain? | A golden calf | A bronze serpent;A silver lion;A wooden pole | Exodus 32:4 |  | pr | 
+QB0018 | mc | 3 | 13 | Which tribe was set apart to serve at the tabernacle? | Levi | Judah;Benjamin;Dan | Numbers 1:50 |  | gk | 
+QB0019 | mc | 2 | 10 | Who led Israel after Moses died? | Joshua | Caleb;Aaron;Gideon | Joshua 1:1 to 2 |  | pr,ch | 
+QB0020 | mc | 2 | 10 | Who hid the two spies in Jericho? | Rahab | Deborah;Ruth;Jael | Joshua 2:1 |  | wo,pl,ch | 
+QB0021 | mc | 2 | 10 | What did Gideon put on the ground to ask God for a sign? | A fleece of wool | A staff;A stone;A sword | Judges 6:37 |  | mi,kj | 
+QB0022 | mc | 2 | 10 | Which judge of Israel was a prophetess? | Deborah | Jael;Hannah;Miriam | Judges 4:4 |  | pr,kj,wo | 
+QB0023 | mc | 1 | 4 | What was the secret of Samson's strength? | His hair had never been cut | He ate honey;He wore special armour;He carried a rod | Judges 16:17 | His long hair was the sign of his Nazirite vow to God. | kj,ch | 
+QB0024 | mc | 1 | 4 | What weapon did David use against Goliath? | A sling and a stone | A bow and arrow;A spear;A trumpet | 1 Samuel 17:50 |  | kj | 
+QB0025 | mc | 1 | 4 | Who was the first king of Israel? | Saul | David;Solomon;Samuel | 1 Samuel 10:21 to 24 |  | kj,ch | 
+QB0026 | mc | 2 | 10 | Who was David's close friend, the son of Saul? | Jonathan | Joab;Abner;Absalom | 1 Samuel 18:1 |  | kj,ch | 
+QB0027 | mc | 2 | 10 | What did Solomon ask God for? | An understanding heart | Riches;Long life;Victory over enemies | 1 Kings 3:9 |  | kj | 
+QB0028 | mc | 2 | 10 | Which birds brought food to Elijah? | Ravens | Doves;Eagles;Quails | 1 Kings 17:6 |  | pr,kj | 
+QB0029 | mc | 2 | 10 | How was Elijah taken up into heaven? | By a whirlwind | By a cloud;On a ladder;On an eagle | 2 Kings 2:11 | The chariot of fire separated Elijah and Elisha; the whirlwind took him up. | mi,pr,kj | 
+QB0030 | mc | 3 | 13 | In which river was Naaman healed of leprosy? | Jordan | Nile;Abanah;Euphrates | 2 Kings 5:14 |  | mi,kj,pl | 
+QB0031 | mc | 3 | 13 | How old was Josiah when he became king? | Eight | Twelve;Seven;Sixteen | 2 Kings 22:1 |  | kj,ki | 
+QB0032 | mc | 2 | 10 | What did Nehemiah go to Jerusalem to rebuild? | The wall | The temple;The palace;The marketplace | Nehemiah 2:17 |  | gk | 
+QB0033 | mc | 2 | 10 | Which queen saved her people from Haman's plot? | Esther | Vashti;Jezebel;Bathsheba | Esther 7:3 |  | wo | 
+QB0034 | mc | 1 | 4 | Which prophet was thrown into the den of lions? | Daniel | Jeremiah;Elijah;Jonah | Daniel 6:16 |  | pr | 
+QB0035 | mc | 1 | 4 | To which city did God send Jonah? | Nineveh | Tarshish;Babylon;Jericho | Jonah 1:2 |  | pr,pl | 
+QB0036 | mc | 3 | 13 | Which prophet saw a valley of dry bones? | Ezekiel | Isaiah;Jeremiah;Hosea | Ezekiel 37:1 |  | pr | 
+QB0037 | mc | 3 | 13 | Which prophet foretold that the ruler would come from Bethlehem? | Micah | Amos;Joel;Haggai | Micah 5:2 |  | pr,pl | 
+QB0038 | mc | 1 | 4 | In which town was Jesus born? | Bethlehem | Nazareth;Jerusalem;Capernaum | Matthew 2:1 |  | je,pl | 
+QB0039 | mc | 1 | 4 | Which angel told Mary that she would have a son? | Gabriel | Michael;Raphael;The angel is not named | Luke 1:26 |  | je,wo | 
+QB0040 | mc | 1 | 4 | What did the wise men follow? | A star | A cloud;An angel;A shepherd | Matthew 2:9 |  | je | 
+QB0041 | mc | 1 | 4 | Who baptised Jesus? | John the Baptist | Peter;Andrew;James | Matthew 3:13 |  | je | 
+QB0042 | mc | 2 | 10 | What was Matthew's work before he followed Jesus? | Tax collector | Fisherman;Tentmaker;Carpenter | Matthew 9:9 |  | je,di | 
+QB0043 | mc | 1 | 4 | What was the first miracle of Jesus in the Gospel of John? | Turning water into wine | Walking on water;Healing a blind man;Feeding the 5,000 | John 2:11 |  | mi,je | 
+QB0044 | mc | 2 | 10 | Whom did Jesus raise after he had been in the tomb four days? | Lazarus | Jairus;Eutychus;Bartimaeus | John 11:17 |  | je | 
+QB0045 | mc | 1 | 4 | Who climbed a sycamore tree to see Jesus? | Zacchaeus | Nicodemus;Bartimaeus;Nathanael | Luke 19:2 to 4 |  | je,ch | 
+QB0046 | mc | 1 | 4 | Which disciple walked on the water towards Jesus? | Peter | John;Thomas;James | Matthew 14:29 |  | mi,je,di | 
+QB0047 | mc | 1 | 4 | Which disciple betrayed Jesus? | Judas Iscariot | Peter;Thomas;Philip | Matthew 26:14 to 16 |  | je,di | 
+QB0048 | mc | 2 | 10 | Who was released instead of Jesus? | Barabbas | Barnabas;Bartimaeus;Simon of Cyrene | Matthew 27:26 |  | je,ch | 
+QB0049 | mc | 2 | 10 | Who was made to carry the cross of Jesus? | Simon of Cyrene | Joseph of Arimathea;Nicodemus;Barabbas | Luke 23:26 |  | je,sa,ch | 
+QB0050 | mc | 2 | 10 | Who gave his own new tomb for the body of Jesus? | Joseph of Arimathea | Nicodemus;Lazarus;Simon of Cyrene | Matthew 27:57 to 60 |  | je,ch | 
+QB0051 | mc | 2 | 10 | Who took the place of Judas among the twelve? | Matthias | Barnabas;Silas;Paul | Acts 1:26 |  | di,ch | 
+QB0052 | mc | 2 | 10 | On which day did the Holy Spirit come upon the disciples with tongues as of fire? | Pentecost | Passover;The Sabbath;The Day of Atonement | Acts 2:1 to 4 |  | di,hs | 
+QB0053 | mc | 2 | 10 | What was Paul travelling to do when he met Jesus on the road to Damascus? | Arrest the disciples | Buy tents;Visit his family;Preach the gospel | Acts 9:1 to 3 |  | di,ch | 
+QB0054 | mc | 3 | 13 | Where were the disciples first called Christians? | Antioch | Jerusalem;Rome;Ephesus | Acts 11:26 |  | di,pl | 
+QB0055 | mc | 3 | 13 | What trade did Paul share with Aquila and Priscilla? | Tentmaking | Fishing;Carpentry;Pottery | Acts 18:3 |  | ch | 
+QB0056 | mc | 3 | 13 | On which island was Paul bitten by a viper? | Malta | Cyprus;Crete;Patmos | Acts 28:1 to 3 |  | pl,ch | 
+QB0057 | mc | 2 | 10 | Which of these is a fruit of the Spirit? | Longsuffering | Wealth;Fame;Eloquence | Galatians 5:22 to 23 |  | cl,hs | 
+QB0058 | mc | 2 | 10 | In the armor of God, what is the sword of the Spirit? | The word of God | Faith;Prayer;Salvation | Ephesians 6:17 |  | cl,hs | 
+QB0059 | mc | 2 | 10 | In the armor of God, what is the shield? | Faith | Righteousness;Truth;Peace | Ephesians 6:16 |  | cl | 
+QB0060 | mc | 3 | 13 | On which island was John when he received the Revelation? | Patmos | Malta;Cyprus;Crete | Revelation 1:9 |  | pl | 
+QB0061 | who | 1 | 7 | "Am I my brother's keeper?" | Cain | Esau;Adam;Joseph | Genesis 4:9 | He said this to God after killing Abel. | ch | 
+QB0062 | who | 2 | 10 | "The woman whom You gave to be with me, she gave me of the tree, and I ate." | Adam | Noah;Cain;Abraham | Genesis 3:12 |  | wo,ch | 
+QB0063 | who | 1 | 7 | "You will not surely die." | The serpent | Adam;Cain;Pharaoh | Genesis 3:4 |  | ch | 
+QB0064 | who | 2 | 10 | "My son, God will provide for Himself the lamb for a burnt offering." | Abraham | Noah;Moses;Isaac | Genesis 22:8 | Spoken to Isaac on the way up the mountain. | ch | 
+QB0065 | who | 1 | 7 | "But as for you, you meant evil against me; but God meant it for good." | Joseph | David;Job;Moses | Genesis 50:20 | Spoken to his brothers in Egypt. | cl,pl,ch | 
+QB0066 | who | 2 | 10 | "I am slow of speech and slow of tongue." | Moses | Jeremiah;Gideon;Aaron | Exodus 4:10 |  | pr,ch | 
+QB0067 | who | 2 | 10 | "Who is the LORD, that I should obey His voice to let Israel go?" | Pharaoh | Goliath;Nebuchadnezzar;Balaam | Exodus 5:2 |  | kj,ch | 
+QB0068 | who | 2 | 10 | "Let us go up at once and take possession, for we are well able to overcome it." | Caleb | Moses;Aaron;Gideon | Numbers 13:30 |  | ch | 
+QB0069 | who | 1 | 7 | "But as for me and my house, we will serve the LORD." | Joshua | Moses;Caleb;Samuel | Joshua 24:15 |  | ch | 
+QB0070 | who | 3 | 13 | "Indeed my clan is the weakest in Manasseh, and I am the least in my father's house." | Gideon | Saul;David;Samson | Judges 6:15 |  | kj,ch | 
+QB0071 | who | 1 | 7 | "Your people shall be my people, and your God, my God." | Ruth | Naomi;Esther;Rahab | Ruth 1:16 | Spoken to Naomi, her mother in law. | wo,ch | 
+QB0072 | who | 2 | 10 | "For this child I prayed." | Hannah | Sarah;Elizabeth;Rachel | 1 Samuel 1:27 | The child was Samuel. | kj,wo,ki,pf | 
+QB0073 | who | 1 | 7 | "Speak, for Your servant hears." | Samuel | Eli;David;Elisha | 1 Samuel 3:10 |  | kj,ch | 
+QB0074 | who | 1 | 7 | "But I come to you in the name of the LORD of hosts, the God of the armies of Israel." | David | Saul;Joshua;Jonathan | 1 Samuel 17:45 | Spoken to Goliath. | kj,ch | 
+QB0075 | who | 3 | 13 | "You are the man!" | Nathan | Samuel;Elijah;Joab | 2 Samuel 12:7 | Nathan was confronting King David about his sin. | pr,kj,ch | 
+QB0076 | who | 2 | 10 | "How long will you falter between two opinions?" | Elijah | Elisha;Joshua;Isaiah | 1 Kings 18:21 | Spoken to Israel on Mount Carmel. | pr,kj,ch | 
+QB0077 | who | 3 | 13 | "Please let a double portion of your spirit be upon me." | Elisha | Elijah;Joshua;Timothy | 2 Kings 2:9 |  | pr,kj,ch | 
+QB0078 | who | 2 | 10 | "Yet who knows whether you have come to the kingdom for such a time as this?" | Mordecai | Haman;Nehemiah;Ezra | Esther 4:14 |  | ch | 
+QB0079 | who | 1 | 7 | "And if I perish, I perish!" | Esther | Ruth;Deborah;Rahab | Esther 4:16 |  | wo,ch | 
+QB0080 | who | 2 | 10 | "The LORD gave, and the LORD has taken away; blessed be the name of the LORD." | Job | David;Jeremiah;Solomon | Job 1:21 |  | ch | 
+QB0081 | who | 3 | 13 | "Do you still hold fast to your integrity? Curse God and die!" | Job's wife | Delilah;Jezebel;Lot's wife | Job 2:9 |  | wo,ch | 
+QB0082 | who | 2 | 10 | "Here am I! Send me." | Isaiah | Jeremiah;Ezekiel;Jonah | Isaiah 6:8 |  | pr,ch | 
+QB0083 | who | 2 | 10 | "Behold, I cannot speak, for I am a youth." | Jeremiah | Samuel;Daniel;Timothy | Jeremiah 1:6 |  | pr,ki,ch | 
+QB0084 | who | 1 | 7 | "My God sent His angel and shut the lions' mouths." | Daniel | David;Samson;Elijah | Daniel 6:22 |  | mi,pr,ch | 
+QB0085 | who | 3 | 13 | "I am a Hebrew; and I fear the LORD, the God of heaven, who made the sea and the dry land." | Jonah | Paul;Joseph;Noah | Jonah 1:9 | Spoken to the sailors during the storm. | pr,ch | 
+QB0086 | who | 2 | 10 | "Where is He who has been born King of the Jews?" | The wise men | The shepherds;Herod;Pilate | Matthew 2:2 |  | je,kj,pl,ch | 
+QB0087 | who | 1 | 7 | "Behold the maidservant of the Lord! Let it be to me according to your word." | Mary, the mother of Jesus | Elizabeth;Anna;Martha | Luke 1:38 |  | je,wo,ch | 
+QB0088 | who | 3 | 13 | "Lord, now You are letting Your servant depart in peace." | Simeon | Zacharias;Joseph;Stephen | Luke 2:29 | He was holding the child Jesus in the temple. | je,ki,ch | 
+QB0089 | who | 1 | 7 | "Behold! The Lamb of God who takes away the sin of the world!" | John the Baptist | Andrew;Peter;Philip | John 1:29 |  | je,sa,ch | 
+QB0090 | who | 1 | 7 | "You are the Christ, the Son of the living God." | Peter | Thomas;John;Philip | Matthew 16:16 |  | je,di,ch | 
+QB0091 | who | 3 | 13 | "Can anything good come out of Nazareth?" | Nathanael | Philip;Nicodemus;Pilate | John 1:46 |  | je,pl,ch | 
+QB0092 | who | 2 | 10 | "How can a man be born when he is old?" | Nicodemus | Zacharias;Thomas;Abraham | John 3:4 |  | je,sa,ch | 
+QB0093 | who | 2 | 10 | "Come, see a Man who told me all things that I ever did." | The woman of Samaria | Mary Magdalene;Martha;Anna | John 4:29 |  | je,wo,ch | 
+QB0094 | who | 2 | 10 | "There is a lad here who has five barley loaves and two small fish." | Andrew | Philip;Judas;Peter | John 6:9 |  | je,di,ki,ch | 
+QB0095 | who | 2 | 10 | "Lord, do You not care that my sister has left me to serve alone?" | Martha | Mary Magdalene;Leah;Elizabeth | Luke 10:40 |  | je,wo,ch | 
+QB0096 | who | 2 | 10 | "Look, Lord, I give half of my goods to the poor." | Zacchaeus | Matthew;The rich young ruler;Barnabas | Luke 19:8 |  | je,ch | 
+QB0097 | who | 2 | 10 | "What are you willing to give me if I deliver Him to you?" | Judas Iscariot | Peter;Barabbas;Caiaphas | Matthew 26:15 |  | je,di,ch | 
+QB0098 | who | 2 | 10 | "What is truth?" | Pilate | Herod;Thomas;Caiaphas | John 18:38 |  | je,ch | 
+QB0099 | who | 2 | 10 | "Lord, remember me when You come into Your kingdom." | The criminal on the cross | Peter;Stephen;Lazarus | Luke 23:42 |  | je,sa,ch | 
+QB0100 | who | 1 | 7 | "My Lord and my God!" | Thomas | Peter;Mary Magdalene;John | John 20:28 |  | je,di,ch | 
+QB0101 | who | 2 | 10 | "Silver and gold I do not have, but what I do have I give you." | Peter | Paul;Barnabas;Philip | Acts 3:6 | Spoken to the lame man at the temple gate. | di,ch | 
+QB0102 | who | 2 | 10 | "Lord, do not charge them with this sin." | Stephen | James;Paul;Silas | Acts 7:60 | He prayed this for the people who were stoning him. | pf,ch | 
+QB0103 | who | 3 | 13 | "See, here is water. What hinders me from being baptized?" | The Ethiopian eunuch | Cornelius;The Philippian jailer;Crispus | Acts 8:36 |  | ch | 
+QB0104 | who | 2 | 10 | "Sirs, what must I do to be saved?" | The Philippian jailer | Cornelius;The Ethiopian eunuch;Agrippa | Acts 16:30 |  | sa,ch | 
+QB0105 | who | 3 | 13 | "You almost persuade me to become a Christian." | King Agrippa | Felix;Festus;Pilate | Acts 26:28 |  | kj,ch | 
+QB0106 | who | 2 | 10 | "I have fought the good fight, I have finished the race, I have kept the faith." | Paul | Peter;Stephen;Timothy | 2 Timothy 4:7 |  | pf,ch | 
+QB0107 | dyk | 2 | 10 | Did you know that a donkey once spoke to its rider? Who was the rider? | Balaam | Balak;Saul;Samson | Numbers 22:28 | The LORD opened the donkey's mouth because Balaam could not see the Angel in the road. | mi,ch | 
+QB0108 | dyk | 3 | 13 | Did you know that one king had an iron bedstead nine cubits long, about 4 metres? Who was he? | Og, king of Bashan | Goliath of Gath;Eglon, king of Moab;Sihon, king of Heshbon | Deuteronomy 3:11 |  | kj,ch | 
+QB0109 | dyk | 2 | 10 | Did you know that one man lived 969 years, the longest age recorded in the Bible? Who was he? | Methuselah | Noah;Adam;Enoch | Genesis 5:27 |  | ch,gk | 
+QB0110 | dyk | 3 | 13 | Did you know that one man walked with God and "was not, for God took him"? Who was he? | Enoch | Elijah;Noah;Seth | Genesis 5:24 |  | ch | 
+QB0111 | dyk | 3 | 13 | Did you know that the sun once stood still during a battle? Who prayed for it? | Joshua | Moses;Gideon;David | Joshua 10:12 to 13 |  | mi,pf | 
+QB0112 | dyk | 3 | 13 | Did you know that an axe head once floated on water? Which prophet was there? | Elisha | Elijah;Samuel;Jonah | 2 Kings 6:5 to 6 | He threw a stick into the water and made the iron float. | mi,pr,kj | 
+QB0113 | dyk | 3 | 13 | Did you know that a left handed judge delivered Israel from Moab? Who was he? | Ehud | Gideon;Othniel;Jephthah | Judges 3:15 |  | kj,ch | 
+QB0114 | dyk | 2 | 10 | Did you know that Samson killed a thousand men with an unusual weapon? What was it? | The jawbone of a donkey | An ox goad;A tent peg;A lion's bone | Judges 15:15 |  | kj,ch | 
+QB0115 | dyk | 3 | 13 | Did you know that Shamgar killed six hundred Philistines with a farm tool? What was it? | An ox goad | A sickle;A plough;A threshing fork | Judges 3:31 |  | kj | 
+QB0116 | dyk | 2 | 10 | Did you know that John the Baptist had an unusual diet in the wilderness? What did he eat? | Locusts and wild honey | Figs and bread;Fish and barley;Manna and quail | Matthew 3:4 |  | je | 
+QB0117 | dyk | 2 | 10 | Did you know that Peter once found his tax money in a strange place? Where was it? | In a fish's mouth | Under a stone;In a fishing net;In an empty jar | Matthew 17:27 |  | je,di,pl | 
+QB0118 | dyk | 3 | 13 | Did you know that a young man fell asleep during Paul's long sermon and fell from a window? Who was he? | Eutychus | Epaphras;Demas;Tychicus | Acts 20:9 | He fell from the third storey, and God restored his life through Paul. | ki,ch | 
+QB0119 | dyk | 2 | 10 | Did you know that a servant girl was so happy to hear Peter's voice that she left him standing at the gate? What was her name? | Rhoda | Lydia;Dorcas;Phoebe | Acts 12:13 to 14 |  | di,wo,ki | 
+QB0120 | dyk | 3 | 13 | Did you know that one book tells how the Jews were saved from destruction, yet never uses the word "God"? Which book is it? | Esther | Ruth;Philemon;Jude | Esther 4:14 | God's care for His people is still seen all through the story. | wo,gk | 
+QB0121 | dyk | 2 | 10 | Did you know that the longest chapter in the Bible has 176 verses? Which chapter is it? | Psalm 119 | Psalm 117;Isaiah 53;Numbers 7 | Psalm 119:105 | Almost every verse speaks about God's word. | ps,gk | 
+QB0122 | dyk | 2 | 10 | Did you know that the shortest chapter in the Bible has only two verses? Which chapter is it? | Psalm 117 | Psalm 23;Psalm 134;Psalm 100 | Psalm 117:1 to 2 |  | ps,gk | 
+QB0123 | dyk | 1 | 7 | Did you know that the shortest verse in our English Bibles has only two words? What are they? | "Jesus wept." | "God spoke.";"Pray always.";"He lives." | John 11:35 |  | je,gk | 
+QB0124 | dyk | 2 | 10 | Did you know that a king was driven out to eat grass like an ox? Who was he? | Nebuchadnezzar | Belshazzar;Saul;Ahab | Daniel 4:33 | God humbled him because of his pride, then restored him. | pr,kj,ch | 
+QB0125 | dyk | 2 | 10 | Did you know that a hand appeared and wrote on a palace wall? Which king saw it? | Belshazzar | Darius;Nebuchadnezzar;Cyrus | Daniel 5:1 to 5 |  | mi,pr,kj | 
+QB0126 | dyk | 3 | 13 | Did you know that God added years to one king's life after he prayed? Who was he? | Hezekiah | Josiah;David;Asa | 2 Kings 20:5 to 6 | God added fifteen years. | kj,pf,ch | 
+QB0127 | dyk | 2 | 10 | Did you know that God used a plant and a worm to teach a prophet about mercy? Who was the prophet? | Jonah | Amos;Hosea;Elijah | Jonah 4:6 to 7 |  | pr,ch | 
+QB0128 | dyk | 3 | 13 | Did you know that some cooking oil did not run out until every jar was full? Which prophet helped that widow? | Elisha | Elijah;Nathan;Isaiah | 2 Kings 4:1 to 6 |  | mi,pr,kj,wo | 
+QB0129 | dyk | 3 | 13 | Did you know that a dead man came back to life when he touched a prophet's bones? Whose bones were they? | Elisha's | Elijah's;Samuel's;Isaiah's | 2 Kings 13:21 |  | mi,pr,kj | 
+QB0130 | dyk | 2 | 10 | Did you know that a woman drove a tent peg through an enemy commander's temple? Who was she? | Jael | Deborah;Delilah;Rahab | Judges 4:21 | The commander was Sisera. | kj,wo,ch | 
+QB0131 | dyk | 3 | 13 | Did you know that Paul was let down through a city wall in a basket to escape? Which city was it? | Damascus | Jericho;Rome;Corinth | Acts 9:24 to 25 |  | pl,ch | 
+QB0132 | dyk | 2 | 10 | Did you know that Paul wrote two letters to a young church leader he called his true son in the faith? Who was he? | Timothy | Titus;Silas;Philemon | 1 Timothy 1:2 |  | pf,ch | 
+QB0133 | dyk | 3 | 13 | Did you know that the writer of Luke and Acts was probably a doctor? Which verse calls Luke "the beloved physician"? | Colossians 4:14 | Acts 1:1;Luke 1:3;Romans 16:22 | Colossians 4:14 |  | gk | 
+QB0134 | dyk | 2 | 10 | Did you know that Jesus had brothers named in the Gospels? Which of these was one of them? | James | Andrew;Philip;Thomas | Matthew 13:55 | James, Joses, Simon and Judas are named. | je,di | 
+QB0135 | dyk | 2 | 10 | Did you know that Joseph and Mary took Jesus to live in Africa for a time? Which country was it? | Egypt | Ethiopia;Libya;Cyrene | Matthew 2:14 |  | je,wo,pl,ch | 
+QB0136 | dyk | 3 | 13 | Did you know that the man who carried the cross of Jesus came from Africa? Which place was he from? | Cyrene | Alexandria;Cush;Memphis | Mark 15:21 | Cyrene was in the area we now call Libya. | je,sa | 
+QB0137 | dyk | 3 | 13 | Did you know that an Ethiopian official rescued Jeremiah from a muddy dungeon? What was his name? | Ebed Melech | Baruch;Cushi;Tirhakah | Jeremiah 38:7 to 13 |  | pr | 
+QB0138 | dyk | 3 | 13 | Did you know that a queen travelled to test Solomon with hard questions? Where was she from? | Sheba | Egypt;Persia;Tyre | 1 Kings 10:1 |  | kj,wo,pl | 
+QB0139 | dyk | 2 | 10 | Did you know that a prophet hid from an angry queen and sat under a tree asking to die? Who was he? | Elijah | Jeremiah;Jonah;Elisha | 1 Kings 19:4 | God sent an angel with food and water. Even strong believers can feel exhausted. | pr,kj,wo,pf | 
+QB0140 | dyk | 3 | 13 | Did you know that the walls of the New Jerusalem have twelve foundations? Whose names are on them? | The twelve apostles | The twelve tribes;The twelve prophets;The twelve judges | Revelation 21:14 | The names of the twelve tribes are on the gates. | di | 
+QB0141 | tf | 1 | 4 | Noah was in the ark with seven other people. | True |  | 1 Peter 3:20 | Eight people were saved: Noah, his wife, his three sons and their wives. | wo,ki,ch | 
+QB0142 | tf | 2 | 10 | The Bible says that Adam and Eve ate an apple. | False |  | Genesis 3:6 | The Bible only says fruit. It never names the kind. | wo,ch,gk | 
+QB0143 | tf | 2 | 10 | The Bible says that three wise men visited Jesus. | False |  | Matthew 2:1 | It names three gifts, but it never gives the number of wise men. | je,gk | 
+QB0144 | tf | 2 | 10 | The Bible says that a whale swallowed Jonah. | False |  | Jonah 1:17 | Jonah says that the LORD prepared "a great fish". | mi,pr,gk | 
+QB0145 | tf | 1 | 4 | Moses crossed the Jordan and entered the Promised Land with Israel. | False |  | Deuteronomy 34:4 to 5 | He saw it from a mountain and died in Moab. | pr,bp | 
+QB0146 | tf | 1 | 4 | David was the youngest son of Jesse. | True |  | 1 Samuel 16:11 |  | kj | 
+QB0147 | tf | 2 | 10 | Solomon built the temple in Jerusalem, not David. | True |  | 1 Kings 6:1 |  | kj | 
+QB0148 | tf | 2 | 10 | "God helps those who help themselves" is a verse in the Bible. | False |  | Romans 5:6 | This is a popular saying, not Scripture. Romans says Christ died for us when we were without strength. | cl,gk | 
+QB0149 | tf | 2 | 10 | The Bible says "Money is the root of all evil." | False |  | 1 Timothy 6:10 | It says "the love of money is a root of all kinds of evil." | cl,gk | 
+QB0150 | tf | 1 | 4 | Jesus had twelve apostles. | True |  | Matthew 10:2 |  | je,di | 
+QB0151 | tf | 2 | 10 | Paul was one of the first twelve apostles. | False |  | 1 Corinthians 15:8 to 9 | He met the risen Christ later, on the road to Damascus. | di,ch | 
+QB0152 | tf | 3 | 13 | Methuselah was the grandfather of Noah. | True |  | Genesis 5:25 to 29 | Methuselah, then Lamech, then Noah. | ch | 
+QB0153 | tf | 2 | 10 | Samson told Delilah the real secret of his strength the first time she asked. | False |  | Judges 16:15 to 17 | He misled her three times before he told her. | kj,wo,ch | 
+QB0154 | tf | 1 | 4 | Jesus was tempted in the wilderness after fasting forty days and forty nights. | True |  | Matthew 4:1 to 2 |  | je,pf | 
+QB0155 | tf | 2 | 10 | Mary and Martha were the sisters of Lazarus. | True |  | John 11:1 to 3 |  | je,wo | 
+QB0156 | tf | 2 | 10 | Peter denied Jesus five times. | False |  | Luke 22:61 | Peter denied Him three times. | je,di | 
+QB0157 | tf | 1 | 4 | Goliath was a Philistine. | True |  | 1 Samuel 17:4 |  | kj | 
+QB0158 | tf | 3 | 13 | Jesus Himself baptised people in the Jordan while John was baptising. | False |  | John 4:2 | John explains that it was His disciples who baptised. | je,di | 
+QB0159 | tf | 2 | 10 | The New Testament begins with the Gospel of Mark. | False |  | Matthew 1:1 | It begins with Matthew. | je | 
+QB0160 | tf | 1 | 4 | Daniel prayed three times a day. | True |  | Daniel 6:10 |  | pr,pf | 
+QB0161 | tf | 3 | 13 | Ruth was from Moab. | True |  | Ruth 1:4 |  | wo | 
+QB0162 | tf | 3 | 13 | Ruth was the great grandmother of King David. | True |  | Ruth 4:17 | Obed was the son of Ruth, Jesse the son of Obed, and David the son of Jesse. | kj,wo | 
+QB0163 | tf | 2 | 10 | Israel marched around Jericho seven times every day. | False |  | Joshua 6:3 to 4 | They marched once a day for six days, and seven times on the seventh day. | pl | 
+QB0164 | tf | 2 | 10 | God created man on the sixth day. | True |  | Genesis 1:27 to 31 |  | cr | 
+QB0165 | tf | 2 | 10 | Lazarus of Bethany had been dead for one day when Jesus raised him. | False |  | John 11:39 | He had been dead four days. | mi,je | 
+QB0166 | tf | 3 | 13 | Barnabas was first called Joses. | True |  | Acts 4:36 | The apostles named him Barnabas, which means Son of Encouragement. | di | 
+QB0167 | tf | 2 | 10 | Paul and Silas ran away as soon as the earthquake opened the prison doors. | False |  | Acts 16:26 to 28 | They stayed, and the jailer was saved that night. | mi,ch | 
+QB0168 | tf | 1 | 4 | Joseph forgave the brothers who sold him. | True |  | Genesis 50:20 to 21 |  | ch | 
+QB0169 | tf | 2 | 10 | Elijah prayed and it did not rain for three years and six months. | True |  | James 5:17 |  | pr,pf | 
+QB0170 | tf | 3 | 13 | Zacharias was unable to speak until his son John was born and named. | True |  | Luke 1:20 |  | je | 
+QB0171 | tf | 2 | 10 | The shepherds found Jesus lying in a manger. | True |  | Luke 2:16 |  | je | 
+QB0172 | tf | 3 | 13 | The wise men visited Jesus in the stable on the night He was born. | False |  | Matthew 2:11 | Matthew says that they came into the house and saw the young Child. | je,ki | 
+QB0173 | tf | 2 | 10 | Revelation is the last book of the Bible. | True |  | Revelation 22:21 |  | gk | 
+QB0174 | tf | 3 | 13 | Jeremiah wept over his people. | True |  | Jeremiah 9:1 | He is often called the weeping prophet. | pr | 
+QB0175 | tf | 2 | 10 | Esau was the younger twin. | False |  | Genesis 25:25 to 26 | Esau came out first. Jacob followed, holding his heel. | ch | 
+QB0176 | tf | 3 | 13 | "Cleanliness is next to godliness" comes from Proverbs. | False |  | 1 Timothy 4:8 | This saying is not in the Bible. | cl,gk | 
+QB0177 | whoami | 1 | 7 | I was born in Egypt when boys were being killed;I was raised by Pharaoh's daughter;I led Israel through the Red Sea | Moses |  | Exodus 2:10 |  | mi,pr,kj,pl | 
+QB0178 | whoami | 1 | 7 | I looked after my father's sheep;I played the harp for a troubled king;I defeated a giant with a stone | David |  | 1 Samuel 16:23 |  | kj,ch | 
+QB0179 | whoami | 1 | 7 | I had dreams about sheaves and stars;I was sold for twenty shekels of silver;I became a ruler in Egypt | Joseph |  | Genesis 37:28 |  | pl,ch | 
+QB0180 | whoami | 2 | 10 | I was a Moabite and a widow;I gleaned in the fields of Boaz;I refused to leave my mother in law | Ruth |  | Ruth 2:2 to 3 |  | wo,ch | 
+QB0181 | whoami | 2 | 10 | I was an orphan raised by my cousin;I became a queen in Persia;I invited the king and Haman to a banquet | Esther |  | Esther 2:7 |  | mi,kj,wo,ch | 
+QB0182 | whoami | 1 | 7 | I was a fisherman with a brother named Andrew;I cut off a servant's ear;I denied Jesus three times | Peter |  | John 18:10 |  | je,di,ch | 
+QB0183 | whoami | 2 | 10 | I was short and rich;I was a chief tax collector in Jericho;Jesus came to my house | Zacchaeus |  | Luke 19:2 to 5 |  | je,pl,ch | 
+QB0184 | whoami | 2 | 10 | I came to Jesus by night;I was a Pharisee and a ruler of the Jews;I brought myrrh and aloes for His burial | Nicodemus |  | John 3:1 to 2 |  | je,ch | 
+QB0185 | whoami | 2 | 10 | I was a Nazirite from birth;I killed a lion with my bare hands;Delilah betrayed me | Samson |  | Judges 14:6 |  | kj,wo,ch | 
+QB0186 | whoami | 2 | 10 | I was threshing wheat in a winepress;I went to battle with only 300 men;We used trumpets, pitchers and torches | Gideon |  | Judges 7:7 |  | kj,ch | 
+QB0187 | whoami | 3 | 13 | I was a wealthy man from the land of Uz;I lost my children, my animals and my health;Three friends came to comfort me | Job |  | Job 1:1 |  | ki,ch | 
+QB0188 | whoami | 3 | 13 | I was cupbearer to a Persian king;I wept when I heard about Jerusalem;The wall was finished in fifty two days | Nehemiah |  | Nehemiah 1:11 |  | kj,ch | 
+QB0189 | whoami | 1 | 7 | I was told to preach to my enemies;I boarded a ship to Tarshish;I spent three days inside a fish | Jonah |  | Jonah 1:3 |  | mi,pr,ch | 
+QB0190 | whoami | 3 | 13 | I was a seller of purple from Thyatira;The Lord opened my heart to hear Paul;My household was baptised in Philippi | Lydia |  | Acts 16:14 |  | wo,ch | 
+QB0191 | whoami | 3 | 13 | My mother was Eunice and my grandmother was Lois;I travelled with Paul as a young man;Paul told me to let no one despise my youth | Timothy |  | 2 Timothy 1:5 |  | wo,ki,ch | 
+QB0192 | whoami | 2 | 10 | I was full of faith and one of seven chosen to serve;My face shone like the face of an angel;I was stoned to death | Stephen |  | Acts 6:15 |  | pf,ch | 
+QB0193 | whoami | 2 | 10 | I was the wife of Abraham;I laughed when I heard a promise;I had a son in my old age | Sarah |  | Genesis 18:12 |  | wo,bp,ch | 
+QB0194 | whoami | 1 | 7 | I was a carpenter's wife;An angel visited me;I laid my baby in a manger | Mary |  | Luke 2:7 |  | je,wo,ki,ch | 
+QB0195 | whoami | 2 | 10 | I lived in the wilderness and wore camel's hair;I leapt in my mother's womb;I baptised people in the Jordan | John the Baptist |  | Mark 1:6 |  | je,ch | 
+QB0196 | whoami | 3 | 13 | I was from Tarsus and a tentmaker;I was called Saul;I wrote letters from prison | Paul |  | Acts 22:3 |  | ch | 
+QB0197 | whoami | 2 | 10 | I served the LORD as a boy at Shiloh;I heard God call my name at night;I anointed Israel's first two kings | Samuel |  | 1 Samuel 3:4 |  | kj,ki,ch | 
+QB0198 | whoami | 3 | 13 | I was the brother of Moses;My rod budded and produced almonds;I was the first high priest | Aaron |  | Numbers 17:8 |  | mi,pr,ch | 
+QB0199 | whoami | 3 | 13 | I was taken to Babylon as a youth;I refused the king's delicacies;I explained the writing on the wall | Daniel |  | Daniel 1:8 |  | pr,kj,ki,pl | 
+QB0200 | whoami | 3 | 13 | Seven demons were cast out of me;I stood near the cross;I was first to see the risen Lord | Mary Magdalene |  | Mark 16:9 |  | je,wo,sa,ch | 
+QB0201 | whoami | 3 | 13 | I lived in Jericho on the city wall;I let down two men with a rope;A scarlet cord saved my family | Rahab |  | Joshua 2:15 |  | wo,pl,ch | 
+QB0202 | fill | 1 | 7 | "In the beginning God created the heavens and the ____." | earth | sea;light;stars | Genesis 1:1 |  | mv,cr | 
+QB0203 | fill | 1 | 7 | "The LORD is my ____; I shall not want." | shepherd | rock;light;helper | Psalm 23:1 |  | mv,ps | 
+QB0204 | fill | 1 | 7 | "For God so loved the world that He gave His only begotten ____." | Son | Word;Lamb;Spirit | John 3:16 |  | mv,sa | 
+QB0205 | fill | 1 | 7 | "Your word is a ____ to my feet and a light to my path." | lamp | guide;rock;shield | Psalm 119:105 |  | mv,ps | 
+QB0206 | fill | 1 | 7 | "I can do all things through ____ who strengthens me." | Christ | faith;prayer;God | Philippians 4:13 |  | mv,bp,cl | 
+QB0207 | fill | 1 | 7 | "Trust in the LORD with all your ____, and lean not on your own understanding." | heart | soul;mind;strength | Proverbs 3:5 |  | mv,ps | 
+QB0208 | fill | 1 | 7 | "Children, ____ your parents in the Lord, for this is right." | obey | love;help;respect | Ephesians 6:1 |  | mv,ki,cl | 
+QB0209 | fill | 2 | 10 | "For all have ____ and fall short of the glory of God." | sinned | fallen;wandered;failed | Romans 3:23 |  | mv,cl,sa | 
+QB0210 | fill | 2 | 10 | "For the wages of sin is death, but the ____ of God is eternal life in Christ Jesus our Lord." | gift | promise;love;reward | Romans 6:23 |  | mv,cl,sa | 
+QB0211 | fill | 2 | 10 | "Let no one despise your ____, but be an example to the believers." | youth | faith;calling;words | 1 Timothy 4:12 |  | mv,ki,cl,pf | 
+QB0212 | fill | 2 | 10 | "But seek first the ____ of God and His righteousness." | kingdom | word;glory;face | Matthew 6:33 |  | mv,cl | 
+QB0213 | fill | 2 | 10 | "I am the way, the ____, and the life." | truth | light;door;bread | John 14:6 |  | mv,sa | 
+QB0214 | fill | 2 | 10 | "The fear of the LORD is the beginning of ____." | knowledge | peace;joy;strength | Proverbs 1:7 | Proverbs 9:10 is similar and says "the beginning of wisdom". | mv,ps | 
+QB0215 | fill | 2 | 10 | "A soft answer turns away ____." | wrath | sin;fear;trouble | Proverbs 15:1 |  | mv,ps,cl | 
+QB0216 | fill | 2 | 10 | "Be strong and of good ____; do not be afraid, nor be dismayed." | courage | cheer;faith;hope | Joshua 1:9 |  | mv,bp | 
+QB0217 | fill | 2 | 10 | "But those who wait on the LORD shall renew their ____." | strength | faith;youth;hope | Isaiah 40:31 |  | mv,bp | 
+QB0218 | fill | 2 | 10 | "God is our refuge and strength, a very present ____ in trouble." | help | friend;shield;hope | Psalm 46:1 |  | mv,ps,bp | 
+QB0219 | fill | 2 | 10 | "Create in me a clean ____, O God." | heart | spirit;mind;life | Psalm 51:10 |  | mv,ps | 
+QB0220 | fill | 2 | 10 | "Therefore, if anyone is in Christ, he is a new ____." | creation | person;man;child | 2 Corinthians 5:17 |  | mv,cr,cl,sa | 
+QB0221 | fill | 2 | 10 | "Now faith is the ____ of things hoped for, the evidence of things not seen." | substance | promise;beginning;reward | Hebrews 11:1 |  | mv,cl,pf | 
+QB0222 | fill | 2 | 10 | "For by ____ you have been saved through faith." | grace | love;works;mercy | Ephesians 2:8 |  | mv,cl,pf,sa | 
+QB0223 | fill | 2 | 10 | "Pray without ____." | ceasing | doubting;stopping;fear | 1 Thessalonians 5:17 |  | mv,cl,pf | 
+QB0224 | fill | 2 | 10 | "Resist the devil and he will ____ from you." | flee | run;hide;turn | James 4:7 |  | mv,cl | 
+QB0225 | fill | 2 | 10 | "Come to Me, all you who labor and are heavy laden, and I will give you ____." | rest | peace;life;joy | Matthew 11:28 |  | mv,bp | 
+QB0226 | fill | 2 | 10 | "Blessed are the ____, for they shall see God." | pure in heart | peacemakers;meek;merciful | Matthew 5:8 |  | mv | 
+QB0227 | fill | 2 | 10 | "And we know that all things work together for ____ to those who love God." | good | glory;peace;joy | Romans 8:28 |  | mv,bp,cl | 
+QB0228 | fill | 3 | 13 | "All we like ____ have gone astray." | sheep | children;goats;lambs | Isaiah 53:6 |  | mv,sa | 
+QB0229 | fill | 3 | 13 | "Do not be overcome by evil, but overcome evil with ____." | good | love;prayer;faith | Romans 12:21 |  | mv,cl | 
+QB0230 | fill | 3 | 13 | "As iron sharpens iron, so a man sharpens the ____ of his friend." | countenance | heart;mind;sword | Proverbs 27:17 |  | mv,ps,cl | 
+QB0231 | fill | 3 | 13 | "How can a young man cleanse his way? By taking heed according to Your ____." | word | will;law;Spirit | Psalm 119:9 |  | mv,ki,ps | 
+QB0232 | fill | 3 | 13 | "Do not be deceived: evil company corrupts good ____." | habits | people;hearts;friends | 1 Corinthians 15:33 |  | mv,cl | 
+QB0233 | fill | 3 | 13 | "For God has not given us a spirit of ____, but of power and of love and of a sound mind." | fear | weakness;doubt;anger | 2 Timothy 1:7 |  | mv,cl | 
+QB0234 | fill | 3 | 13 | "For I know the ____ that I think toward you, says the LORD." | thoughts | plans;words;ways | Jeremiah 29:11 | Many translations say "plans", but the NKJV says "thoughts". | mv,bp | 
+QB0235 | fill | 3 | 13 | "He has shown you, O man, what is good; and what does the LORD require of you but to do justly, to love ____." | mercy | peace;truth;righteousness | Micah 6:8 |  | mv,cl | 
+QB0236 | order | 1 | 7 | Put these events in order. | Creation;The flood;The tower of Babel;The call of Abram |  | Genesis 12:1 | Genesis 1, 7, 11 and 12. | cr | 
+QB0237 | order | 1 | 7 | Put these events in the life of Jesus in order. | Birth in Bethlehem;Baptism in the Jordan;Death on the cross;Resurrection |  | 1 Corinthians 15:3 to 4 |  | sa,pl | 
+QB0238 | order | 2 | 10 | Put these men in order, from father to son. | Abraham;Isaac;Jacob;Joseph |  | Matthew 1:2 | Joseph was one of the twelve sons of Jacob. | je,ch | 
+QB0239 | order | 2 | 10 | Put these events in the life of Moses in order. | Found in the river;The burning bush;Crossing the Red Sea;Receiving the Ten Commandments |  | Exodus 20:1 | Exodus 2, 3, 14 and 20. | mi,pr,pl | 
+QB0240 | order | 2 | 10 | Put these events in the life of Joseph in order. | Receives a tunic of many colors;Sold by his brothers;Put in prison;Rules in Egypt |  | Genesis 41:41 | Genesis 37, 39 and 41. | pl,ch | 
+QB0241 | order | 2 | 10 | Put these kings in order. | Saul;David;Solomon;Rehoboam |  | 1 Kings 11:43 |  | kj | 
+QB0242 | order | 1 | 7 | Put the first four books of the Bible in order. | Genesis;Exodus;Leviticus;Numbers |  | Genesis 1:1 |  | cr,gk | 
+QB0243 | order | 1 | 7 | Put the four Gospels in order. | Matthew;Mark;Luke;John |  | Matthew 1:1 |  | je | 
+QB0244 | order | 3 | 13 | Put these New Testament books in order. | Acts;Romans;Hebrews;Revelation |  | Acts 1:1 |  | gk | 
+QB0245 | order | 2 | 10 | Put these events in the life of David in order. | Anointed by Samuel;Defeats Goliath;Hides from Saul;Becomes king over all Israel |  | 2 Samuel 5:3 |  | kj | 
+QB0246 | order | 3 | 13 | Put these plagues in order. | Water becomes blood;Frogs;Locusts;Darkness |  | Exodus 10:21 | Exodus 7, 8 and 10. | mi | 
+QB0247 | order | 3 | 13 | Put these leaders in the order they lived. | Moses;Joshua;Gideon;Samuel |  | 1 Samuel 7:15 |  | pr,kj | 
+QB0248 | order | 2 | 10 | Put these events of the last days before the cross in order. | Jesus enters Jerusalem on a donkey;The Last Supper;Prayer in Gethsemane;Trial before Pilate |  | Matthew 27:2 | Matthew 21, 26 and 27. | je,pf,sa | 
+QB0249 | order | 3 | 13 | Put these events in Acts in order. | The day of Pentecost;The stoning of Stephen;The conversion of Saul;The shipwreck on Malta |  | Acts 28:1 | Acts 2, 7, 9 and 27 to 28. | hs | 
+QB0250 | order | 2 | 10 | Put these days of creation in order. | Light;Dry land and plants;Sun, moon and stars;Man |  | Genesis 1:27 | Days one, three, four and six. | cr | 
+QB0251 | odd | 1 | 4 | Which one is not a Gospel? | Acts | Matthew;Mark;Luke | Acts 1:1 | Acts tells the story of the early church. | gk | 
+QB0252 | odd | 2 | 10 | Which one was not one of the twelve apostles chosen by Jesus? | Barnabas | Andrew;Philip;Thomas | Matthew 10:2 to 4 |  | je,di | 
+QB0253 | odd | 2 | 10 | Which one was not a son of Jacob? | Esau | Reuben;Judah;Levi | Genesis 35:23 to 26 | Esau was Jacob's brother. | ch | 
+QB0254 | odd | 2 | 10 | Which one was not a plague in Egypt? | Fire from the river | Frogs;Boils;Hail | Exodus 9:10 |  | mi,pl | 
+QB0255 | odd | 2 | 10 | Which one is not listed as a fruit of the Spirit? | Courage | Joy;Kindness;Gentleness | Galatians 5:22 to 23 |  | cl,hs | 
+QB0256 | odd | 2 | 10 | Which one is not part of the armor of God? | Cloak of humility | Helmet of salvation;Breastplate of righteousness;Shield of faith | Ephesians 6:14 to 17 |  | cl | 
+QB0257 | odd | 1 | 4 | Which gift was not brought by the wise men? | Silver | Gold;Frankincense;Myrrh | Matthew 2:11 |  | je | 
+QB0258 | odd | 3 | 13 | Which one was not thrown into the fiery furnace? | Daniel | Shadrach;Meshach;Abed Nego | Daniel 3:20 | Daniel is not mentioned in the furnace story. | mi,pr | 
+QB0259 | odd | 2 | 10 | Which one is not an Old Testament book? | Hebrews | Haggai;Habakkuk;Hosea | Hebrews 1:1 |  | cl,gk | 
+QB0260 | odd | 2 | 10 | Which one was not a king? | Nathan | Hezekiah;Josiah;Ahab | 2 Samuel 7:2 | Nathan was a prophet in the time of David. | pr,kj | 
+QB0261 | odd | 3 | 13 | Which one was not a judge of Israel? | Boaz | Gideon;Jephthah;Ehud | Ruth 2:1 |  | gk | 
+QB0262 | odd | 3 | 13 | Which one is not one of the seven churches in Revelation? | Corinth | Ephesus;Smyrna;Laodicea | Revelation 1:11 |  | gk | 
+QB0263 | odd | 2 | 10 | Which woman is not from the Old Testament? | Lydia | Miriam;Naomi;Deborah | Acts 16:14 |  | wo | 
+QB0264 | odd | 2 | 10 | Which one was not a fisherman when Jesus called him? | Matthew | Peter;James;John | Matthew 9:9 |  | je | 
+QB0265 | odd | 3 | 13 | Which one was not a son of Noah? | Seth | Shem;Ham;Japheth | Genesis 6:10 | Seth was a son of Adam. | ch | 
+QB0266 | num | 1 | 4 | How many days and nights did it rain in the flood? | 40 | 70;100;150 | Genesis 7:12 |  | gk | 
+QB0267 | num | 1 | 4 | How many books are in the Bible? | 66 | 72;73;100 | Revelation 22:18 | 39 in the Old Testament and 27 in the New Testament. | gk | 
+QB0268 | num | 1 | 4 | How many commandments did God write on the two tablets? | 10 | 12;15;20 | Deuteronomy 4:13 |  | gk | 
+QB0269 | num | 1 | 4 | How many sons did Jacob have? | 12 | 10;7;13 | Genesis 35:22 |  | ch | 
+QB0270 | num | 2 | 10 | How many years did Israel wander in the wilderness? | 40 | 12;70;400 | Numbers 14:33 |  | gk | 
+QB0271 | num | 1 | 4 | How many smooth stones did David choose from the brook? | 5 | 1;3;7 | 1 Samuel 17:40 |  | kj | 
+QB0272 | num | 1 | 4 | How many loaves did Jesus use to feed the five thousand? | 5 | 7;10;12 | Matthew 14:17 |  | mi,je | 
+QB0273 | num | 2 | 10 | How many baskets of fragments were left after feeding the five thousand? | 12 | 7;5;10 | Matthew 14:20 |  | mi,je | 
+QB0274 | num | 2 | 10 | How many pieces of silver did Judas receive? | 30 | 40;50;70 | Matthew 26:15 |  | je,di | 
+QB0275 | num | 1 | 4 | How many days was Jonah in the fish? | 3 | 7;10;40 | Jonah 1:17 |  | mi,pr | 
+QB0276 | num | 2 | 10 | How many men did Gideon take into battle? | 300 | 3,000;100;70 | Judges 7:7 |  | kj | 
+QB0277 | num | 2 | 10 | How many lepers did Jesus heal when only one returned to give thanks? | 10 | 7;12;9 | Luke 17:17 |  | je | 
+QB0278 | num | 3 | 13 | How many times did Naaman dip in the Jordan? | 7 | 8;10;12 | 2 Kings 5:14 |  | kj | 
+QB0279 | num | 3 | 13 | How many proverbs did Solomon speak? | 3,000 | 1,005;700;150 | 1 Kings 4:32 | His songs were 1,005. | kj | 
+QB0280 | num | 2 | 10 | How many Psalms are in the Bible? | 150 | 119;100;176 | Psalm 150:6 |  | ps,gk | 
+QB0281 | num | 2 | 10 | How old was Jesus when He was found in the temple with the teachers? | 12 | 10;13;30 | Luke 2:42 |  | je,ki | 
+QB0282 | num | 3 | 13 | How many people were with Paul in the ship that was wrecked? | 276 | 120;153;300 | Acts 27:37 |  | ch | 
+QB0283 | num | 3 | 13 | How many fish were in the net after Jesus rose from the dead? | 153 | 120;276;70 | John 21:11 |  | je | 
+QB0284 | num | 3 | 13 | About how many people were added to the church on the day of Pentecost? | 3,000 | 5,000;500;120 | Acts 2:41 |  | hs | 
+QB0285 | num | 2 | 10 | How many spies did Moses send into Canaan? | 12 | 14;20;40 | Numbers 13:2 to 15 | One from each of the tribes listed there. | pr | 
+QB0286 | num | 2 | 10 | How many times did Jesus tell Peter to forgive? | Seventy times seven | Seven;Seven times twelve;Forty | Matthew 18:22 | It means forgiveness without keeping count. | je,di,cl | 
+QB0287 | num | 3 | 13 | How many wives did Solomon have who were princesses? | 700 | 300;70;1,000 | 1 Kings 11:3 | He also had 300 concubines, and they turned away his heart. | kj | 
+QB0288 | num | 2 | 10 | How many days was Lazarus in the tomb? | 4 | 3;2;7 | John 11:17 |  | je | 
+QB0289 | num | 3 | 13 | How many years did Jacob first agree to serve Laban for Rachel? | 7 | 14;3;10 | Genesis 29:18 | He served another seven years after Laban deceived him. | wo,ch | 
+QB0290 | book | 1 | 7 | In which book do we read about the crossing of the Red Sea? | Exodus | Genesis;Joshua;Numbers | Exodus 14:21 |  | mi,gk | 
+QB0291 | book | 1 | 7 | Which book tells the story of the early church and Pentecost? | Acts | Romans;Luke;Revelation | Acts 2:1 |  | hs,gk | 
+QB0292 | book | 1 | 7 | Which book has 150 songs and prayers? | Psalms | Proverbs;Isaiah;Job | Psalm 1:1 |  | ps,pf,gk | 
+QB0293 | book | 2 | 10 | In which book do we find the walls of Jericho falling? | Joshua | Judges;Exodus;1 Samuel | Joshua 6:20 |  | mi,pl,gk | 
+QB0294 | book | 2 | 10 | Which book tells of Samson and Delilah? | Judges | 1 Samuel;Joshua;Ruth | Judges 16:4 |  | kj,wo,ch,gk | 
+QB0295 | book | 2 | 10 | Which book contains the great chapter on love, "Love suffers long and is kind"? | 1 Corinthians | Romans;1 John;Ephesians | 1 Corinthians 13:4 |  | cl,gk | 
+QB0296 | book | 2 | 10 | Which book lists the whole armor of God? | Ephesians | Galatians;Philippians;Hebrews | Ephesians 6:11 |  | cl,gk | 
+QB0297 | book | 2 | 10 | Which book lists the fruit of the Spirit? | Galatians | Ephesians;Romans;Colossians | Galatians 5:22 |  | cl,hs,gk | 
+QB0298 | book | 2 | 10 | Which book has the great chapter of the heroes of faith? | Hebrews | Romans;James;Acts | Hebrews 11:1 | It is chapter 11. | cl,pf,gk | 
+QB0299 | book | 2 | 10 | Which book says that faith without works is dead? | James | Romans;Hebrews;1 Peter | James 2:26 |  | cl,pf,gk | 
+QB0300 | book | 3 | 13 | Which book says "To everything there is a season"? | Ecclesiastes | Proverbs;Psalms;Job | Ecclesiastes 3:1 |  | gk | 
+QB0301 | book | 3 | 13 | Which Gospel tells the parables of the prodigal son and the good Samaritan? | Luke | Matthew;Mark;John | Luke 15:11 to 13 |  | je,gk | 
+QB0302 | book | 3 | 13 | Which short letter is about a runaway slave named Onesimus? | Philemon | Titus;Jude;2 John | Philemon 1:10 |  | cl,gk | 
+QB0303 | book | 3 | 13 | Which book says "He was wounded for our transgressions"? | Isaiah | Jeremiah;Psalms;Zechariah | Isaiah 53:5 | It is chapter 53. | pr,sa,gk | 
+QB0304 | book | 3 | 13 | Which prophet's book promises "I will pour out My Spirit on all flesh"? | Joel | Amos;Micah;Ezekiel | Joel 2:28 | Peter quoted it on the day of Pentecost. | di,pr,bp,hs | 
+QB0305 | book | 3 | 13 | Which Old Testament book closes the Old Testament? | Malachi | Zechariah;Daniel;Haggai | Malachi 1:1 |  | pr,gk | 
+QB0306 | book | 2 | 10 | Which book tells about Haman's plot against the Jews? | Esther | Ezra;Nehemiah;Daniel | Esther 3:6 |  | wo,gk | 
+QB0307 | book | 3 | 13 | Which book asks "Will a man rob God?" | Malachi | Haggai;Proverbs;Deuteronomy | Malachi 3:8 |  | pr,gk | 
+QB0308 | book | 2 | 10 | Which Gospel begins with "In the beginning was the Word"? | John | Luke;Mark;Matthew | John 1:1 |  | je,gk | 
+QB0309 | book | 1 | 7 | Which book describes a new heaven and a new earth at the end of the Bible? | Revelation | Jude;Hebrews;Acts | Revelation 21:1 |  | bp,gk | 
+QB0310 | where | 1 | 4 | Where did Adam and Eve first live? | The garden of Eden | Bethlehem;Mount Sinai;The land of Uz | Genesis 2:15 |  | cr,pl | 
+QB0311 | where | 2 | 10 | On which mountains did Noah's ark come to rest? | The mountains of Ararat | Mount Sinai;Mount Carmel;Mount Nebo | Genesis 8:4 |  | pl | 
+QB0312 | where | 2 | 10 | Where did God confuse the language of the people? | Babel | Nineveh;Sodom;Jericho | Genesis 11:9 |  | pl | 
+QB0313 | where | 3 | 13 | Where did Jacob dream of a ladder reaching to heaven? | Bethel | Hebron;Beersheba;Shechem | Genesis 28:12 to 19 |  | pl | 
+QB0314 | where | 1 | 4 | Where were the Israelites slaves before Moses led them out? | Egypt | Babylon;Canaan;Moab | Exodus 1:11 |  | pl | 
+QB0315 | where | 2 | 10 | On which mountain did God give Moses the law? | Mount Sinai | Mount Carmel;Mount Zion;The Mount of Olives | Exodus 19:20 |  | pl | 
+QB0316 | where | 1 | 4 | Which city's walls fell down after Israel marched around it? | Jericho | Jerusalem;Ai;Gaza | Joshua 6:20 |  | pl,mi | 
+QB0317 | where | 2 | 10 | In which valley did David fight Goliath? | The Valley of Elah | The Valley of Jezreel;The Jordan Valley;The Valley of Achor | 1 Samuel 17:2 |  | pl,kj | 
+QB0318 | where | 2 | 10 | On which mountain did Elijah challenge the prophets of Baal? | Mount Carmel | Mount Sinai;Mount Moriah;Mount Tabor | 1 Kings 18:19 to 20 |  | pl,pr | 
+QB0319 | where | 2 | 10 | To which land were Daniel and his friends taken as captives? | Babylon | Egypt;Assyria;Moab | Daniel 1:1 to 3 |  | pl,pr | 
+QB0320 | where | 1 | 4 | In which town did Jesus grow up? | Nazareth | Bethlehem;Jericho;Bethany | Luke 4:16 |  | pl,je | 
+QB0321 | where | 1 | 4 | In which river was Jesus baptised? | The Jordan | The Nile;The Euphrates;The Kishon | Matthew 3:13 |  | pl,je | 
+QB0322 | where | 2 | 10 | Where did Jesus turn water into wine? | Cana | Capernaum;Nazareth;Bethany | John 2:1 to 11 |  | pl,je,mi | 
+QB0323 | where | 2 | 10 | In which village did Mary, Martha and Lazarus live? | Bethany | Bethlehem;Emmaus;Cana | John 11:1 |  | pl,wo | 
+QB0324 | where | 2 | 10 | In which garden did Jesus pray before His arrest? | Gethsemane | Eden;Golgotha;Bethesda | Matthew 26:36 |  | pl,je,pf | 
+QB0325 | where | 1 | 4 | What is the name of the place where Jesus was crucified? | Golgotha | Gethsemane;Bethany;Galilee | Matthew 27:33 | It means the Place of a Skull. | pl,je,sa | 
+QB0326 | where | 3 | 13 | To which village were two disciples walking when the risen Jesus joined them? | Emmaus | Bethany;Cana;Bethsaida | Luke 24:13 to 15 |  | pl,je | 
+QB0327 | where | 3 | 13 | From which mountain did Jesus ascend to heaven? | The Mount of Olives | Mount Sinai;Mount Hermon;Mount Tabor | Acts 1:9 to 12 | Acts calls it the mount called Olivet. | pl,je | 
+QB0328 | where | 2 | 10 | In which city did the Holy Spirit come on the day of Pentecost? | Jerusalem | Antioch;Rome;Samaria | Acts 2:1 to 5 |  | pl,hs | 
+QB0329 | where | 3 | 13 | In which city were Paul and Silas in prison when an earthquake came? | Philippi | Corinth;Athens;Ephesus | Acts 16:12 |  | pl,pf | 
+QB0330 | where | 3 | 13 | In which city did Paul find an altar "to the unknown god"? | Athens | Corinth;Rome;Thessalonica | Acts 17:22 to 23 |  | pl | 
+QB0331 | where | 2 | 10 | On which sea did Jesus walk? | The Sea of Galilee | The Red Sea;The Dead Sea;The Great Sea | John 6:1 |  | pl,mi,je | 
+QB0332 | match | 1 | 7 | Match each person with the story. | David=Goliath;Daniel=The lions' den;Noah=The ark;Jonah=The great fish |  | 1 Samuel 17:49 |  | ch | 
+QB0333 | match | 1 | 7 | Match each husband with his wife. | Adam=Eve;Abraham=Sarah;Isaac=Rebekah;Boaz=Ruth |  | Genesis 24:67 |  | ch,wo | 
+QB0334 | match | 1 | 7 | Match each mother with her son. | Sarah=Isaac;Hannah=Samuel;Elizabeth=John the Baptist;Mary=Jesus |  | 1 Samuel 1:20 |  | wo,ki | 
+QB0335 | match | 2 | 10 | Match each person with the work they did. | Peter=Fisherman;Matthew=Tax collector;Luke=Physician;Paul=Tentmaker |  | Acts 18:3 |  | ch,di | 
+QB0336 | match | 2 | 10 | Match each brother with his brother. | Cain=Abel;Jacob=Esau;Moses=Aaron;James=John |  | Matthew 4:21 |  | ch | 
+QB0337 | match | 2 | 10 | Match each plant or animal with the person in the story. | Raven=Elijah;Donkey=Balaam;Ram=Abraham;Sycamore tree=Zacchaeus |  | Genesis 22:13 |  | ch | 
+QB0338 | match | 2 | 10 | Match each place with what happened there. | Red Sea=The waters divided;Jericho=The walls fell;Bethlehem=Jesus was born;Golgotha=Jesus was crucified |  | Luke 2:4 to 7 |  | pl | 
+QB0339 | match | 2 | 10 | Match each book with its story. | Exodus=Moses and the burning bush;Judges=Gideon's 300 men;Acts=The day of Pentecost;Esther=Haman's plot |  | Judges 7:7 |  | gk | 
+QB0340 | match | 2 | 10 | Match each piece of the armor of God with its meaning. | Shield=Faith;Helmet=Salvation;Sword=The word of God;Breastplate=Righteousness |  | Ephesians 6:14 to 17 |  | cl | 
+QB0341 | match | 3 | 13 | Match each prophet with what he saw or did. | Ezekiel=Saw dry bones live;Isaiah=Saw the Lord on a throne;Elijah=Called down fire;Nathan=Confronted David |  | Isaiah 6:1 |  | pr | 
+QB0342 | match | 3 | 13 | Match each king with what he is known for. | Solomon=Built the temple;Hezekiah=Given fifteen more years;Josiah=King at eight years old;Nebuchadnezzar=Set up a gold image |  | Daniel 3:1 |  | kj | 
+QB0343 | match | 3 | 13 | Match each woman with what she did. | Rahab=Hid the spies;Jael=Used a tent peg;Lydia=Sold purple;Dorcas=Made clothes for widows |  | Acts 9:39 |  | wo | 
+QB0344 | match | 2 | 10 | Match each parable with its lesson. | The lost sheep=God seeks the lost;The good Samaritan=Love your neighbor;The persistent widow=Always pray;The house on the rock=Obey what Jesus says |  | Luke 18:1 |  | pa | 
+QB0345 | match | 2 | 10 | Match each young person with the story. | Samuel=Heard God call at night;David=Looked after sheep;Miriam=Watched her baby brother;Josiah=Became king as a boy |  | 1 Samuel 3:4 |  | ki | 
+QB0346 | rapid | 2 | 10 | Name the twelve apostles chosen by Jesus. | Peter;Andrew;James, son of Zebedee;John;Philip;Bartholomew;Thomas;Matthew;James, son of Alphaeus;Lebbaeus, also called Thaddaeus;Simon the Cananite;Judas Iscariot |  | Matthew 10:2 to 4 |  | di | 
+QB0347 | rapid | 1 | 7 | Name the first five books of the Bible. | Genesis;Exodus;Leviticus;Numbers;Deuteronomy |  | Genesis 1:1 |  | gk | 
+QB0348 | rapid | 2 | 10 | Name the nine fruit of the Spirit. | Love;Joy;Peace;Longsuffering;Kindness;Goodness;Faithfulness;Gentleness;Self control |  | Galatians 5:22 to 23 |  | hs,cl,mv | 
+QB0349 | rapid | 2 | 10 | Name the ten plagues of Egypt. | Water to blood;Frogs;Lice;Flies;Death of livestock;Boils;Hail;Locusts;Darkness;Death of the firstborn |  | Exodus 12:29 | The full account is in Exodus 7 to 12. | mi | 
+QB0350 | rapid | 3 | 13 | Name the twelve sons of Jacob. | Reuben;Simeon;Levi;Judah;Issachar;Zebulun;Joseph;Benjamin;Dan;Naphtali;Gad;Asher |  | Genesis 35:22 to 26 |  | ch | 
+QB0351 | rapid | 3 | 13 | Name the pieces of the armor of God. | Belt of truth;Breastplate of righteousness;Shoes of the gospel of peace;Shield of faith;Helmet of salvation;Sword of the Spirit |  | Ephesians 6:14 to 17 |  | cl | 
+QB0352 | rapid | 1 | 7 | Name what God made on each of the six days of creation. | Light;The firmament, or sky;Dry land and plants;Sun, moon and stars;Fish and birds;Animals and man |  | Genesis 1:31 |  | cr | 
+QB0353 | rapid | 3 | 13 | Name the seven churches in Revelation. | Ephesus;Smyrna;Pergamos;Thyatira;Sardis;Philadelphia;Laodicea |  | Revelation 1:11 |  | pl | 
+QB0354 | rapid | 2 | 10 | Name twelve women in the Bible. | Eve;Sarah;Rebekah;Rachel;Miriam;Deborah;Ruth;Hannah;Esther;Mary;Martha;Lydia |  | Ruth 1:16 | Accept any other woman named in the Bible. | wo | 
+QB0355 | rapid | 2 | 10 | Name eight miracles of Jesus. | Turned water into wine;Fed the five thousand;Walked on water;Calmed the storm;Raised Lazarus;Healed a blind man;Cleansed lepers;Healed a paralysed man |  | John 20:30 to 31 | Accept any other miracle from the Gospels. | mi,je | 
+QB0356 | rapid | 2 | 10 | Name six parables of Jesus. | The sower;The good Samaritan;The lost sheep;The prodigal son;The talents;The mustard seed |  | Matthew 13:3 | Accept any other parable. | pa | 
+QB0357 | rapid | 3 | 13 | Name six kings of Israel or Judah. | Saul;David;Solomon;Ahab;Hezekiah;Josiah |  | 1 Samuel 10:24 | Accept any other king of Israel or Judah. | kj | 
+QB0358 | rapid | 3 | 13 | Name the seven people saved in the ark with Noah, or say who they were. | Noah's wife;Shem;Ham;Japheth;Shem's wife;Ham's wife;Japheth's wife |  | Genesis 7:13 |  | ch | 
+QB0359 | riddle | 1 | 4 | I am made of many colors, but I am not a coat. I appear after rain and remind you of a promise. What am I? | The rainbow | A tunic;A garden;A sunset | Genesis 9:13 |  | bp | 
+QB0360 | riddle | 1 | 4 | I had no engine and no sail, yet I carried the whole world's animals. What am I? | Noah's ark | Jonah's ship;A chariot;Peter's boat | Genesis 7:15 |  | ch | 
+QB0361 | riddle | 1 | 4 | I was on fire, but I never turned to ashes. What am I? | The burning bush | The altar;The furnace;A lamp | Exodus 3:2 |  | mi | 
+QB0362 | riddle | 2 | 10 | I was a stick in a shepherd's hand, then I had fangs. What am I? | Moses' rod | David's sling;Jacob's ladder;A shepherd's bag | Exodus 4:2 to 3 |  | mi | 
+QB0363 | riddle | 1 | 4 | I was small and smooth, but I brought down a giant. What am I? | David's stone | A mustard seed;A coin;A tent peg | 1 Samuel 17:49 |  | kj | 
+QB0364 | riddle | 2 | 10 | I crowed, and a strong man wept. What am I? | The rooster | The raven;The dove;The donkey | Luke 22:60 to 62 |  | di | 
+QB0365 | riddle | 2 | 10 | I fell every morning, but I never got hurt. People gathered me and ate me. What am I? | Manna | Quail;Rain;Figs | Exodus 16:14 to 15 |  | mi | 
+QB0366 | riddle | 1 | 4 | I swallowed a preacher, but I could not keep him. What am I? | The great fish | A lion;The sea;A whirlpool | Jonah 1:17 |  | pr,mi | 
+QB0367 | riddle | 2 | 10 | I was wet when the ground was dry, and dry when the ground was wet. What am I? | Gideon's fleece | Elijah's altar;Aaron's rod;A clay jar | Judges 6:37 to 40 |  | kj | 
+QB0368 | riddle | 2 | 10 | I am the smallest of the seeds in a story Jesus told, but birds rest in my branches. What am I? | The mustard seed | A fig;A grain of wheat;An olive | Matthew 13:31 to 32 |  | pa,pf | 
+QB0369 | riddle | 2 | 10 | I had no legs, but I led men to a King. What am I? | The star | The cloud;The sun;The road | Matthew 2:9 |  | je | 
+QB0370 | riddle | 3 | 13 | I spent a night among hungry mouths, and none of them bit me. Who am I? | Daniel | Samson;David;Benaiah | Daniel 6:22 |  | pr,pf | 
+QB0371 | riddle | 3 | 13 | I ruled Egypt but was not Pharaoh. I went from a pit to a prison to a palace. Who am I? | Joseph | Moses;Aaron;Potiphar | Genesis 41:41 |  | ch | 
+QB0372 | riddle | 2 | 10 | I was rolled away, but I never walked. When I moved, the place behind me was empty. What am I? | The stone at the tomb | The temple door;The well cover;The city gate | Luke 24:2 to 3 |  | je,sa | 
+QB0373 | riddle | 3 | 13 | I received the Ten Commandments, but I broke the tablets. Who am I? | Moses | Aaron;Joshua;Samuel | Exodus 32:19 |  | pr | 
+QB0374 | riddle | 3 | 13 | I carried Jesus into Jerusalem, and no one had ever sat on me. What am I? | A colt | A camel;A horse;A chariot | Mark 11:2 |  | je | 
+QB0375 | find | 1 | 7 | Find the verse that says God created the heavens and the earth. | Genesis 1:1 | Exodus 3:14;Psalm 24:7;Revelation 1:8 | Genesis 1:1 |  | cr,mv | 
+QB0376 | find | 1 | 7 | Find the verse that says "For God so loved the world". | John 3:16 | John 14:6;Romans 5:8;1 John 4:8 | John 3:16 |  | sa,mv | 
+QB0377 | find | 2 | 10 | Find the verses that list the fruit of the Spirit. | Galatians 5:22 to 23 | Ephesians 6:14 to 17;1 Corinthians 12:8 to 10;Romans 12:6 to 8 | Galatians 5:22 to 23 |  | hs,cl | 
+QB0378 | find | 2 | 10 | Find the passage where Jesus teaches the Lord's Prayer. | Matthew 6:9 to 13 | Matthew 5:3 to 12;John 17:1 to 5;Luke 18:9 to 14 | Matthew 6:9 to 13 |  | pf,je | 
+QB0379 | find | 2 | 10 | Find the passage called the Beatitudes. | Matthew 5:3 to 12 | Matthew 6:9 to 13;John 15:1 to 8;Luke 15:3 to 7 | Matthew 5:3 to 12 |  | cl,je | 
+QB0380 | find | 2 | 10 | Find the passage that lists the Ten Commandments. | Exodus 20:3 to 17 | Exodus 12:1 to 13;Leviticus 11:1 to 8;Numbers 6:24 to 26 | Exodus 20:3 to 17 |  | cl | 
+QB0381 | find | 1 | 7 | Find the psalm that begins "The LORD is my shepherd". | Psalm 23:1 | Psalm 1:1;Psalm 91:1;Psalm 100:1 | Psalm 23:1 |  | ps,mv | 
+QB0382 | find | 2 | 10 | Find the passage about the armor of God. | Ephesians 6:11 to 17 | Galatians 5:22 to 23;Romans 13:1 to 7;Colossians 3:18 to 21 | Ephesians 6:11 to 17 |  | cl | 
+QB0383 | find | 2 | 10 | Find the verse where Jesus sends His disciples to all the nations. | Matthew 28:19 | Matthew 4:19;Mark 1:17;John 21:17 | Matthew 28:19 |  | je,di,mv | 
+QB0384 | find | 2 | 10 | Find the verse that promises forgiveness if we confess our sins. | 1 John 1:9 | James 1:5;Hebrews 11:6;1 Peter 5:7 | 1 John 1:9 |  | sa,bp,mv | 
+QB0385 | find | 2 | 10 | Find the verse that tells us to cast all our care upon God. | 1 Peter 5:7 | 1 John 1:9;James 4:7;Hebrews 13:8 | 1 Peter 5:7 |  | pf,bp,mv | 
+QB0386 | find | 3 | 13 | Find the verse that says all Scripture is given by inspiration of God. | 2 Timothy 3:16 | 2 Timothy 1:7;2 Peter 3:9;Hebrews 4:15 | 2 Timothy 3:16 |  | cl,mv | 
+QB0387 | find | 3 | 13 | Find the verse where the birth of a child called "Wonderful, Counselor" is promised. | Isaiah 9:6 | Isaiah 40:31;Micah 6:8;Jeremiah 29:11 | Isaiah 9:6 |  | pr,je,bp | 
+QB0388 | find | 3 | 13 | Find the verse that promises a virgin will have a son called Immanuel. | Isaiah 7:14 | Isaiah 53:5;Malachi 3:1;Daniel 7:13 | Isaiah 7:14 |  | pr,je,bp | 
+QB0389 | find | 3 | 13 | Find the verse that tells us to confess with our mouth the Lord Jesus. | Romans 10:9 | Romans 3:23;Romans 8:28;Romans 12:1 | Romans 10:9 |  | sa,mv | 
+QB0390 | find | 3 | 13 | Find the verse that tells young people to remember their Creator. | Ecclesiastes 12:1 | Ecclesiastes 3:1;Proverbs 22:6;1 Timothy 4:12 | Ecclesiastes 12:1 |  | cl,cr | 
+QB0391 | find | 3 | 13 | Find the verse that says if anyone lacks wisdom, he should ask God. | James 1:5 | James 2:26;Proverbs 3:5;1 Kings 4:32 | James 1:5 |  | pf,bp,mv | 
+QB0392 | find | 2 | 10 | Find the verse that says we should not forsake meeting together. | Hebrews 10:25 | Hebrews 11:1;Hebrews 13:8;Acts 1:8 | Hebrews 10:25 |  | cl | 
+QB0393 | short | 2 | 10 | Why did David fight Goliath? | Goliath had defied the armies of the living God, and David trusted the LORD to deliver him. |  | 1 Samuel 17:26 | Read (1 Samuel 17:37) as well. | kj,pf | 
+QB0394 | short | 1 | 7 | Why did God send the flood? | The wickedness of man was great in the earth. |  | Genesis 6:5 |  | ch | 
+QB0395 | short | 2 | 10 | Why did Joseph's brothers hate him? | Their father loved Joseph more, and they hated his dreams. |  | Genesis 37:4 to 5 |  | ch | 
+QB0396 | short | 2 | 10 | Why did Jonah run away from God? | He did not want Nineveh to be spared, because he knew that God is gracious and merciful. |  | Jonah 4:2 |  | pr | 
+QB0397 | short | 2 | 10 | Why was Daniel thrown into the lions' den? | He kept praying to God after the king had signed a law against it. |  | Daniel 6:10 to 16 |  | pr,pf | 
+QB0398 | short | 3 | 13 | Why was Moses not allowed to enter the Promised Land? | He did not honour God before the people when he struck the rock at Meribah. |  | Numbers 20:12 |  | pr | 
+QB0399 | short | 1 | 7 | Why did Jesus say, "Let the little children come to Me"? | Because the kingdom of God belongs to such as these. |  | Mark 10:14 |  | ki,je | 
+QB0400 | short | 2 | 10 | What does the parable of the lost sheep teach us about God? | God seeks the lost, and heaven rejoices when a sinner repents. |  | Luke 15:4 to 7 |  | pa,sa | 
+QB0401 | short | 2 | 10 | In the parable of the sower, what is the seed? | The word of God. |  | Luke 8:11 |  | pa | 
+QB0402 | short | 2 | 10 | Why did Peter begin to sink when he walked on the water? | He saw the wind, became afraid and doubted. |  | Matthew 14:30 to 31 |  | di,pf | 
+QB0403 | short | 3 | 13 | Why did Jesus wash the disciples' feet? | He gave them an example of humble service to one another. |  | John 13:14 to 15 |  | je,cl | 
+QB0404 | short | 2 | 10 | Why did Jesus come, according to Luke 19:10? | He came to seek and to save the lost. |  | Luke 19:10 |  | sa,je | 
+QB0405 | short | 3 | 13 | What is faith, according to Hebrews 11:1? | The substance of things hoped for, the evidence of things not seen. |  | Hebrews 11:1 |  | pf | 
+QB0406 | short | 2 | 10 | What are the two greatest commandments? | Love the LORD your God with all your heart, soul and mind, and love your neighbor as yourself. |  | Matthew 22:37 to 39 |  | cl | 
+QB0407 | short | 2 | 10 | Why did God send the Holy Spirit to the disciples? | To give them power to be witnesses of Jesus. |  | Acts 1:8 |  | hs | 
+QB0408 | short | 3 | 13 | Why did Esther risk her life by going to the king? | She wanted to plead for the lives of her people, the Jews. |  | Esther 7:3 to 4 |  | wo | 
+QB0409 | short | 2 | 10 | How are we saved, according to Ephesians 2:8 and 9? | By grace through faith. It is the gift of God and not of works. |  | Ephesians 2:8 to 9 |  | sa | 
+QB0410 | short | 3 | 13 | How did Joseph respond when Potiphar's wife tempted him? | He refused, said it would be a sin against God, and ran away. |  | Genesis 39:9 to 12 |  | cl,ch | 
+QB0411 | short | 2 | 10 | What did the early believers do together? | They continued in the apostles' doctrine, fellowship, breaking of bread and prayers. |  | Acts 2:42 |  | cl,pf | 
+QB0412 | pic | 1 | 4 | Which Bible story does this picture show? | Noah and the flood | Jonah and the great fish;Jesus calms the storm;Paul's shipwreck | Genesis 7:17 |  | ch | ark
+QB0413 | pic | 1 | 4 | Which promise does this picture remind us of? | God will never again destroy the earth with a flood | God will send manna;God will give Israel a king;God will rebuild the temple | Genesis 9:11 |  | bp | bow
+QB0414 | pic | 1 | 4 | What did Moses see in this picture? | The burning bush | The altar of Elijah;The pillar of fire;The golden calf | Exodus 3:2 |  | mi | bush
+QB0415 | pic | 1 | 4 | Who used the things in this picture? | David | Gideon;Samson;Joshua | 1 Samuel 17:40 |  | kj | sling
+QB0416 | pic | 1 | 4 | Which prophet does this picture remind you of? | Jonah | Elijah;Daniel;Isaiah | Jonah 1:17 |  | pr,mi | fish
+QB0417 | pic | 1 | 4 | What was written on these? | The Ten Commandments | The Psalms;The names of the twelve tribes;The dreams of Joseph | Exodus 31:18 |  | cl | law
+QB0418 | pic | 1 | 4 | Whose lunch did Jesus use to feed five thousand men? | A lad's | Peter's;Martha's;Zacchaeus' | John 6:9 |  | mi,ki,je | lunch
+QB0419 | pic | 2 | 10 | Who dreamed about this? | Jacob | Joseph;Daniel;Solomon | Genesis 28:12 |  | ch | ladder
+QB0420 | pic | 1 | 4 | Which baby was placed in this by the river? | Moses | Samuel;Isaac;Jesus | Exodus 2:3 |  | ki | basket
+QB0421 | pic | 1 | 4 | What does this picture tell us about Jesus? | He is risen | He was baptised;He was tempted;He calmed the sea | Matthew 28:6 |  | je,sa | tomb
+QB0422 | pic | 1 | 4 | Who followed this sign to find the child Jesus? | The wise men | The shepherds;The disciples;The priests | Matthew 2:9 |  | je | star
+QB0423 | pic | 2 | 10 | What does Ephesians 6 call this piece of armor? | The shield of faith | The helmet of salvation;The belt of truth;The sword of the Spirit | Ephesians 6:16 |  | cl,pf | shield
+QB0424 | pic | 2 | 10 | Which special day does this picture remind us of? | Pentecost | Passover;The Sabbath;The day Jericho fell | Acts 2:3 |  | hs | flames
+QB0425 | pic | 2 | 10 | Which parable is about building on this? | The wise and foolish builders | The sower;The lost coin;The talents | Matthew 7:24 |  | pa,cl | house
+QB0426 | mc | 1 | 4 | In the parable of the lost sheep, how many sheep did the man have? | 100 | 10;12;50 | Luke 15:4 |  | pa | 
+QB0427 | mc | 1 | 4 | In the parable of the good Samaritan, who stopped to help the wounded man? | A Samaritan | A priest;A Levite;A soldier | Luke 10:33 |  | pa,cl | 
+QB0428 | mc | 2 | 10 | What did the prodigal son feed when his money was gone? | Swine | Sheep;Camels;Goats | Luke 15:15 |  | pa | 
+QB0429 | mc | 2 | 10 | What did the father put on the prodigal son's hand? | A ring | A bracelet;A cord;A seal | Luke 15:22 |  | pa,sa | 
+QB0430 | mc | 2 | 10 | In the parable of the sower, what happened to the seed by the wayside? | Birds devoured it | Thorns choked it;The sun scorched it;It gave a crop | Matthew 13:4 |  | pa | 
+QB0431 | mc | 2 | 10 | How many virgins were in the parable about the lamps? | 10 | 5;7;12 | Matthew 25:1 |  | pa | 
+QB0432 | mc | 2 | 10 | What did the servant with one talent do with it? | He hid it in the ground | He gave it away;He doubled it;He lost it at sea | Matthew 25:25 |  | pa,cl | 
+QB0433 | mc | 1 | 4 | Where did the wise man build his house? | On the rock | On the sand;In the valley;By the sea | Matthew 7:24 |  | pa,cl | 
+QB0434 | mc | 3 | 13 | In the parable, what did the rich fool plan to build? | Greater barns | A palace;A tower;A temple | Luke 12:18 |  | pa,cl | 
+QB0435 | mc | 2 | 10 | What did the woman lose in the parable with ten of them? | A silver coin | A lamp;A sheep;A ring | Luke 15:8 |  | pa,wo | 
+QB0436 | mc | 3 | 13 | In the parable about prayer, which man went home justified? | The tax collector | The Pharisee;The priest;The Levite | Luke 18:13 to 14 |  | pa,pf | 
+QB0437 | mc | 1 | 4 | Who brought Samuel to serve at the house of the LORD as a child? | Hannah | Ruth;Naomi;Deborah | 1 Samuel 1:24 to 27 |  | ki,wo | 
+QB0438 | mc | 2 | 10 | Who watched over baby Moses from a distance? | His sister | His grandmother;An angel;Aaron | Exodus 2:4 |  | ki | 
+QB0439 | mc | 2 | 10 | What had happened to Jairus' daughter when Jesus reached her? | She had died | She had run away;She was blind;She was lost | Mark 5:35 to 41 | Jesus raised her to life. | ki,mi | 
+QB0440 | mc | 2 | 10 | About how old was Jairus' daughter? | 12 | 7;10;16 | Mark 5:42 |  | ki | 
+QB0441 | mc | 3 | 13 | What did Paul say Timothy had known from childhood? | The Holy Scriptures | The city of Rome;The trade of tentmaking;The twelve apostles | 2 Timothy 3:15 |  | ki,cl | 
+QB0442 | mc | 1 | 4 | What did baby Jesus sleep in? | A manger | A basket;A cradle of gold;A boat | Luke 2:7 |  | ki,je | 
+QB0443 | mc | 2 | 10 | What does Proverbs 22:6 tell parents to do? | Train up a child in the way he should go | Give a child many gifts;Send a child to the city;Teach a child to fight | Proverbs 22:6 |  | ki,ps,cl | 
+QB0444 | mc | 2 | 10 | Which king was hidden as a baby in the house of the LORD for six years? | Joash | Josiah;Solomon;Hezekiah | 2 Kings 11:2 to 3 |  | ki,kj | 
+QB0445 | mc | 1 | 4 | What did God promise to give Abraham as many as the stars? | Descendants | Cattle;Cities;Years | Genesis 15:5 |  | bp | 
+QB0446 | mc | 2 | 10 | Which commandment is the first with a promise? | Honor your father and mother | You shall not steal;Remember the Sabbath;You shall not covet | Ephesians 6:2 |  | bp,cl | 
+QB0447 | mc | 2 | 10 | What did Jesus promise to be with us until? | The end of the age | The next Sabbath;The rebuilding of the temple;The next Passover | Matthew 28:20 |  | bp,je | 
+QB0448 | mc | 2 | 10 | What did Jesus say He was going to prepare for His disciples? | A place | A feast;A boat;An army | John 14:2 |  | bp,je | 
+QB0449 | mc | 2 | 10 | In Isaiah 41:10, why does God tell His people not to fear? | He is with them | They are strong;The enemy is weak;The night is short | Isaiah 41:10 |  | bp | 
+QB0450 | mc | 3 | 13 | What does Malachi say God will open for those who bring the tithe? | The windows of heaven | The gates of the temple;The Red Sea;The storehouse of kings | Malachi 3:10 |  | bp,cl | 
+QB0451 | mc | 1 | 4 | What does Jesus teach us to do for our enemies? | Love them | Ignore them;Fight them;Fear them | Matthew 5:44 |  | cl,je | 
+QB0452 | mc | 2 | 10 | What did Jesus say His followers are in the world? | The light of the world | The kings of the world;The judges of the world;The stars of the world | Matthew 5:14 |  | cl | 
+QB0453 | mc | 2 | 10 | What should we do before the sun goes down, according to Ephesians? | Let go of our wrath | Finish our work;Eat our bread;Lock our doors | Ephesians 4:26 |  | cl | 
+QB0454 | mc | 2 | 10 | Which kind of giver does God love? | A cheerful giver | A wealthy giver;A secret giver;A quick giver | 2 Corinthians 9:7 |  | cl | 
+QB0455 | mc | 2 | 10 | What does James say every person should be swift to do? | Hear | Speak;Judge;Run | James 1:19 |  | cl | 
+QB0456 | mc | 3 | 13 | What does Romans 12:2 say should be renewed? | Your mind | Your strength;Your house;Your promises | Romans 12:2 |  | cl | 
+QB0457 | mc | 2 | 10 | What does 1 Corinthians 6 call the body of a believer? | A temple of the Holy Spirit | A house of clay;A field of wheat;A lamp of gold | 1 Corinthians 6:19 |  | cl,hs | 
+QB0458 | mc | 3 | 13 | Which three things remain in 1 Corinthians 13? | Faith, hope and love | Peace, joy and hope;Grace, mercy and truth;Wisdom, power and love | 1 Corinthians 13:13 |  | cl | 
+QB0459 | mc | 2 | 10 | What does Proverbs tell the lazy person to go and watch? | The ant | The bee;The lion;The eagle | Proverbs 6:6 |  | ps,cl | 
+QB0460 | mc | 2 | 10 | What does the first psalm compare a godly person to? | A tree planted by rivers of water | A lion in the forest;A city on a hill;A lamp in a window | Psalm 1:3 |  | ps | 
+QB0461 | mc | 3 | 13 | Which king wrote Psalm 51 after Nathan confronted him? | David | Solomon;Saul;Hezekiah | Psalm 51:1 |  | ps,kj,sa | 
+QB0462 | mc | 2 | 10 | What does Proverbs say goes before destruction? | Pride | Laughter;Poverty;Sleep | Proverbs 16:18 |  | ps,cl | 
+QB0463 | mc | 2 | 10 | What does Psalm 119:11 say the writer hid in his heart? | God's word | His fear;His gold;His sin | Psalm 119:11 |  | ps,mv | 
+QB0464 | mc | 2 | 10 | What does Proverbs say a merry heart is like? | Medicine | Honey;Gold;Music | Proverbs 17:22 |  | ps | 
+QB0465 | mc | 1 | 4 | How does the Lord's Prayer begin? | Our Father in heaven | Holy, holy, holy;The LORD is my shepherd;Lord, hear my cry | Matthew 6:9 |  | pf | 
+QB0466 | mc | 2 | 10 | What did the apostles ask the Lord to increase? | Their faith | Their number;Their money;Their courage | Luke 17:5 |  | pf,di | 
+QB0467 | mc | 2 | 10 | How many times did Jesus go away to pray in Gethsemane? | Three | One;Seven;Two | Matthew 26:44 |  | pf,je | 
+QB0468 | mc | 2 | 10 | What were Paul and Silas doing at midnight in prison? | Praying and singing hymns | Sleeping;Planning an escape;Writing letters | Acts 16:25 |  | pf | 
+QB0469 | mc | 2 | 10 | What did the church do while Peter was in prison? | They prayed to God for him | They paid the guards;They left the city;They built a gate | Acts 12:5 |  | pf | 
+QB0470 | mc | 3 | 13 | Whose faith did Jesus call great, greater than any in Israel? | A centurion's | Nicodemus';Jairus';Zacchaeus' | Matthew 8:10 |  | pf | 
+QB0471 | mc | 2 | 10 | What size of faith did Jesus say could move a mountain? | A mustard seed | A grain of sand;A pearl;A fig | Matthew 17:20 |  | pf | 
+QB0472 | mc | 3 | 13 | Who stayed in the temple with prayers and fastings night and day? | Anna | Elizabeth;Martha;Dorcas | Luke 2:36 to 37 |  | pf,wo | 
+QB0473 | mc | 1 | 4 | In what form did the Holy Spirit come down on Jesus at His baptism? | Like a dove | Like fire;Like rain;Like a cloud | Matthew 3:16 |  | hs,je | 
+QB0474 | mc | 2 | 10 | What appeared above the disciples at Pentecost? | Divided tongues, as of fire | A bright star;A rainbow;Twelve crowns | Acts 2:3 |  | hs | 
+QB0475 | mc | 2 | 10 | What name did Jesus give the Holy Spirit in John 14:26? | The Helper | The Shepherd;The Lamb;The Prophet | John 14:26 |  | hs | 
+QB0476 | mc | 3 | 13 | Who lied to the Holy Spirit about the price of some land? | Ananias and Sapphira | Aquila and Priscilla;Paul and Silas;Eunice and Lois | Acts 5:1 to 3 |  | hs,cl | 
+QB0477 | mc | 3 | 13 | Who tried to buy the power of the Holy Spirit with money? | Simon the sorcerer | Demetrius;Elymas;Cornelius | Acts 8:18 to 20 |  | hs | 
+QB0478 | mc | 2 | 10 | What does Jesus say the Holy Spirit will guide us into? | All truth | Great riches;The wilderness;The temple | John 16:13 |  | hs | 
+QB0479 | mc | 3 | 13 | In whose house did the Holy Spirit fall upon the Gentiles as Peter preached? | Cornelius | Lydia;Simon the tanner;Jason | Acts 10:24 to 44 |  | hs,sa | 
+QB0480 | mc | 1 | 4 | What did John the Baptist call Jesus, who takes away the sin of the world? | The Lamb of God | The Son of David;The Good Shepherd;The Bread of Life | John 1:29 |  | sa,je | 
+QB0481 | mc | 2 | 10 | What did Paul tell the jailer to do to be saved? | Believe on the Lord Jesus Christ | Pay a fine;Climb a mountain;Travel to Jerusalem | Acts 16:31 |  | sa | 
+QB0482 | mc | 2 | 10 | To whom did Jesus say, "You must be born again"? | Nicodemus | Zacchaeus;Peter;Pilate | John 3:7 |  | sa | 
+QB0483 | mc | 2 | 10 | What happens in heaven when one sinner repents? | There is joy | There is silence;A trumpet sounds;A star falls | Luke 15:7 |  | sa | 
+QB0484 | mc | 3 | 13 | What tore from top to bottom when Jesus died? | The veil of the temple | The robe of the high priest;The sail of a ship;The scroll of Isaiah | Matthew 27:51 |  | sa,je | 
+QB0485 | mc | 2 | 10 | What did Jesus say on the cross when His work was complete? | It is finished | I am the door;Follow Me;Peace, be still | John 19:30 |  | sa,je | 
+QB0486 | mc | 1 | 4 | How many disciples did Jesus choose as apostles? | 12 | 7;10;70 | Luke 6:13 |  | di,je | 
+QB0487 | mc | 2 | 10 | Which two brothers did Jesus call the Sons of Thunder? | James and John | Peter and Andrew;Philip and Nathanael;Judas and Simon | Mark 3:17 |  | di | 
+QB0488 | mc | 2 | 10 | Which disciple refused to believe until he saw the nail marks? | Thomas | Philip;Andrew;Matthew | John 20:24 to 25 |  | di | 
+QB0489 | mc | 2 | 10 | What did Jesus say He would make Peter and Andrew? | Fishers of men | Kings of Israel;Builders of ships;Priests of the temple | Matthew 4:19 |  | di,je | 
+QB0490 | mc | 3 | 13 | Which disciple brought his brother Peter to Jesus? | Andrew | John;Philip;James | John 1:40 to 42 |  | di | 
+QB0491 | mc | 3 | 13 | Which apostle was killed with the sword by King Herod? | James, the brother of John | Peter;Andrew;Thomas | Acts 12:2 |  | di | 
+QB0492 | mc | 3 | 13 | To which disciple did Jesus give the care of His mother? | The disciple whom He loved | Judas;Thomas;Matthew | John 19:26 to 27 |  | di,je | 
+QB0493 | mc | 2 | 10 | Which woman gave two mites, all that she had? | A poor widow | Lydia;Martha;Joanna | Mark 12:42 to 44 |  | wo,cl | 
+QB0494 | mc | 2 | 10 | Who was the sister of Moses who led the women with timbrels? | Miriam | Deborah;Zipporah;Hannah | Exodus 15:20 |  | wo | 
+QB0495 | mc | 3 | 13 | Which woman was raised to life by Peter at Joppa? | Dorcas | Rhoda;Lydia;Phoebe | Acts 9:36 to 41 |  | wo,mi | 
+QB0496 | mc | 3 | 13 | Who taught Apollos the way of God more accurately with her husband? | Priscilla | Lydia;Eunice;Joanna | Acts 18:26 |  | wo | 
+QB0497 | mc | 1 | 4 | On which day did God rest from His work of creation? | The seventh day | The first day;The third day;The sixth day | Genesis 2:2 |  | cr | 
+QB0498 | mc | 1 | 4 | In whose image did God create man? | His own image | The image of angels;The image of the animals;The image of the stars | Genesis 1:27 |  | cr | 
+QB0499 | mc | 2 | 10 | What did God call the dry land? | Earth | Heaven;Eden;Seas | Genesis 1:10 |  | cr | 
+QB0500 | mc | 2 | 10 | What did God make from the rib of the man? | A woman | A garden;A river;An angel | Genesis 2:22 |  | cr,wo | 
+QB0501 | mc | 2 | 10 | Who gave names to all the animals? | Adam | Noah;Eve;Enoch | Genesis 2:20 |  | cr | 
+QB0502 | mc | 1 | 4 | What did Jesus say to the storm? | Peace, be still | Go away;Let there be light;Come forth | Mark 4:39 |  | mi,je | 
+QB0503 | mc | 2 | 10 | How many loaves did Jesus use to feed the four thousand? | 7 | 5;2;12 | Matthew 15:34 |  | mi | 
+QB0504 | mc | 2 | 10 | What did the sick woman touch to be healed? | The hem of Jesus' garment | His hand;His staff;His feet | Matthew 9:20 to 22 |  | mi,wo,pf | 
