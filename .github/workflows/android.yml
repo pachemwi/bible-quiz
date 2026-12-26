@@ -31,7 +31,12 @@ jobs:
           distribution: temurin
           java-version: 21
           cache: gradle
-      - uses: android-actions/setup-android@v3
+      # The runner already has the Android SDK; accept its licences so Gradle can
+      # fetch the exact platform and build tools the project needs.
+      - name: Android SDK licences
+        run: |
+          SDKM="$(ls -d "$ANDROID_HOME"/cmdline-tools/*/bin | sort -V | tail -1)/sdkmanager"
+          yes | "$SDKM" --licenses > /dev/null || true
 
       - run: npm ci
       - run: npm run build
