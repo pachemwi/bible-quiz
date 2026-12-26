@@ -4,6 +4,7 @@ import { backupIsDue, saveBackupFile, snoozeBackupReminder } from '../db/backup'
 import type { AppData, BankState } from '../app';
 import { MODE_TITLES, type Session, type SessionMode } from '../modes/session';
 import { ChooseQuestions } from '../components/ChooseQuestions';
+import { ScoringFields } from '../components/ScoringFields';
 import { countForMode, matching, type Filters } from '../engine/filter';
 import { navigate } from '../router';
 import { createSession, usableCount } from '../modes/create';
@@ -186,9 +187,6 @@ function ResumeCard({ session, onResume, onDiscard }: { session: Session; onResu
 
 function TeamsCard() {
   const [teams, setTeams] = useSetting('teams');
-  const [pointsMode, setPointsMode] = useSetting('pointsMode');
-  const [seconds, setSeconds] = useSetting('seconds');
-  const [beep, setBeep] = useSetting('beep');
   const setCount = (n: number) => setTeams(Array.from({ length: n }, (_, i) => teams[i] ?? `Team ${i + 1}`));
 
   return (
@@ -218,24 +216,7 @@ function TeamsCard() {
           </div>
         ))}
       </div>
-      <label for="points-mode">{t('pointsSystem')}</label>
-      <select id="points-mode" value={pointsMode} onChange={(e) => setPointsMode(e.currentTarget.value as 'level' | 'one')}>
-        <option value="level">{t('pointsLevel')}</option>
-        <option value="one">{t('pointsOne')}</option>
-      </select>
-      <label for="seconds">{t('timePerQuestion')}</label>
-      <select id="seconds" value={seconds} onChange={(e) => setSeconds(Number(e.currentTarget.value) as 0 | 15 | 30 | 60)}>
-        <option value={0}>{t('noTimer')}</option>
-        {[15, 30, 60].map((n) => (
-          <option key={n} value={n}>
-            {t('secondsN', { n })}
-          </option>
-        ))}
-      </select>
-      <label class="check">
-        <input type="checkbox" checked={beep} onChange={(e) => setBeep(e.currentTarget.checked)} />
-        <span>{t('beepSetting')}</span>
-      </label>
+      <ScoringFields />
     </section>
   );
 }

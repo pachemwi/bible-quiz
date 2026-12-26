@@ -6,6 +6,7 @@ import { loadSuppliedBank } from './bank/load';
 import type { Question } from './bank/types';
 import { db, type QuestionMark, type Quiz } from './db/db';
 import { recordFirstUse } from './db/backup';
+import { applyAppearance, useSetting } from './settings';
 import { TabBar } from './components/TabBar';
 import { PlayScreen } from './screens/PlayScreen';
 import { GameScreen } from './screens/GameScreen';
@@ -39,6 +40,12 @@ export function App() {
   const [persisted, setPersisted] = useState<boolean | null>(null);
   const [applyUpdate, setApplyUpdate] = useState<(() => void) | null>(null);
   const filtersLoaded = useRef(false);
+  // Applied only once loaded, so the size chosen last time is not briefly undone.
+  const [textSize, , sizeLoaded] = useSetting('textSize');
+  const [theme, , themeLoaded] = useSetting('theme');
+  useEffect(() => {
+    if (sizeLoaded && themeLoaded) applyAppearance(textSize, theme);
+  }, [textSize, theme, sizeLoaded, themeLoaded]);
 
   // Reload everything from the device. Cheap: the bank is cached in memory.
   const refresh = useCallback(async () => {
@@ -163,7 +170,7 @@ export function App() {
         {route === 'add' && <AddScreen data={data} editId={param} onChanged={refresh} />}
         {route === 'output' && OUTPUT_KINDS.includes(param as OutputKind) && <OutputScreen key={param} kind={param as OutputKind} data={data} filters={filters} />}
         {route === 'results' &&<ResultsScreen data={data} playFilters={filters} onStart={start} />}
-        {route === 'settings' && <SettingsScreen bank={bank} persisted={persisted} onDataChanged={refresh} />}
+        {route === 'settings' && <SettingsScreen bank={bank} persisted={persisted} onDataChanged={refresh} filters={filters} setFilters={setFilters} />}
         {route === 'game' && <GameScreen session={session} pool={data.questions} onEnd={end} onRestart={restart} setGame={setGame} />}
       </main>
       {!inGame && <TabBar active={route} />}

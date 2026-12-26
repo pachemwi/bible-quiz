@@ -13,6 +13,14 @@
     <meta name="apple-mobile-web-app-title" content="Bible Quiz" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <title>Bible Quiz Bank</title>
+    <script>
+      // Text size and colours chosen in Settings, applied before the first paint.
+      try {
+        var a = JSON.parse(localStorage.getItem('bq-appearance') || '{}'), e = document.documentElement;
+        if (a.textSize && a.textSize !== 'normal') e.dataset.size = a.textSize;
+        if (a.theme && a.theme !== 'auto') e.dataset.theme = a.theme;
+      } catch (err) {}
+    </script>
   </head>
   <body>
     <div id="app"></div>

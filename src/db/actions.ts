@@ -57,3 +57,15 @@ export async function saveQuiz(name: string, question_ids: string[], id?: string
 }
 
 export const deleteQuiz = (id: string) => db.quizzes.delete(id);
+
+/** Deletes every result and empties the wrong-answers list (Settings, spec 11.6). */
+export async function deleteAllResults() {
+  const now = Date.now();
+  await db.transaction('rw', db.results, db.marks, async () => {
+    await db.results.clear();
+    await db.marks.filter((m) => !!m.wrong).modify((m) => {
+      m.wrong = false;
+      m.updatedAt = now;
+    });
+  });
+}

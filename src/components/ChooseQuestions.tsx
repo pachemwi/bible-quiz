@@ -1,7 +1,7 @@
 // "Choose questions" panel (spec section 6): source, filters, number, and
 // leave out questions already asked. Shows the matching count as filters change.
 import { useEffect, useState } from 'preact/hooks';
-import { t, TYPE_NAMES } from '../strings';
+import { t, TYPE_NAMES, type StringKey } from '../strings';
 import { QUESTION_TYPES, TOPIC_CODES, type QuestionType, type TopicCode } from '../bank/types';
 import { TOPIC_NAMES } from '../bank/topics';
 import { SECTIONS, type SectionCode } from '../bible/books';
@@ -9,7 +9,10 @@ import { DEFAULT_FILTERS, type Filters, type Source, type AgeGroup } from '../en
 import { startFresh } from '../db/actions';
 import type { Quiz } from '../db/db';
 
-const COUNTS = [5, 10, 15, 20, 25, 30, 40, 50];
+export const COUNTS = [5, 10, 15, 20, 25, 30, 40, 50];
+export const AGE_OPTIONS: [AgeGroup, StringKey][] = [
+  ['any', 'anyAge'], ['4-6', 'age46'], ['7-9', 'age79'], ['10-12', 'age1012'], ['teen', 'ageTeen'], ['adult', 'ageAdult'],
+];
 
 export function ChooseQuestions({
   filters: f,
@@ -79,12 +82,11 @@ export function ChooseQuestions({
             <div>
               <label for="f-age">{t('ageGroup')}</label>
               <select id="f-age" value={f.age} onChange={(e) => set({ age: e.currentTarget.value as AgeGroup })}>
-                <option value="any">{t('anyAge')}</option>
-                <option value="4-6">{t('age46')}</option>
-                <option value="7-9">{t('age79')}</option>
-                <option value="10-12">{t('age1012')}</option>
-                <option value="teen">{t('ageTeen')}</option>
-                <option value="adult">{t('ageAdult')}</option>
+                {AGE_OPTIONS.map(([v, k]) => (
+                  <option key={v} value={v}>
+                    {t(k)}
+                  </option>
+                ))}
               </select>
             </div>
             <div>

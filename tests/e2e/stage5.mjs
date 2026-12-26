@@ -205,6 +205,9 @@ await check('Points board: five topics, squares by value, a used square cannot b
 
 await check('Pick a number: teams choose their own number, it is ticked off, wrong passes on', async () => {
   const n = Number(await page.inputValue('#f-count'));
+  // Multiple choice only, so every number has Right and Wrong (Rapid fire lists have neither).
+  if (!(await page.locator('#f-type').count())) await page.getByRole('button', { name: /More filters/ }).click();
+  await page.selectOption('#f-type', 'mc');
   assert((await page.getByTestId('mode-count-numbers').innerText()).includes(`${n} numbers`), await page.getByTestId('mode-count-numbers').innerText());
   await start('numbers');
   await page.getByTestId('numbers').waitFor();
@@ -240,6 +243,7 @@ await check('Pick a number: teams choose their own number, it is ticked off, wro
   assert(saved, 'result not saved');
   await page.getByRole('button', { name: 'Back to Play' }).click();
   await page.getByTestId('mode-team').waitFor();
+  await page.selectOption('#f-type', 'all');
 });
 
 await check('Spin and answer: the wheel picks a type and opens a question of that type', async () => {

@@ -28,19 +28,6 @@
   --fs-game: 2rem; /* read at arm's length (spec §11.4) */
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --c-bg: #121417;
-    --c-surface: #1d2127;
-    --c-text: #f2f2f2;
-    --c-text-muted: #c4c4c4;
-    --c-primary: #8fb4e3;
-    --c-on-primary: #0d1b2a;
-    --c-right: #6fd394;
-    --c-wrong: #ff8a8a;
-    --c-border: #3a404a;
-  }
-}
 
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -79,9 +66,6 @@ button {
   --c-surface-2: #ece8de;
   --c-banner: #fff4d6;
   --c-banner-border: #d98e04;
-}
-@media (prefers-color-scheme: dark) {
-  :root { --c-surface-2: #262b33; --c-banner: #3a2f12; --c-banner-border: #d98e04; }
 }
 
 h1, h2 { line-height: 1.25; }
@@ -173,9 +157,6 @@ button:disabled { opacity: 0.55; cursor: default; }
   --c-picked-bg: #e5ecf6;
   --fs-q: clamp(1.35rem, 5.2vw, 2.1rem);
   --fs-choice: clamp(1.05rem, 4vw, 1.35rem);
-}
-@media (prefers-color-scheme: dark) {
-  :root { --c-right-bg: #12301d; --c-wrong-bg: #3a1616; --c-picked-bg: #1f2d44; }
 }
 .small { font-size: 0.875rem; }
 .center { text-align: center; }
@@ -398,7 +379,7 @@ button.team-chip {
 button.team-chip.is-turn { border: 3px solid var(--c-primary); background: var(--c-picked-bg); }
 .team-name { font-size: 0.85rem; font-weight: 700; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .team-score { font-size: 1.5rem; font-weight: 800; line-height: 1.1; }
-button.undo { min-height: 40px; font-size: 0.9rem; }
+button.undo { min-height: 44px; font-size: 0.9rem; }
 .adjust { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-2); }
 
 .team-turn { display: flex; flex-direction: column; gap: var(--space-3); }
@@ -415,7 +396,6 @@ button.undo { min-height: 40px; font-size: 0.9rem; }
 .judge button { min-height: 72px; font-size: 1.4rem; font-weight: 800; }
 .right-btn { background: var(--c-right); color: #fff; }
 .wrong-btn { background: var(--c-wrong); color: #fff; }
-@media (prefers-color-scheme: dark) { .right-btn, .wrong-btn { color: #0d1b2a; } }
 
 .countdown { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--radius); padding: var(--space-2) var(--space-3); }
 .countdown-num { font-size: 2.5rem; font-weight: 800; font-variant-numeric: tabular-nums; min-width: 2ch; line-height: 1; }
@@ -528,3 +508,34 @@ button.link-btn { background: none; border: 0; color: var(--c-primary); text-dec
   .answer-key { break-before: page; page-break-before: always; }
   .toast { display: none !important; }
 }
+
+/* ---------- Dark colours and text size (Stage 8) ----------
+   Dark follows the phone unless Settings chooses Light or Dark (data-theme on <html>).
+   Text size adds to the phone's own text size (data-size on <html>). */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --c-bg: #121417; --c-surface: #1d2127; --c-text: #f2f2f2; --c-text-muted: #c4c4c4;
+    --c-primary: #8fb4e3; --c-on-primary: #0d1b2a; --c-right: #6fd394; --c-wrong: #ff8a8a; --c-border: #3a404a;
+    --c-surface-2: #262b33; --c-banner: #3a2f12; --c-banner-border: #d98e04;
+    --c-right-bg: #12301d; --c-wrong-bg: #3a1616; --c-picked-bg: #1f2d44;
+    color-scheme: dark;
+  }
+  :root:not([data-theme="light"]) .right-btn, :root:not([data-theme="light"]) .wrong-btn { color: #0d1b2a; }
+}
+:root[data-theme="dark"] {
+  --c-bg: #121417; --c-surface: #1d2127; --c-text: #f2f2f2; --c-text-muted: #c4c4c4;
+    --c-primary: #8fb4e3; --c-on-primary: #0d1b2a; --c-right: #6fd394; --c-wrong: #ff8a8a; --c-border: #3a404a;
+    --c-surface-2: #262b33; --c-banner: #3a2f12; --c-banner-border: #d98e04;
+    --c-right-bg: #12301d; --c-wrong-bg: #3a1616; --c-picked-bg: #1f2d44;
+    color-scheme: dark;
+}
+:root[data-theme="dark"] .right-btn, :root[data-theme="dark"] .wrong-btn { color: #0d1b2a; }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-size="large"] { font-size: 112.5%; }
+:root[data-size="xlarge"] { font-size: 125%; }
+
+/* ---------- Settings (Stage 8) ---------- */
+fieldset.choice-group { border: 0; padding: 0; margin: var(--space-3) 0 0; min-width: 0; }
+fieldset.choice-group legend { font-weight: 600; padding: 0; margin-bottom: var(--space-1); }
+fieldset.choice-group label.radio { display: flex; margin: 0; min-height: 44px; }
+.plain-list { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: var(--space-1); }
