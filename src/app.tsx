@@ -1,45 +1,63 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useCallback, useEffect, useState } from 'preact/hooks';
 import { t } from './strings';
 import { setupOffline, requestPersistence } from './pwa';
-import type { QuestionBank, VerseFile } from './bank/types';
+import { useRoute } from './router';
+import { loadSuppliedBank } from './bank/load';
+import { db } from './db/db';
+import { recordFirstUse } from './db/backup';
+import { TabBar } from './components/TabBar';
+import { PlayScreen } from './screens/PlayScreen';
+import { GameScreen } from './screens/GameScreen';
+import { SettingsScreen } from './screens/SettingsScreen';
+import { BankScreen, AddScreen, ResultsScreen } from './screens/Placeholders';
 
-// Stage 0 placeholder. Stage 2 replaces this with the six screens (spec §11).
+export type BankState =
+  | { status: 'loading' }
+  | { status: 'error' }
+  | { status: 'ready'; total: number; own: number; version: number };
+
 export function App() {
-  const [offlineReady, setOfflineReady] = useState(false);
+  const route = useRoute();
+  const [bank, setBank] = useState<BankState>({ status: 'loading' });
   const [persisted, setPersisted] = useState<boolean | null>(null);
   const [applyUpdate, setApplyUpdate] = useState<(() => void) | null>(null);
-  const [bankInfo, setBankInfo] = useState<{ count: number; passages: number } | null | undefined>(undefined);
 
-  useEffect(() => {
-    setupOffline((apply) => setApplyUpdate(() => apply), () => setOfflineReady(true));
-    requestPersistence().then(setPersisted);
-    // Stage 1 check: the bank and verse files load (from the offline cache once installed).
-    Promise.all([
-      fetch('data/bank-v1.json').then((r) => r.json() as Promise<QuestionBank>),
-      fetch('data/verses-web-v1.json').then((r) => r.json() as Promise<VerseFile>),
-    ])
-      .then(([bank, verses]) => setBankInfo({ count: bank.count, passages: Object.keys(verses.passages).length }))
-      .catch(() => setBankInfo(null));
+  const loadBank = useCallback(async () => {
+    try {
+      const [supplied, own] = await Promise.all([loadSuppliedBank(), db.ownQuestions.count()]);
+      setBank({ status: 'ready', total: supplied.count + own, own, version: supplied.version });
+    } catch {
+      setBank({ status: 'error' });
+    }
   }, []);
 
+  useEffect(() => {
+    setupOffline((apply) => setApplyUpdate(() => apply), () => {});
+    requestPersistence().then(setPersisted).catch(() => setPersisted(false));
+    void recordFirstUse();
+    void loadBank();
+  }, [loadBank]);
+
+  const inGame = route === 'game';
+
   return (
-    <main style={{ padding: 'var(--space-4) var(--space-3)', maxWidth: 640, margin: '0 auto' }}>
-      <h1 style={{ fontSize: 'var(--fs-xl)', color: 'var(--c-primary)', margin: '0 0 var(--space-2)' }}>
-        {t('appName')}
-      </h1>
-      <p style={{ color: 'var(--c-text-muted)' }}>{t('tagline')}</p>
-      <p>✓ {t('stage0Ready')}</p>
-      <p>
-        {offlineReady || navigator.serviceWorker?.controller ? '✓ ' + t('offlineReady') : '… ' + t('offlinePreparing')}
-      </p>
-      {persisted !== null && <p>{persisted ? '✓ ' + t('storageKept') : '! ' + t('storageNotKept')}</p>}
-      {bankInfo === null && <p>! {t('bankFailed')}</p>}
-      {bankInfo && (
-        <p>
-          ✓ {bankInfo.count} {t('bankLoaded')} {bankInfo.passages} {t('passagesLoaded')}
-        </p>
+    <div class={inGame ? 'shell in-game' : 'shell'}>
+      {/* Never offer an update during a game: reloading would interrupt it. */}
+      {applyUpdate && !inGame && (
+        <div class="update-bar" role="status">
+          <span>{t('updateReady')}</span>
+          <button onClick={applyUpdate}>{t('updateNow')}</button>
+        </div>
       )}
-      {applyUpdate &&<button onClick={applyUpdate}>{t('updateNow')}</button>}
-    </main>
+      <main class={inGame ? 'main-game' : 'main'} id="main">
+        {route === 'play' && <PlayScreen bank={bank} />}
+        {route === 'bank' && <BankScreen bank={bank} />}
+        {route === 'add' && <AddScreen />}
+        {route === 'results' && <ResultsScreen />}
+        {route === 'settings' && <SettingsScreen bank={bank} persisted={persisted} onDataChanged={loadBank} />}
+        {route === 'game' && <GameScreen />}
+      </main>
+      {!inGame && <TabBar active={route} />}
+    </div>
   );
 }
