@@ -4,7 +4,7 @@ import type { Question, QuestionType } from '../bank/types.ts';
 
 export type Mode =
   | 'practice' | 'flash' | 'speed' | 'corners' | 'whatsapp' | 'print' | 'homework'
-  | 'team' | 'rounds' | 'board' | 'wheel';
+  | 'team' | 'rounds' | 'board' | 'wheel' | 'numbers';
 
 export const MODE_EXCLUDES: Record<Mode, QuestionType[]> = {
   practice: ['rapid'],
@@ -18,6 +18,7 @@ export const MODE_EXCLUDES: Record<Mode, QuestionType[]> = {
   rounds: [],
   board: [],
   wheel: [],
+  numbers: [],
 };
 
 export const allowedIn = (mode: Mode) => (q: Question) => !MODE_EXCLUDES[mode].includes(q.type);

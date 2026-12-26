@@ -485,3 +485,8 @@ label.first { margin-top: 0; }
 .result-list li:first-child { border-top: 0; }
 .result-list p { margin: var(--space-1) 0; overflow-wrap: anywhere; }
 button.link-btn { background: none; border: 0; color: var(--c-primary); text-decoration: underline; padding: 0; min-height: 44px; font-weight: 600; }
+
+/* ---------- Pick a number ---------- */
+.numbers { display: grid; grid-template-columns: repeat(auto-fill, minmax(60px, 1fr)); gap: var(--space-2); margin: var(--space-3) 0; }
+.number-cell { min-height: 60px; font-size: 1.5rem; font-weight: 800; padding: 0; }
+.number-cell.used { background: var(--c-border); color: var(--c-text-muted); }

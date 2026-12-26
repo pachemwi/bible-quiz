@@ -4,7 +4,7 @@ import type { Question } from '../bank/types';
 import type { GameState, Session } from '../modes/session';
 import { PracticeGame } from '../modes/PracticeGame';
 import { FlashGame } from '../modes/FlashGame';
-import { TeamBattle, RoundsGame, BoardGame, WheelGame } from '../modes/TeamGames';
+import { TeamBattle, RoundsGame, BoardGame, NumbersGame, WheelGame } from '../modes/TeamGames';
 import { CornersGame, SpeedGame } from '../modes/HallGames';
 import { useSetting } from '../settings';
 import { useWakeLock } from '../wakelock';
@@ -44,6 +44,7 @@ export function GameScreen({
         {g?.mode === 'team' && <TeamBattle key={session!.startedAt} game={g} {...common} />}
         {g?.mode === 'rounds' && <RoundsGame key={session!.startedAt} game={g} {...common} />}
         {g?.mode === 'board' && <BoardGame key={session!.startedAt} game={g} {...common} />}
+        {g?.mode === 'numbers' && <NumbersGame key={session!.startedAt} game={g} {...common} />}
         {g?.mode === 'wheel' && <WheelGame key={session!.startedAt} game={g} {...common} />}
         {g?.mode === 'corners' && <CornersGame key={session!.startedAt} game={g} setGame={setGame} onExit={onEnd} />}
         {g?.mode === 'speed' && (

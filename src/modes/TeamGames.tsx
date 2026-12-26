@@ -12,7 +12,7 @@ import { buildBoard, wheelSegments, questionForSegment } from '../engine/gameset
 import { Scoreboard } from '../components/team/Scoreboard';
 import { TeamTurn } from '../components/team/TeamTurn';
 import { TeamSummary } from '../components/team/TeamSummary';
-import type { BoardState, GameState, RoundsState, TeamBattleState, WheelState } from './session';
+import type { BoardState, GameState, NumbersState, RoundsState, TeamBattleState, WheelState } from './session';
 
 export interface TeamGameProps<S extends GameState> {
   game: S;
@@ -205,6 +205,56 @@ export function BoardGame(props: TeamGameProps<BoardState>) {
           );
         })}
       </div>
+    </Frame>
+  );
+}
+
+// ---------- Pick a number ----------
+// Each team in turn chooses a number; the question behind it is asked and the
+// number is ticked off. Wrong answers pass on as in Team battle.
+
+export function NumbersGame(props: TeamGameProps<NumbersState>) {
+  const { game, setGame, pool, seconds } = props;
+  if (game.finished) return <Summary {...props} />;
+  const update = (core: TeamCore) => setGame({ ...game, core });
+  const left = game.used.filter((u) => !u).length;
+
+  if (game.phase === 'play' && game.core.turn && game.cell !== undefined) {
+    const next = () => {
+      const used = game.used.map((u, i) => u || i === game.cell);
+      const core = closeTurn(game.core);
+      setGame({ ...game, used, core, phase: 'pick', cell: undefined, finished: used.every(Boolean) });
+    };
+    return (
+      <Frame core={game.core} update={update} sub={t('numberPicked', { n: game.cell + 1 })}>
+        <TeamTurn core={game.core} update={update} seconds={seconds} onNext={next} nextLabel={left <= 1 ? t('seeResults') : t('backToNumbers')} />
+      </Frame>
+    );
+  }
+
+  const team = game.core.teams[game.core.nextStarter % game.core.teams.length].name;
+  return (
+    <Frame core={game.core} update={update} sub={t('numbersLeft', { n: left })}>
+      <p class="turn-banner" role="status" data-testid="turn-banner">
+        {t('chooseNumber', { team })}
+      </p>
+      <div class="numbers" data-testid="numbers">
+        {game.queue.map((q, i) => (
+          <button
+            key={i}
+            class={`number-cell ${game.used[i] ? 'used' : ''}`}
+            disabled={game.used[i]}
+            data-testid={`number-${i + 1}`}
+            aria-label={game.used[i] ? t('numberUsed', { n: i + 1 }) : String(i + 1)}
+            onClick={() => setGame({ ...game, phase: 'play', cell: i, core: startTurn(game.core, prepare(q, pool)) })}
+          >
+            {game.used[i] ? '✓' : i + 1}
+          </button>
+        ))}
+      </div>
+      <button class="secondary wide" onClick={() => setGame({ ...game, finished: true })}>
+        {t('finishNow')}
+      </button>
     </Frame>
   );
 }

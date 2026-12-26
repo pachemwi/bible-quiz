@@ -110,6 +110,8 @@ export function PlayScreen({
 
           <ModeCard mode="board" title="boardTitle" desc="boardDesc" count={count('board')} countKey="squaresN" onStart={() => startMode('board')} />
 
+          <ModeCard mode="numbers" title="numbersTitle" desc="numbersDesc" count={count('numbers')} countKey="numbersN" onStart={() => startMode('numbers')} />
+
           <ModeCard mode="wheel" title="wheelTitle" desc="wheelDesc" count={count('wheel')} onStart={() => startMode('wheel')}>
             <label for="wheel-by">{t('wheelBy')}</label>
             <select id="wheel-by" value={wheelBy} onChange={(e) => setWheelBy(e.currentTarget.value as 'type' | 'topic')}>

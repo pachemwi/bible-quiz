@@ -57,6 +57,11 @@ export async function createSession(mode: SessionMode, ctx: CreateContext): Prom
       game = { mode, core: newCore(teams, pointsMode), pool, topics, cells: buildBoard(pool, topics), phase: 'setup' };
       break;
     }
+    case 'numbers': {
+      questions = pick(list, filters, 'numbers');
+      game = { mode, core: newCore(teams, pointsMode), queue: questions, used: questions.map(() => false), phase: 'pick' };
+      break;
+    }
     case 'wheel': {
       const pool = list.filter(allowedIn('wheel'));
       game = { mode, core: newCore(teams, pointsMode), pool, by: wheelBy, limit: Math.min(filters.count, pool.length), played: 0, rotation: 0, phase: 'spin' };

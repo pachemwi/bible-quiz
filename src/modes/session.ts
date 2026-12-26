@@ -10,7 +10,7 @@ import type { Prepared } from '../engine/prepare';
 import type { Outcome } from '../engine/results';
 import type { StringKey } from '../strings';
 
-export type SessionMode = Extract<Mode, 'practice' | 'flash' | 'team' | 'rounds' | 'board' | 'wheel' | 'corners' | 'speed'>;
+export type SessionMode = Extract<Mode, 'practice' | 'flash' | 'team' | 'rounds' | 'board' | 'numbers' | 'wheel' | 'corners' | 'speed'>;
 
 export interface Session {
   mode: SessionMode;
@@ -24,7 +24,7 @@ export interface Session {
   from?: 'results';
 }
 
-export type GameState = TeamBattleState | RoundsState | BoardState | WheelState | CornersState | SpeedState;
+export type GameState = TeamBattleState | RoundsState | BoardState | NumbersState | WheelState | CornersState | SpeedState;
 
 interface Finished {
   finished?: boolean;
@@ -70,6 +70,15 @@ export interface WheelState extends Finished {
   phase: 'spin' | 'landed' | 'play';
 }
 
+export interface NumbersState extends Finished {
+  mode: 'numbers';
+  core: TeamCore;
+  queue: Question[]; // the question behind each number, in number order
+  used: boolean[]; // ticked-off numbers
+  phase: 'pick' | 'play';
+  cell?: number;
+}
+
 export interface CornersState extends Finished {
   mode: 'corners';
   queue: Prepared[];
@@ -92,9 +101,9 @@ export interface SpeedState extends Finished {
   last?: { correct: boolean; answer: string };
 }
 
-export const TEAM_MODES: SessionMode[] = ['team', 'rounds', 'board', 'wheel'];
+export const TEAM_MODES: SessionMode[] = ['team', 'rounds', 'board', 'numbers', 'wheel'];
 
 export const MODE_TITLES: Record<SessionMode, StringKey> = {
   practice: 'practiceTitle', flash: 'flashTitle', team: 'teamTitle', rounds: 'roundsTitle',
-  board: 'boardTitle', wheel: 'wheelTitle', corners: 'cornersTitle', speed: 'speedTitle',
+  board: 'boardTitle', numbers: 'numbersTitle', wheel: 'wheelTitle', corners: 'cornersTitle', speed: 'speedTitle',
 };

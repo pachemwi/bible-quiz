@@ -203,6 +203,45 @@ await check('Points board: five topics, squares by value, a used square cannot b
   await backToPlay();
 });
 
+await check('Pick a number: teams choose their own number, it is ticked off, wrong passes on', async () => {
+  const n = Number(await page.inputValue('#f-count'));
+  assert((await page.getByTestId('mode-count-numbers').innerText()).includes(`${n} numbers`), await page.getByTestId('mode-count-numbers').innerText());
+  await start('numbers');
+  await page.getByTestId('numbers').waitFor();
+  assert((await page.locator('.number-cell').count()) === n, 'wrong number of numbers');
+  assert((await banner()).includes('Lions, choose a number'), await banner());
+  await noSideScroll(page);
+  await page.screenshot({ path: `${OUT}/numbers-360.png`, fullPage: true });
+  // Lions pick 3 and get it right.
+  await page.getByTestId('number-3').click();
+  const q = await currentQ();
+  await page.getByTestId('right').click();
+  assert((await score(0)) === levelPts(q), `${await score(0)}`);
+  await page.getByTestId('team-next').click();
+  const three = page.getByTestId('number-3');
+  assert((await three.innerText()) === '✓' && (await three.isDisabled()), 'number 3 not ticked off');
+  assert((await page.locator('.progress').innerText()).includes(`${n - 1} numbers left`), 'numbers left');
+  // Eagles pick 1, get it wrong, and it passes to Lions (two teams since the tie check).
+  assert((await banner()).includes('Eagles, choose a number'), await banner());
+  await page.getByTestId('number-1').click();
+  await page.getByTestId('wrong').click();
+  assert((await banner()).includes('Passed to Lions'), await banner());
+  await page.getByTestId('right').click();
+  await page.getByTestId('team-next').click();
+  assert((await banner()).includes('Lions, choose a number'), await banner());
+  // Ending early shows the final scores and saves the result.
+  await page.getByRole('button', { name: 'End the game and show the scores' }).click();
+  await page.getByTestId('team-summary').waitFor();
+  let saved = false;
+  for (let i = 0; i < 20 && !saved; i++) {
+    saved = (await readStore(page, 'results')).some((r) => r.mode === 'numbers');
+    if (!saved) await page.waitForTimeout(100);
+  }
+  assert(saved, 'result not saved');
+  await page.getByRole('button', { name: 'Back to Play' }).click();
+  await page.getByTestId('mode-team').waitFor();
+});
+
 await check('Spin and answer: the wheel picks a type and opens a question of that type', async () => {
   await start('wheel');
   await page.getByTestId('wheel').waitFor();
