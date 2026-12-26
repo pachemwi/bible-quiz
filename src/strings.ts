@@ -2,7 +2,7 @@
 // Add new keys here; never write user-facing text directly in components.
 // Use {name} for values filled in at run time: t('key', { n: 5 }).
 export const en = {
-  appName: 'Bible Quiz Bank',
+  appName: 'Know Your Bible',
   tagline: 'Bible questions for Sunday school, with or without internet.',
 
   // Tabs
@@ -82,7 +82,7 @@ export const en = {
   backupCancelled: 'Backup cancelled.',
   backupFailed: 'The backup could not be made. Please try again.',
   restoreDone: 'Restore finished: {added} added, {updated} updated, {kept} already up to date.',
-  restoreNotBackup: 'This file is not a Bible Quiz backup.',
+  restoreNotBackup: 'This file is not a Know Your Bible backup.',
   restoreNewerFormat: 'This backup was made by a newer version of the app. Update the app, then try again.',
   restoreFailed: 'The file could not be restored. Nothing on this phone was changed.',
   settingsStorageTitle: 'Storage on this phone',
@@ -447,6 +447,13 @@ export const en = {
   errGender: 'Choose a man or a woman, so the other choices match.',
   errTopic: 'Choose at least one topic.',
 
+  // Help (Stage 9)
+  gapLabel: 'blank',
+  helpTitle: 'How to use this app',
+  helpOpen: 'How to use this app',
+  helpIntro: 'Short answers for teachers. Tap a heading to open it.',
+  backSettings: 'Back to Settings',
+
   // Settings (Stage 8, spec 11.6 and 16)
   settingsGamesTitle: 'Games',
   settingsGamesBody: 'Used by the team games. The same choices are on the Play screen under Teams and scoring.',
@@ -507,6 +514,7 @@ export const en = {
   outCount: '{n} questions',
   outCount_one: '1 question',
   printBtn: 'Print or save as PDF',
+  printFailed: 'Printing could not start on this phone. Copy the WhatsApp quiz instead, or print from a computer.',
   printHint: 'In the print window, choose a printer, or choose "Save as PDF" to keep a copy. The answer key prints on a separate page.',
   printName: 'Name',
   printDate: 'Date',
@@ -555,3 +563,87 @@ export const t = (key: StringKey, vars?: Record<string, string | number>): strin
 
 export const formatDate = (ms: number) =>
   new Date(ms).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
+
+// "How to use this app" (Help screen, Stage 9). Short, plain sections for teachers.
+export const HELP: { title: string; points: string[] }[] = [
+  {
+    title: 'Getting started',
+    points: [
+      'Open the app once with internet. After that it works without internet.',
+      'Android: in Chrome, tap the ⋮ menu and choose "Install app" or "Add to Home screen". Or install the Know Your Bible app file (APK) your church shares.',
+      'iPhone: in Safari, tap the Share button and choose "Add to Home Screen".',
+      'Nothing to sign up for. Everything you add stays on this phone.',
+    ],
+  },
+  {
+    title: 'Choose questions',
+    points: [
+      'On Play, choose where the questions come from: all questions, favourites, a saved quiz or the ones answered wrongly.',
+      'Choose the age group and how many questions. "More filters" gives question type, topic, level, Old or New Testament and Bible section.',
+      'Turn on "Leave out questions already asked" so the class does not get the same questions next week. "Start fresh" makes every question new again.',
+    ],
+  },
+  {
+    title: 'Ways to play',
+    points: [
+      'Practice: one learner answers alone and sees the right answer and the verse each time.',
+      'Flash cards: question on the front, answer on the back. Good for revision.',
+      'Team battle: teams take turns. A wrong answer passes to the next team.',
+      'Competition: ready-made rounds you can change, each with its own points.',
+      'Points board: five topics with squares worth 100, 200 and 300.',
+      'Pick a number: each team chooses a number, and that question is asked.',
+      'Spin and answer: spin the wheel to choose a question type or topic.',
+      'Four corners: learners run to corner A, B, C or D. True or false is stand or sit.',
+      'Speed round: as many right answers as possible in 60 seconds.',
+    ],
+  },
+  {
+    title: 'Running a team game',
+    points: [
+      'Tap ✓ Right or ✗ Wrong. Wrong passes the question on; the answer shows after the last team tries.',
+      '"Show the answer to me only" lets you check before you judge.',
+      'Tap a team\'s score to change it by hand. "Undo last points" takes back the last change.',
+      'Choose a timer under Teams and scoring. When time is up the phone vibrates and shows "Time!".',
+      'The game is saved after every tap. After a phone call or screen lock, tap "Carry on with the game" on Play.',
+    ],
+  },
+  {
+    title: 'Homework, WhatsApp and printing',
+    points: [
+      'At the bottom of Play, under Take home.',
+      'Homework for a week: seven days of questions, each with a passage to read first. Copy the homework, then copy the answers separately.',
+      'WhatsApp quiz: copy or share the questions, then the answers later.',
+      'Printed quiz: a sheet with spaces for name and date, and the answer key on its own page. Choose "Save as PDF" to keep a copy.',
+    ],
+  },
+  {
+    title: 'Your own questions and quizzes',
+    points: [
+      'Add: write one question at a time, or paste many lines at once. Lines that cannot be read stay in the box so you can fix them.',
+      'Bank: search, mark favourites with ☆, hide questions you do not want, and edit or delete your own.',
+      'Make a saved quiz in the Bank to use the same questions again, in the same order.',
+    ],
+  },
+  {
+    title: 'Results',
+    points: [
+      'Results shows saved scores and Topics to revise, weakest first.',
+      'Use "Practise the weakest topic" and "Practise the questions answered wrongly" for revision.',
+    ],
+  },
+  {
+    title: 'Keep your work safe',
+    points: [
+      'Settings → Back up now saves your questions, quizzes, favourites, results and settings to a file. Keep it in Google Drive, WhatsApp to yourself or email.',
+      'Back up every week. The app reminds you.',
+      'On a new phone, install the app and use Settings → Restore from a file.',
+    ],
+  },
+  {
+    title: 'Children\'s privacy',
+    points: [
+      'Use first names only. Names and scores never leave this phone unless you share a backup.',
+      'There are no adverts and no tracking.',
+    ],
+  },
+];

@@ -2,9 +2,10 @@
 // Restore ADDS to what is on the phone and never wipes it. When the same item
 // exists in both, the copy changed most recently is kept.
 import { db, BACKUP_TABLES, type BackupTable, setMeta, getMeta, lastDataChange } from './db';
+import { isNative, shareFile } from '../native';
 
 export const BACKUP_FORMAT = 1;
-const APP_TAG = 'bible-quiz-backup';
+const APP_TAG = 'bible-quiz-backup'; // inside the file; never change, or older backups could not be restored
 
 export interface BackupFile {
   app: typeof APP_TAG;
@@ -21,7 +22,7 @@ export async function createBackup(): Promise<BackupFile> {
 
 export function backupFileName(date = new Date()) {
   const d = date.toISOString().slice(0, 10);
-  return `bible-quiz-backup-${d}.json`;
+  return `know-your-bible-backup-${d}.json`;
 }
 
 export type SaveOutcome = 'shared' | 'downloaded' | 'cancelled';
@@ -31,6 +32,13 @@ export type SaveOutcome = 'shared' | 'downloaded' | 'cancelled';
 export async function saveBackupFile(): Promise<SaveOutcome> {
   const backup = await createBackup();
   const name = backupFileName();
+  // Android app: save the file and open the share menu (Drive, WhatsApp, Files…).
+  if (isNative()) {
+    const outcome = await shareFile(name, JSON.stringify(backup));
+    if (outcome === 'cancelled') return 'cancelled';
+    await setMeta('lastBackupAt', Date.now());
+    return 'shared';
+  }
   const blob = new Blob([JSON.stringify(backup)], { type: 'application/json' });
   const file = new File([blob], name, { type: 'application/json' });
   const isPhone = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);

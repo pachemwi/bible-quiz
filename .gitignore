@@ -6,3 +6,7 @@ android/local.properties
 *.log
 .DS_Store
 tests/e2e/out/
+
+# Android signing keys never go in the repository (kept in OneDrive and GitHub secrets)
+*.jks
+*.keystore

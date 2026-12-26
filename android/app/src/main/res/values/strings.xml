@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Know Your Bible</string>
+    <string name="title_activity_main">Know Your Bible</string>
+    <string name="package_name">io.github.pachemwi.knowyourbible</string>
+    <string name="custom_url_scheme">io.github.pachemwi.knowyourbible</string>
+</resources>

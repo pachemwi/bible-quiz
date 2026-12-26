@@ -27,6 +27,7 @@ const SCREENS = [
   ['Homework', '#/output/homework', '[data-testid="out-questions"]'],
   ['WhatsApp', '#/output/whatsapp', '[data-testid="out-questions"]'],
   ['Printed quiz', '#/output/print', '[data-testid="print-sheet"]'],
+  ['Help', '#/help', '[data-testid="help"]'],
 ];
 const startGame = async (mode) => {
   await go('#/play', '[data-testid="mode-practice"]');
@@ -100,6 +101,7 @@ await check('Extra large text makes all text bigger, is kept after closing, and 
   await go('#/settings', '[data-testid="settings-look"]');
   const before = await page.evaluate(() => parseFloat(getComputedStyle(document.body).fontSize));
   await page.getByLabel('Extra large').check();
+  await page.waitForFunction(() => document.documentElement.dataset.size === 'xlarge');
   const after = await page.evaluate(() => parseFloat(getComputedStyle(document.body).fontSize));
   assert(after >= before * 1.2, `${before} → ${after}`);
   await page.reload();
@@ -139,7 +141,7 @@ await check('colours: Dark and Light override the phone, and "Same as the phone"
 
 await check('Start fresh asks first, then marks every question as not asked', async () => {
   await startGame('flash'); // flash cards mark the card shown as asked
-  await page.waitForTimeout(300);
+  for (let i = 0; i < 30 && !(await readStore(page, 'marks')).some((m) => m.askedAt); i++) await page.waitForTimeout(100);
   await page.getByRole('button', { name: 'End game' }).click();
   await go('#/settings', '[data-testid="start-fresh"]');
   assert(!(await page.getByTestId('start-fresh').isDisabled()), 'nothing asked');

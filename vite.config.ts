@@ -13,8 +13,8 @@ export default defineConfig({
       injectRegister: false,
       includeAssets: ['favicon.ico', 'apple-touch-icon-180x180.png', 'icon.svg'],
       manifest: {
-        name: 'Bible Quiz Bank',
-        short_name: 'Bible Quiz',
+        name: 'Know Your Bible',
+        short_name: 'Know Your Bible',
         description: 'Bible questions for Sunday school, with or without internet.',
         lang: 'en',
         start_url: './',

@@ -129,9 +129,13 @@ function FillText({ text }: { text: string }) {
         <span key={i}>
           {part}
           {i < parts.length - 1 && (
-            <span class="gap" aria-label="blank">
-              {' '.repeat(10)}
-            </span>
+            <>
+              {/* Screen readers say "blank"; the drawn gap itself is hidden from them. */}
+              <span class="gap" aria-hidden="true">
+                {' '.repeat(10)}
+              </span>
+              <span class="sr-only">{t('gapLabel')}</span>
+            </>
           )}
         </span>
       ))}

@@ -137,7 +137,7 @@ await check('offline: app reopens with no internet and still has 504 questions',
 
 await check('tab bar moves between all five screens, with no sideways scrolling', async () => {
   await page.goto(BASE + '#/play');
-  for (const [tab, heading] of [['Bank', 'Bank'], ['Add', 'Add'], ['Results', 'Results'], ['Settings', 'Settings'], ['Play', 'Bible Quiz Bank']]) {
+  for (const [tab, heading] of [['Bank', 'Bank'], ['Add', 'Add'], ['Results', 'Results'], ['Settings', 'Settings'], ['Play', 'Know Your Bible']]) {
     await page.getByRole('link', { name: tab }).click();
     await page.getByRole('heading', { level: 1, name: heading }).waitFor({ timeout: 3000 });
     await noSideScroll();
@@ -147,7 +147,7 @@ await check('tab bar moves between all five screens, with no sideways scrolling'
 await check('phone Back button returns to the previous screen', async () => {
   await page.getByRole('link', { name: 'Results' }).click();
   await page.goBack();
-  await page.getByRole('heading', { level: 1, name: 'Bible Quiz Bank' }).waitFor({ timeout: 3000 });
+  await page.getByRole('heading', { level: 1, name: 'Know Your Bible' }).waitFor({ timeout: 3000 });
 });
 
 await check('game screen is full screen with End game in view and no tab bar', async () => {
@@ -158,7 +158,7 @@ await check('game screen is full screen with End game in view and no tab bar', a
   assert((await page.locator('.tabbar').count()) === 0, 'tab bar shown during game');
   await noSideScroll();
   await end.click();
-  await page.getByRole('heading', { level: 1, name: 'Bible Quiz Bank' }).waitFor();
+  await page.getByRole('heading', { level: 1, name: 'Know Your Bible' }).waitFor();
   await seed({ marks: [], results: [] }); // keep later counts independent of this game
 });
 
@@ -184,7 +184,7 @@ await check('Back up now saves a file containing all own data', async () => {
   const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Back up now' }).click()]);
   backupPath = `${OUT}/${download.suggestedFilename()}`;
   await download.saveAs(backupPath);
-  assert(/^bible-quiz-backup-\d{4}-\d{2}-\d{2}\.json$/.test(download.suggestedFilename()), download.suggestedFilename());
+  assert(/^know-your-bible-backup-\d{4}-\d{2}-\d{2}\.json$/.test(download.suggestedFilename()), download.suggestedFilename());
   const b = JSON.parse(readFileSync(backupPath, 'utf8'));
   assert(b.app === 'bible-quiz-backup' && b.format === 1, 'wrong header');
   for (const [table, rows] of Object.entries(seedRows)) assert(b.tables[table]?.length === rows.length, `${table}: ${b.tables[table]?.length}`);
@@ -236,7 +236,7 @@ await check('a file that is not a backup is refused and changes nothing', async 
   const before = await readStore('ownQuestions');
   await page.getByTestId('restore-input').setInputFiles({ name: 'photo.json', mimeType: 'application/json', buffer: Buffer.from('{"hello":1}') });
   const msg = await page.getByTestId('settings-message').innerText();
-  assert(msg.includes('not a Bible Quiz backup'), msg);
+  assert(msg.includes('not a Know Your Bible backup'), msg);
   assert((await readStore('ownQuestions')).length === before.length, 'data changed');
 });
 

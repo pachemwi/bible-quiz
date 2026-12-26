@@ -12,6 +12,7 @@ import { AGE_OPTIONS, COUNTS } from '../components/ChooseQuestions';
 import { reloadSettings, useSetting, type TextSize, type Theme } from '../settings';
 import type { AgeGroup, Filters } from '../engine/filter';
 import type { BankState } from '../app';
+import { navigate } from '../router';
 
 type Confirm = 'fresh' | 'results' | null;
 
@@ -103,6 +104,10 @@ export function SettingsScreen({
       <header class="screen-head">
         <h1>{t('tabSettings')}</h1>
       </header>
+
+      <button class="secondary wide help-btn" data-testid="open-help" onClick={() => navigate('help')}>
+        ? {t('helpOpen')}
+      </button>
 
       <section class="card" data-testid="settings-games">
         <h2>{t('settingsGamesTitle')}</h2>

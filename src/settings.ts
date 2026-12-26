@@ -34,12 +34,20 @@ export const DEFAULT_SETTINGS: SettingsShape = {
 const CHANGED = 'bq-setting';
 type ChangeDetail = { key: keyof SettingsShape; value: unknown };
 
+// The latest value of each setting, so a screen opened straight after a change sees
+// it even before the database has finished saving.
+const cache = new Map<keyof SettingsShape, unknown>();
+
 export async function getSetting<K extends keyof SettingsShape>(key: K): Promise<SettingsShape[K]> {
+  if (cache.has(key)) return cache.get(key) as SettingsShape[K];
   const row = await db.settings.get(key);
-  return (row?.value as SettingsShape[K] | undefined) ?? DEFAULT_SETTINGS[key];
+  const value = (row?.value as SettingsShape[K] | undefined) ?? DEFAULT_SETTINGS[key];
+  if (!cache.has(key)) cache.set(key, value);
+  return cache.get(key) as SettingsShape[K];
 }
 
 export async function putSetting<K extends keyof SettingsShape>(key: K, value: SettingsShape[K]) {
+  cache.set(key, value);
   await db.settings.put({ key, value, updatedAt: Date.now() });
 }
 
@@ -64,7 +72,7 @@ export function applyAppearance(textSize: TextSize, theme: Theme) {
 
 /** A setting as component state, saved on every change. */
 export function useSetting<K extends keyof SettingsShape>(key: K): [SettingsShape[K], (v: SettingsShape[K]) => void, boolean] {
-  const [value, setValue] = useState<SettingsShape[K]>(DEFAULT_SETTINGS[key]);
+  const [value, setValue] = useState<SettingsShape[K]>(() => (cache.has(key) ? (cache.get(key) as SettingsShape[K]) : DEFAULT_SETTINGS[key]));
   const [loaded, setLoaded] = useState(false);
   useEffect(() => {
     let live = true;
@@ -95,5 +103,6 @@ export function useSetting<K extends keyof SettingsShape>(key: K): [SettingsShap
 
 /** After a restore: tell every screen the settings that came back from the file. */
 export async function reloadSettings() {
+  cache.clear();
   for (const key of Object.keys(DEFAULT_SETTINGS) as (keyof SettingsShape)[]) announce(key, await getSetting(key));
 }

@@ -539,3 +539,12 @@ fieldset.choice-group { border: 0; padding: 0; margin: var(--space-3) 0 0; min-w
 fieldset.choice-group legend { font-weight: 600; padding: 0; margin-bottom: var(--space-1); }
 fieldset.choice-group label.radio { display: flex; margin: 0; min-height: 44px; }
 .plain-list { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: var(--space-1); }
+
+/* ---------- Help (Stage 9) ---------- */
+.help-btn { margin-bottom: var(--space-3); }
+.help-section summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; list-style: none; }
+.help-section summary::-webkit-details-marker { display: none; }
+.help-section summary::before { content: '▸'; margin-right: var(--space-2); color: var(--c-primary); }
+.help-section[open] summary::before { content: '▾'; }
+.help-section summary h2 { margin: 0; font-size: 1.1rem; }
+.help-section ul { margin: var(--space-2) 0 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: var(--space-2); }

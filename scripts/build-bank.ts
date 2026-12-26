@@ -237,7 +237,7 @@ writeFileSync(`public/data/verses-web-v${BANK_VERSION}.json`, JSON.stringify(ver
 
 // Spreadsheet
 const wb = new ExcelJS.Workbook();
-wb.creator = 'Bible Quiz Bank';
+wb.creator = 'Know Your Bible';
 const ws = wb.addWorksheet('Questions', { views: [{ state: 'frozen', ySplit: 1 }] });
 ws.columns = [
   { header: 'id', key: 'id', width: 9 },
@@ -273,7 +273,7 @@ await wb.xlsx.writeFile(`data/export/bible-quiz-bank-v${BANK_VERSION}.xlsx`);
 
 // Report
 const report = [
-  `Bible Quiz Bank build report — bank version ${BANK_VERSION}, ${bank.built}`,
+  `Know Your Bible build report — bank version ${BANK_VERSION}, ${bank.built}`,
   '',
   `Questions: ${questions.length} (expected ${EXPECTED_TOTAL})`,
   `Passages with WEB text: ${Object.keys(passages).length}`,

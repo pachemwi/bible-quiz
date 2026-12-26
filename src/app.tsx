@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'preact/hooks';
 import { t } from './strings';
 import { setupOffline, requestPersistence } from './pwa';
+import { isNative, setupBackButton } from './native';
 import { navigate, useRoute } from './router';
 import { loadSuppliedBank } from './bank/load';
 import type { Question } from './bank/types';
@@ -14,6 +15,7 @@ import { SettingsScreen } from './screens/SettingsScreen';
 import { BankScreen } from './screens/BankScreen';
 import { AddScreen } from './screens/AddScreen';
 import { ResultsScreen } from './screens/ResultsScreen';
+import { HelpScreen } from './screens/HelpScreen';
 import { OutputScreen, OUTPUT_KINDS, type OutputKind } from './screens/OutputScreen';
 import type { GameState, Session } from './modes/session';
 import { createSession } from './modes/create';
@@ -72,6 +74,7 @@ export function App() {
 
   useEffect(() => {
     setupOffline((apply) => setApplyUpdate(() => apply), () => {});
+    if (isNative()) void setupBackButton();
     requestPersistence().then(setPersisted).catch(() => setPersisted(false));
     void recordFirstUse();
     void refresh();
@@ -169,11 +172,12 @@ export function App() {
         )}
         {route === 'add' && <AddScreen data={data} editId={param} onChanged={refresh} />}
         {route === 'output' && OUTPUT_KINDS.includes(param as OutputKind) && <OutputScreen key={param} kind={param as OutputKind} data={data} filters={filters} />}
-        {route === 'results' &&<ResultsScreen data={data} playFilters={filters} onStart={start} />}
+        {route === 'help' && <HelpScreen />}
+        {route === 'results' && <ResultsScreen data={data} playFilters={filters} onStart={start} />}
         {route === 'settings' && <SettingsScreen bank={bank} persisted={persisted} onDataChanged={refresh} filters={filters} setFilters={setFilters} />}
         {route === 'game' && <GameScreen session={session} pool={data.questions} onEnd={end} onRestart={restart} setGame={setGame} />}
       </main>
-      {!inGame && <TabBar active={route} />}
+      {!inGame && <TabBar active={route === 'help' ? 'settings' : route} />}
     </div>
   );
 }

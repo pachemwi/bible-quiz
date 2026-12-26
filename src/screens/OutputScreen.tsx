@@ -11,6 +11,7 @@ import {
 } from '../engine/takehome';
 import { markAsked } from '../db/actions';
 import { navigate } from '../router';
+import { isNative, printPage, shareText } from '../native';
 
 export type OutputKind = 'homework' | 'whatsapp' | 'print';
 export const OUTPUT_KINDS: OutputKind[] = ['homework', 'whatsapp', 'print'];
@@ -62,11 +63,10 @@ export function OutputScreen({ kind, data, filters }: { kind: OutputKind; data: 
     setStatus(ok ? t('copied') : t('copyFailed'));
     if (ok) used();
   };
-  const canShare = typeof navigator.share === 'function';
+  const canShare = isNative() || typeof navigator.share === 'function';
   const share = async (text: string) => {
     try {
-      await navigator.share({ title, text });
-      used();
+      if (isNative() ? await shareText(title, text) : (await navigator.share({ title, text }), true)) used();
     } catch {
       /* closed the share menu */
     }
@@ -136,7 +136,8 @@ export function OutputScreen({ kind, data, filters }: { kind: OutputKind; data: 
               data-testid="print"
               onClick={() => {
                 used();
-                window.print();
+                if (isNative()) void printPage(title).catch(() => setStatus(t('printFailed')));
+                else window.print();
               }}
             >
               {t('printBtn')}

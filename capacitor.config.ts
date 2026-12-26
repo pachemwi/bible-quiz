@@ -1,10 +1,9 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
-// appId and appName are placeholders until the product owner picks the final name (spec §20.1).
-// The appId cannot change after a Play Store release, so confirm it before Stage 9.
+// The appId can never change after a Play Store release (decided 2026-12-26).
 const config: CapacitorConfig = {
-  appId: 'org.biblequiz.bank',
-  appName: 'Bible Quiz Bank',
+  appId: 'io.github.pachemwi.knowyourbible',
+  appName: 'Know Your Bible',
   webDir: 'dist',
   android: {
     allowMixedContent: false,
