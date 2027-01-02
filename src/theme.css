@@ -548,3 +548,4 @@ fieldset.choice-group label.radio { display: flex; margin: 0; min-height: 44px; 
 .help-section[open] summary::before { content: '▾'; }
 .help-section summary h2 { margin: 0; font-size: 1.1rem; }
 .help-section ul { margin: var(--space-2) 0 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: var(--space-2); }
+a.tap-link { display: inline-flex; align-items: center; min-height: 44px; }

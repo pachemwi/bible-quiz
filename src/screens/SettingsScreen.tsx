@@ -241,6 +241,11 @@ export function SettingsScreen({
 
       <section class="card">
         <h2>{t('settingsAboutTitle')}</h2>
+        <p data-testid="about-author">{t('aboutMadeBy')}</p>
+        <p>
+          {t('aboutContact')}
+          <a class="tap-link" href={'mailto:' + t('aboutEmail')}>{t('aboutEmail')}</a>
+        </p>
         <p>{t('aboutVersion', { app: __APP_VERSION__, bank: bank.status === 'ready' ? bank.version : '…' })}</p>
         <p class="muted">{t('aboutWeb')}</p>
         <p class="muted">{t('aboutNkjv')}</p>
